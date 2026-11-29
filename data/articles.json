@@ -12,6 +12,146 @@
     "not_sensational": true,
     "plausible_date": true
    },
+   "collected": "2026-11-29T20:37:35Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : data breach"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "fuite-donnees"
+   ],
+   "id": "11e970eaa6595aa1",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "data breach"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-11-29T15:16:42Z",
+   "relevance": 27,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-11-29T20:37:35Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "384e70d4be824e97",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-11-29T14:20:29Z",
+   "relevance": 35,
+   "reliability": "À recouper",
+   "sectors": [
+    "Microsoft 365"
+   ],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
    "collected": "2026-11-28T20:12:36Z",
    "corroboration_orgs": [
     "BleepingComputer"
@@ -5251,12 +5391,12 @@
    ],
    "criticality": 4,
    "criticality_reasons": [
-    "EPSS 18%"
+    "EPSS 22%"
    ],
    "cve_details": {
     "CVE-2026-123633": {
      "cvss": null,
-     "epss": 0.17525,
+     "epss": 0.22445,
      "kev": false,
      "nvd_found": null
     }
@@ -11147,15 +11287,15 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 41,
+   "criticality": 45,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-129448)",
-    "EPSS 5%"
+    "EPSS 24%"
    ],
    "cve_details": {
     "CVE-2026-129448": {
      "cvss": null,
-     "epss": 0.05459,
+     "epss": 0.24159,
      "kev": true,
      "nvd_found": null
     }
@@ -11187,7 +11327,7 @@
    "level": "Moyen",
    "official": false,
    "published": "2026-11-21T08:49:13Z",
-   "relevance": 43,
+   "relevance": 44,
    "reliability": "À recouper",
    "sectors": [
     "VMware"
@@ -12345,7 +12485,7 @@
    "cve_details": {
     "CVE-2026-99312": {
      "cvss": null,
-     "epss": 0.00188,
+     "epss": 0.00313,
      "kev": false,
      "nvd_found": null
     }
@@ -12690,15 +12830,15 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 40,
+   "criticality": 41,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-76466)",
-    "EPSS 2%"
+    "EPSS 3%"
    ],
    "cve_details": {
     "CVE-2026-76466": {
      "cvss": null,
-     "epss": 0.02187,
+     "epss": 0.02697,
      "kev": true,
      "nvd_found": null
     }
@@ -12767,13 +12907,13 @@
    "criticality": 51,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-123890)",
-    "EPSS 4%",
+    "EPSS 5%",
     "mots-clés : zero-day"
    ],
    "cve_details": {
     "CVE-2026-123890": {
      "cvss": null,
-     "epss": 0.03526,
+     "epss": 0.05009,
      "kev": true,
      "nvd_found": null
     }
@@ -13896,14 +14036,14 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 3,
+   "criticality": 6,
    "criticality_reasons": [
-    "EPSS 13%"
+    "EPSS 32%"
    ],
    "cve_details": {
     "CVE-2026-126714": {
      "cvss": null,
-     "epss": 0.13297,
+     "epss": 0.316,
      "kev": false,
      "nvd_found": null
     }
@@ -13969,15 +14109,15 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 25,
+   "criticality": 27,
    "criticality_reasons": [
-    "EPSS 73%",
+    "EPSS 87%",
     "mots-clés : remote code execution"
    ],
    "cve_details": {
     "CVE-2026-115560": {
      "cvss": null,
-     "epss": 0.73107,
+     "epss": 0.86584,
      "kev": false,
      "nvd_found": null
     }
@@ -14279,13 +14419,13 @@
    "cve_details": {
     "CVE-2026-124281": {
      "cvss": null,
-     "epss": 0.00365,
+     "epss": 0.00236,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-125273": {
      "cvss": null,
-     "epss": 0.00452,
+     "epss": 0.00282,
      "kev": false,
      "nvd_found": null
     },
@@ -14367,7 +14507,7 @@
    "cve_details": {
     "CVE-2026-125132": {
      "cvss": null,
-     "epss": 0.00838,
+     "epss": 0.00603,
      "kev": false,
      "nvd_found": null
     }
@@ -14443,7 +14583,7 @@
    "cve_details": {
     "CVE-2026-126088": {
      "cvss": null,
-     "epss": 0.00268,
+     "epss": 0.00327,
      "kev": false,
      "nvd_found": null
     }
@@ -14509,21 +14649,21 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 60,
+   "criticality": 49,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-109618, CVE-2026-109619)",
-    "EPSS 100%"
+    "EPSS 45%"
    ],
    "cve_details": {
     "CVE-2026-109618": {
      "cvss": null,
-     "epss": 0.99999,
+     "epss": 0.45083,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-109619": {
      "cvss": null,
-     "epss": 0.99999,
+     "epss": 0.20754,
      "kev": true,
      "nvd_found": null
     }
@@ -14549,10 +14689,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Élevé",
+   "level": "Moyen",
    "official": false,
    "published": "2026-11-19T11:52:23Z",
-   "relevance": 37,
+   "relevance": 35,
    "reliability": "À recouper",
    "sectors": [],
    "source": "The Hacker News",
@@ -15551,14 +15691,14 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 6,
+   "criticality": 9,
    "criticality_reasons": [
-    "EPSS 28%"
+    "EPSS 46%"
    ],
    "cve_details": {
     "CVE-2026-123007": {
      "cvss": null,
-     "epss": 0.27785,
+     "epss": 0.46134,
      "kev": false,
      "nvd_found": null
     }
@@ -15586,7 +15726,7 @@
    "level": "Info",
    "official": false,
    "published": "2026-11-18T18:31:17Z",
-   "relevance": 26,
+   "relevance": 27,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -15690,16 +15830,16 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 61,
+   "criticality": 65,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-129448)",
-    "EPSS 5%",
+    "EPSS 24%",
     "mots-clés : in the wild, rce"
    ],
    "cve_details": {
     "CVE-2026-129448": {
      "cvss": null,
-     "epss": 0.05459,
+     "epss": 0.24159,
      "kev": true,
      "nvd_found": null
     }
@@ -15730,7 +15870,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-11-18T17:10:45Z",
-   "relevance": 37,
+   "relevance": 38,
    "reliability": "À recouper",
    "sectors": [],
    "source": "The Hacker News",
@@ -15772,21 +15912,21 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 16,
+   "criticality": 19,
    "criticality_reasons": [
-    "EPSS 28%",
+    "EPSS 46%",
     "mots-clés : remote code execution"
    ],
    "cve_details": {
     "CVE-2026-123007": {
      "cvss": null,
-     "epss": 0.27785,
+     "epss": 0.46134,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-123633": {
      "cvss": null,
-     "epss": 0.17525,
+     "epss": 0.22445,
      "kev": false,
      "nvd_found": null
     }
@@ -15819,7 +15959,7 @@
    "level": "Info",
    "official": false,
    "published": "2026-11-18T15:13:20Z",
-   "relevance": 43,
+   "relevance": 44,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "Wiz Blog",
@@ -16057,15 +16197,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 19,
+   "criticality": 25,
    "criticality_reasons": [
-    "EPSS 46%",
+    "EPSS 73%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.45636,
+     "epss": 0.72539,
      "kev": false,
      "nvd_found": null
     }
@@ -16092,10 +16232,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": false,
    "published": "2026-11-18T11:55:49Z",
-   "relevance": 29,
+   "relevance": 30,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -16197,16 +16337,16 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 50,
+   "criticality": 53,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-115731)",
-    "EPSS 1%",
+    "EPSS 13%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-115731": {
      "cvss": null,
-     "epss": 0.01231,
+     "epss": 0.12579,
      "kev": true,
      "nvd_found": null
     }
@@ -16240,7 +16380,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-11-18T08:24:31Z",
-   "relevance": 35,
+   "relevance": 36,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -16285,15 +16425,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 19,
+   "criticality": 25,
    "criticality_reasons": [
-    "EPSS 46%",
+    "EPSS 73%",
     "mots-clés : remote code execution"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.45636,
+     "epss": 0.72539,
      "kev": false,
      "nvd_found": null
     }
@@ -16326,10 +16466,10 @@
     ]
    },
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": false,
    "published": "2026-11-18T08:24:23Z",
-   "relevance": 29,
+   "relevance": 30,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -16667,15 +16807,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 19,
+   "criticality": 25,
    "criticality_reasons": [
-    "EPSS 46%",
+    "EPSS 73%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.45636,
+     "epss": 0.72539,
      "kev": false,
      "nvd_found": null
     }
@@ -16700,10 +16840,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "fr",
-   "level": "Info",
+   "level": "Moyen",
    "official": true,
    "published": "2026-11-18T00:00:00Z",
-   "relevance": 39,
+   "relevance": 40,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "CERT-FR - Alertes",
@@ -16745,21 +16885,21 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 16,
+   "criticality": 19,
    "criticality_reasons": [
-    "EPSS 28%",
+    "EPSS 46%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-123007": {
      "cvss": null,
-     "epss": 0.27785,
+     "epss": 0.46134,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-123633": {
      "cvss": null,
-     "epss": 0.17525,
+     "epss": 0.22445,
      "kev": false,
      "nvd_found": null
     }
@@ -16788,7 +16928,7 @@
    "level": "Info",
    "official": true,
    "published": "2026-11-18T00:00:00Z",
-   "relevance": 38,
+   "relevance": 39,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "CERT-FR - Alertes",
@@ -17179,15 +17319,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 19,
+   "criticality": 25,
    "criticality_reasons": [
-    "EPSS 46%",
+    "EPSS 73%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.45636,
+     "epss": 0.72539,
      "kev": false,
      "nvd_found": null
     }
@@ -17216,10 +17356,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": false,
    "published": "2026-11-17T22:29:57Z",
-   "relevance": 44,
+   "relevance": 45,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "Wiz Blog",
@@ -17865,37 +18005,37 @@
    "cve_details": {
     "CVE-2026-117659": {
      "cvss": null,
-     "epss": 0.00255,
+     "epss": 0.00248,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-120157": {
      "cvss": null,
-     "epss": 0.00302,
+     "epss": 0.0033,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-120255": {
      "cvss": null,
-     "epss": 0.00165,
+     "epss": 0.00181,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-120260": {
      "cvss": null,
-     "epss": 0.00155,
+     "epss": 0.0016,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-120271": {
      "cvss": null,
-     "epss": 0.00401,
+     "epss": 0.00464,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-120298": {
      "cvss": null,
-     "epss": 0.00302,
+     "epss": 0.0033,
      "kev": false,
      "nvd_found": null
     }
@@ -17974,13 +18114,13 @@
    "cve_details": {
     "CVE-2026-112136": {
      "cvss": null,
-     "epss": 0.00304,
+     "epss": 0.00427,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-112137": {
      "cvss": null,
-     "epss": 0.00095,
+     "epss": 0.00138,
      "kev": false,
      "nvd_found": null
     }
@@ -18062,13 +18202,13 @@
    "cve_details": {
     "CVE-2026-85114": {
      "cvss": null,
-     "epss": 0.0033,
+     "epss": 0.00442,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-85115": {
      "cvss": null,
-     "epss": 0.00109,
+     "epss": 0.00151,
      "kev": false,
      "nvd_found": null
     }
@@ -18142,15 +18282,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 19,
+   "criticality": 25,
    "criticality_reasons": [
-    "EPSS 46%",
+    "EPSS 73%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.45636,
+     "epss": 0.72539,
      "kev": false,
      "nvd_found": null
     }
@@ -18182,10 +18322,10 @@
     ]
    },
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": true,
    "published": "2026-11-17T12:00:00Z",
-   "relevance": 39,
+   "relevance": 40,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "CISA - Cybersecurity Advisories",
@@ -18232,7 +18372,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99931,
+     "epss": 0.99987,
      "kev": true,
      "nvd_found": null
     }
@@ -18314,7 +18454,7 @@
    "cve_details": {
     "CVE-2026-109097": {
      "cvss": null,
-     "epss": 0.00121,
+     "epss": 0.00178,
      "kev": false,
      "nvd_found": null
     }
@@ -18382,14 +18522,14 @@
    ],
    "criticality": 20,
    "criticality_reasons": [
-    "EPSS 0%",
+    "EPSS 1%",
     "mots-clés : authentication bypass",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-58114": {
      "cvss": null,
-     "epss": 0.00345,
+     "epss": 0.00519,
      "kev": false,
      "nvd_found": null
     }
@@ -18464,7 +18604,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99931,
+     "epss": 0.99987,
      "kev": true,
      "nvd_found": null
     }
@@ -18546,7 +18686,7 @@
    "cve_details": {
     "CVE-2026-106175": {
      "cvss": null,
-     "epss": 0.001,
+     "epss": 0.00143,
      "kev": false,
      "nvd_found": null
     }
@@ -18623,7 +18763,7 @@
    "cve_details": {
     "CVE-2026-59082": {
      "cvss": null,
-     "epss": 0.00126,
+     "epss": 0.00185,
      "kev": false,
      "nvd_found": null
     }
@@ -18697,7 +18837,7 @@
    "cve_details": {
     "CVE-2026-109830": {
      "cvss": null,
-     "epss": 0.00173,
+     "epss": 0.00194,
      "kev": false,
      "nvd_found": null
     }
@@ -18766,16 +18906,16 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 50,
+   "criticality": 53,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-115731)",
-    "EPSS 1%",
+    "EPSS 13%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-115731": {
      "cvss": null,
-     "epss": 0.01231,
+     "epss": 0.12579,
      "kev": true,
      "nvd_found": null
     }
@@ -18807,7 +18947,7 @@
    "level": "Élevé",
    "official": true,
    "published": "2026-11-17T12:00:00Z",
-   "relevance": 45,
+   "relevance": 46,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "CISA - Cybersecurity Advisories",
@@ -20167,23 +20307,23 @@
     "CISA - Cybersecurity Advisories",
     "Google Cloud - Security & Identity"
    ],
-   "criticality": 80,
+   "criticality": 69,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-109618, CVE-2026-109619)",
-    "EPSS 100%",
+    "EPSS 45%",
     "mots-clés : remote code execution",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-109618": {
      "cvss": null,
-     "epss": 0.99999,
+     "epss": 0.45083,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-109619": {
      "cvss": null,
-     "epss": 0.99999,
+     "epss": 0.20754,
      "kev": true,
      "nvd_found": null
     }
@@ -20211,10 +20351,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Critique",
+   "level": "Élevé",
    "official": true,
    "published": "2026-11-12T12:00:00Z",
-   "relevance": 51,
+   "relevance": 49,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "CISA - Cybersecurity Advisories",
@@ -20255,22 +20395,22 @@
     "CISA - Cybersecurity Advisories",
     "Google Cloud - Security & Identity"
    ],
-   "criticality": 70,
+   "criticality": 59,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-109618, CVE-2026-109619)",
-    "EPSS 100%",
+    "EPSS 45%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-109618": {
      "cvss": null,
-     "epss": 0.99999,
+     "epss": 0.45083,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-109619": {
      "cvss": null,
-     "epss": 0.99999,
+     "epss": 0.20754,
      "kev": true,
      "nvd_found": null
     }
@@ -20299,7 +20439,7 @@
    "level": "Élevé",
    "official": true,
    "published": "2026-11-12T12:00:00Z",
-   "relevance": 59,
+   "relevance": 57,
    "reliability": "Vérifié",
    "sectors": [
     "industrie"
@@ -20348,7 +20488,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99931,
+     "epss": 0.99987,
      "kev": true,
      "nvd_found": null
     }
@@ -20429,7 +20569,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99931,
+     "epss": 0.99987,
      "kev": true,
      "nvd_found": null
     }
@@ -20791,15 +20931,15 @@
    "corroboration_sources": [
     "Wiz Blog"
    ],
-   "criticality": 13,
+   "criticality": 16,
    "criticality_reasons": [
-    "EPSS 16%",
+    "EPSS 28%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-119618": {
      "cvss": null,
-     "epss": 0.15822,
+     "epss": 0.28224,
      "kev": false,
      "nvd_found": null
     }
@@ -22186,21 +22326,21 @@
     "CISA - Cybersecurity Advisories",
     "Google Cloud - Security & Identity"
    ],
-   "criticality": 60,
+   "criticality": 49,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-109618)",
-    "EPSS 100%"
+    "EPSS 45%"
    ],
    "cve_details": {
     "CVE-2026-10961": {
      "cvss": null,
-     "epss": 0.0057,
+     "epss": 0.00283,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-109618": {
      "cvss": null,
-     "epss": 0.99999,
+     "epss": 0.45083,
      "kev": true,
      "nvd_found": null
     }
@@ -22231,10 +22371,10 @@
     ]
    },
    "language": "en",
-   "level": "Élevé",
+   "level": "Moyen",
    "official": false,
    "published": "2026-11-09T16:00:00Z",
-   "relevance": 47,
+   "relevance": 45,
    "reliability": "Vérifié",
    "sectors": [
     "GCP"
@@ -22488,34 +22628,34 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 69,
+   "criticality": 68,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-102895, CVE-2026-116779, CVE-2026-123158)",
-    "EPSS 96%",
+    "EPSS 90%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-102895": {
      "cvss": null,
-     "epss": 0.18787,
+     "epss": 0.08546,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-116779": {
      "cvss": null,
-     "epss": 0.44112,
+     "epss": 0.43693,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-123158": {
      "cvss": null,
-     "epss": 0.95538,
+     "epss": 0.89631,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-123218": {
      "cvss": null,
-     "epss": 0.01013,
+     "epss": 0.0078,
      "kev": true,
      "nvd_found": null
     }
@@ -23285,16 +23425,16 @@
    "corroboration_sources": [
     "CERT-FR - Alertes"
    ],
-   "criticality": 69,
+   "criticality": 68,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-123158)",
-    "EPSS 96%",
+    "EPSS 90%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-123158": {
      "cvss": null,
-     "epss": 0.95538,
+     "epss": 0.89631,
      "kev": true,
      "nvd_found": null
     }
@@ -23520,13 +23660,13 @@
    "criticality": 50,
    "criticality_reasons": [
     "CISA KEV (CVE-2024-27834)",
-    "EPSS 2%",
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2024-27834": {
      "cvss": null,
-     "epss": 0.01558,
+     "epss": 0.00789,
      "kev": true,
      "nvd_found": null
     }
@@ -24082,14 +24222,14 @@
    "corroboration_sources": [
     "Trail of Bits Blog"
    ],
-   "criticality": 16,
+   "criticality": 17,
    "criticality_reasons": [
-    "EPSS 82%"
+    "EPSS 85%"
    ],
    "cve_details": {
     "CVE-2026-98432": {
      "cvss": null,
-     "epss": 0.8213,
+     "epss": 0.8484,
      "kev": false,
      "nvd_found": null
     }
@@ -24293,21 +24433,21 @@
     "Google Cloud - Security & Identity",
     "Unit 42 (Palo Alto Networks)"
    ],
-   "criticality": 60,
+   "criticality": 49,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-109618, CVE-2026-109619)",
-    "EPSS 100%"
+    "EPSS 45%"
    ],
    "cve_details": {
     "CVE-2026-109618": {
      "cvss": null,
-     "epss": 0.99999,
+     "epss": 0.45083,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-109619": {
      "cvss": null,
-     "epss": 0.99999,
+     "epss": 0.20754,
      "kev": true,
      "nvd_found": null
     }
@@ -24334,10 +24474,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Élevé",
+   "level": "Moyen",
    "official": false,
    "published": "2026-10-29T18:00:34Z",
-   "relevance": 62,
+   "relevance": 60,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "Unit 42 (Palo Alto Networks)",
@@ -24384,21 +24524,21 @@
     "Google Cloud - Security & Identity",
     "Unit 42 (Palo Alto Networks)"
    ],
-   "criticality": 60,
+   "criticality": 49,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-109618)",
-    "EPSS 100%"
+    "EPSS 45%"
    ],
    "cve_details": {
     "CVE-2026-10961": {
      "cvss": null,
-     "epss": 0.0057,
+     "epss": 0.00283,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-109618": {
      "cvss": null,
-     "epss": 0.99999,
+     "epss": 0.45083,
      "kev": true,
      "nvd_found": null
     }
@@ -24429,10 +24569,10 @@
     ]
    },
    "language": "en",
-   "level": "Élevé",
+   "level": "Moyen",
    "official": false,
    "published": "2026-10-29T16:00:00Z",
-   "relevance": 47,
+   "relevance": 45,
    "reliability": "Vérifié",
    "sectors": [
     "GCP"
@@ -25095,7 +25235,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99931,
+     "epss": 0.99987,
      "kev": true,
      "nvd_found": null
     }
@@ -25807,21 +25947,21 @@
    "corroboration_sources": [
     "Google Cloud - Security & Identity"
    ],
-   "criticality": 60,
+   "criticality": 49,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-109618, CVE-2026-109619)",
-    "EPSS 100%"
+    "EPSS 45%"
    ],
    "cve_details": {
     "CVE-2026-109618": {
      "cvss": null,
-     "epss": 0.99999,
+     "epss": 0.45083,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-109619": {
      "cvss": null,
-     "epss": 0.99999,
+     "epss": 0.20754,
      "kev": true,
      "nvd_found": null
     }
@@ -25851,10 +25991,10 @@
     ]
    },
    "language": "en",
-   "level": "Élevé",
+   "level": "Moyen",
    "official": false,
    "published": "2026-10-21T14:00:00Z",
-   "relevance": 37,
+   "relevance": 35,
    "reliability": "À recouper",
    "sectors": [],
    "source": "Google Cloud - Security & Identity",
@@ -26109,16 +26249,16 @@
    "corroboration_sources": [
     "CERT-FR - Alertes"
    ],
-   "criticality": 35,
+   "criticality": 37,
    "criticality_reasons": [
-    "EPSS 73%",
+    "EPSS 87%",
     "mots-clés : exécution de code arbitraire à distance",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-115560": {
      "cvss": null,
-     "epss": 0.73107,
+     "epss": 0.86584,
      "kev": false,
      "nvd_found": null
     }
@@ -26256,16 +26396,16 @@
    "corroboration_sources": [
     "Unit 42 (Palo Alto Networks)"
    ],
-   "criticality": 69,
+   "criticality": 53,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-0257)",
-    "EPSS 96%",
+    "EPSS 13%",
     "mots-clés : ransomware"
    ],
    "cve_details": {
     "CVE-2026-0257": {
      "cvss": null,
-     "epss": 0.96119,
+     "epss": 0.13394,
      "kev": true,
      "nvd_found": null
     }
@@ -26300,7 +26440,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-10-20T20:30:42Z",
-   "relevance": 74,
+   "relevance": 71,
    "reliability": "À recouper",
    "sectors": [
     "ransomware"
@@ -27133,15 +27273,15 @@
    "corroboration_sources": [
     "Google Cloud - Security & Identity"
    ],
-   "criticality": 59,
+   "criticality": 42,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-35273)",
-    "EPSS 97%"
+    "EPSS 9%"
    ],
    "cve_details": {
     "CVE-2026-35273": {
      "cvss": null,
-     "epss": 0.96678,
+     "epss": 0.09444,
      "kev": true,
      "nvd_found": null
     }
@@ -27170,10 +27310,10 @@
     ]
    },
    "language": "en",
-   "level": "Élevé",
+   "level": "Moyen",
    "official": false,
    "published": "2026-10-14T16:00:00Z",
-   "relevance": 37,
+   "relevance": 33,
    "reliability": "À recouper",
    "sectors": [],
    "source": "Google Cloud - Security & Identity",
@@ -27441,13 +27581,13 @@
    "cve_details": {
     "CVE-2026-111357": {
      "cvss": null,
-     "epss": 0.00803,
+     "epss": 0.00559,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-118527": {
      "cvss": null,
-     "epss": 0.00991,
+     "epss": 0.00835,
      "kev": true,
      "nvd_found": null
     }
@@ -28205,15 +28345,15 @@
    "corroboration_sources": [
     "Google Cloud - Security & Identity"
    ],
-   "criticality": 59,
+   "criticality": 42,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-35273)",
-    "EPSS 97%"
+    "EPSS 9%"
    ],
    "cve_details": {
     "CVE-2026-35273": {
      "cvss": null,
-     "epss": 0.96678,
+     "epss": 0.09444,
      "kev": true,
      "nvd_found": null
     }
@@ -28242,10 +28382,10 @@
     ]
    },
    "language": "en",
-   "level": "Élevé",
+   "level": "Moyen",
    "official": false,
    "published": "2026-09-30T16:00:00Z",
-   "relevance": 37,
+   "relevance": 33,
    "reliability": "À recouper",
    "sectors": [],
    "source": "Google Cloud - Security & Identity",
@@ -28840,17 +28980,17 @@
    "corroboration_sources": [
     "CERT-FR - Alertes"
    ],
-   "criticality": 62,
+   "criticality": 60,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-88779)",
-    "EPSS 11%",
+    "EPSS 1%",
     "mots-clés : activement exploitée",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-88779": {
      "cvss": null,
-     "epss": 0.11388,
+     "epss": 0.01199,
      "kev": true,
      "nvd_found": null
     }
@@ -30446,6 +30586,6 @@
    "why": null
   }
  ],
- "count": 421,
- "updated": "2026-11-29T07:36:57Z"
+ "count": 423,
+ "updated": "2026-11-29T20:40:49Z"
 }
