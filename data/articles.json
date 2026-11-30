@@ -12,6 +12,150 @@
     "not_sensational": true,
     "plausible_date": true
    },
+   "collected": "2026-11-30T08:34:51Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [
+    "EPSS 0%"
+   ],
+   "cve_details": {
+    "CVE-2026-124286": {
+     "cvss": null,
+     "epss": 0.00368,
+     "kev": false,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2026-124286"
+   ],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "bb42441983ef0001",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-11-30T05:46:07Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-11-30T08:34:51Z",
+   "corroboration_orgs": [
+    "Microsoft"
+   ],
+   "corroboration_sources": [
+    "Microsoft Security Blog"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.microsoft.com",
+   "excerpt": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog .",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1",
+    "H4"
+   ],
+   "first_publishers": [
+    "Microsoft Security Blog"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "chaine-approvisionnement"
+   ],
+   "id": "68115d20acc59e67",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-11-29T18:15:41Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "Microsoft Security Blog",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog .",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Frontier AI models",
+    "Supply chain attack"
+   ],
+   "themes": [
+    "H1",
+    "H4"
+   ],
+   "title": "Defending against ARTEX with Microsoft Perception",
+   "translation_steps": 0,
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
    "collected": "2026-11-29T20:37:35Z",
    "corroboration_orgs": [
     "BleepingComputer"
@@ -30518,74 +30662,8 @@
    "translation_steps": 0,
    "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/enquete-collectivites-cybersecurite-2026",
    "why": null
-  },
-  {
-   "action": null,
-   "action_type": null,
-   "ai_tags": [],
-   "checks": {
-    "approved_domain": true,
-    "corroborated": false,
-    "cves_confirmed": null,
-    "https": true,
-    "not_sensational": true,
-    "plausible_date": true
-   },
-   "collected": "2026-11-22T20:26:59Z",
-   "corroboration_orgs": [
-    "MITRE"
-   ],
-   "corroboration_sources": [
-    "MITRE ATLAS - releases (atlas-data)"
-   ],
-   "criticality": 0,
-   "criticality_reasons": [],
-   "cve_details": {},
-   "cves": [],
-   "domain": "github.com",
-   "excerpt": "Content v2026.08 This version of ATLAS data contains 1 matrix, 16 tactics, 114 techniques, 83 sub-techniques, 39 mitigations, and 72 case studies. ATLAS is a globally accessible, living knowledge base of adversary tactics and techniques involving AI, including attacks against AI-enabled systems…",
-   "feed_priority": 2,
-   "feed_themes": [
-    "H3"
-   ],
-   "first_publishers": [
-    "MITRE ATLAS - releases (atlas-data)"
-   ],
-   "glossary_axes_added": [],
-   "glossary_concepts": [],
-   "id": "a2988be51544fc64",
-   "is_event": false,
-   "kev": false,
-   "kev_ransomware": false,
-   "keyword_hits": {
-    "H3": [
-     "ATLAS"
-    ]
-   },
-   "language": "en",
-   "level": "Info",
-   "official": false,
-   "published": "2026-09-01T01:04:18Z",
-   "relevance": 25,
-   "reliability": "À recouper",
-   "sectors": [],
-   "source": "MITRE ATLAS - releases (atlas-data)",
-   "source_country": "US",
-   "source_language": "en",
-   "source_type": "recherche",
-   "summary": "Content v2026.08 This version of ATLAS data contains 1 matrix, 16 tactics, 114 techniques, 83 sub-techniques, 39 mitigations, and 72 case studies. ATLAS is a globally accessible, living knowledge base of adversary tactics and techniques involving AI, including attacks against AI-enabled systems…",
-   "summary_from": "original",
-   "summary_source": "extrait",
-   "tags": [],
-   "themes": [
-    "H3"
-   ],
-   "title": "v2026.08",
-   "translation_steps": 0,
-   "url": "https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.08",
-   "why": null
   }
  ],
- "count": 423,
- "updated": "2026-11-29T20:40:49Z"
+ "count": 424,
+ "updated": "2026-11-30T08:35:14Z"
 }
