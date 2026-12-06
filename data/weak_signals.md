@@ -3,3 +3,193 @@
 Ce fichier est complété automatiquement à chaque nouveau signal faible détecté.
 Remplissez les champs de chaque fiche, puis déclarez la transformation avec le formulaire
 GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`).
+
+<!-- signal:2026-W49:concept:persistance -->
+## 2026-W49 · Persistance (H2)
+
+- **Signal** : « Persistance » cité 6 fois cette semaine (moyenne précédente : 1.0/semaine) par BleepingComputer, Microsoft Security Blog, The Hacker News.
+- **Articles** : [G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads) ; [Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Sp](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html) ; [Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor](https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:ai-powered -->
+## 2026-W49 · AI-powered (H4)
+
+- **Signal** : « AI-powered » cité 5 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer.
+- **Articles** : [FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks) ; [DoorDash discloses data breach caused by AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack) ; [American Bar Association battles AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:store -->
+## 2026-W49 · Store (H4)
+
+- **Signal** : « Store » cité 3 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer.
+- **Articles** : [CTM360: Fake Google Play and App Store pages push casino scams](https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams) ; [Fake Meta Ads Manager apps in App Store stole Facebook accounts](https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts) ; [Fake 2FA and AI apps on Microsoft Store hide backdoors](https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:android -->
+## 2026-W49 · Android (H4)
+
+- **Signal** : « Android » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer.
+- **Articles** : [New TZRat Android malware silently livestreams victims’ screens](https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens) ; [Google upgrades Android security and scam protection features](https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:entra -->
+## 2026-W49 · Entra (H1)
+
+- **Signal** : « Entra » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer.
+- **Articles** : [Device-code phishing campaign plants rogue devices in 305 Entra tenants](https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants) ; [Microsoft rolls out Entra ID MFA checks to block automated fraud](https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:facebook -->
+## 2026-W49 · Facebook (H4)
+
+- **Signal** : « Facebook » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer.
+- **Articles** : [Meta faces massive EU fine over Facebook, Instagram scam ads](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads) ; [Fake Meta Ads Manager apps in App Store stole Facebook accounts](https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:ipv6 -->
+## 2026-W49 · IPv6 (H4)
+
+- **Signal** : « IPv6 » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules) ; [Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Craf](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:jetbrains -->
+## 2026-W49 · JetBrains (H4)
+
+- **Signal** : « JetBrains » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents) ; [Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Auth](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:openemr -->
+## 2026-W49 · OpenEMR (H4)
+
+- **Signal** : « OpenEMR » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html) ; [OpenEMR healthcare software bugs exploited for credential theft](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:openoffice -->
+## 2026-W49 · OpenOffice (H4)
+
+- **Signal** : « OpenOffice » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par CERT-FR - Avis.
+- **Articles** : [Vulnérabilité dans OpenOffice (02 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654) ; [Multiples vulnérabilités dans OpenOffice (01 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:p-256 -->
+## 2026-W49 · P-256 (H4)
+
+- **Signal** : « P-256 » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings) ; [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography ](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:rabbitmq -->
+## 2026-W49 · RabbitMQ (H4)
+
+- **Signal** : « RabbitMQ » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par CERT-FR - Avis, The Hacker News.
+- **Articles** : [Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials](https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html) ; [Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:concept:reponse-incident -->
+## 2026-W49 · Réponse à incident (H2)
+
+- **Signal** : « Réponse à incident » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, Unit 42 (Palo Alto Networks).
+- **Articles** : [FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks) ; [Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decision](https://unit42.paloaltonetworks.com/incident-response-tipping-point)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:secure -->
+## 2026-W49 · Secure (H4)
+
+- **Signal** : « Secure » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par CERT-FR - Avis, Wiz Blog.
+- **Articles** : [Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décemb](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660) ; [Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands](https://www.wiz.io/blog/wiz-at-reinvent-2026)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:service -->
+## 2026-W49 · Service (H4)
+
+- **Signal** : « Service » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par CERT-FR - Avis.
+- **Articles** : [Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décemb](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660) ; [Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:teamcity -->
+## 2026-W49 · TeamCity (H4)
+
+- **Signal** : « TeamCity » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents) ; [Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Auth](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:tzrat -->
+## 2026-W49 · TZRat (H4)
+
+- **Signal** : « TZRat » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [New TZRat Android malware silently livestreams victims’ screens](https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens) ; [New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens](https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:whatsapp -->
+## 2026-W49 · WhatsApp (H4)
+
+- **Signal** : « WhatsApp » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [WhatsApp blocks logins on iPhones running older iOS versions](https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions) ; [WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Sp](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W49:entity:year-old -->
+## 2026-W49 · Year-Old (H4)
+
+- **Signal** : « Year-Old » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par The Hacker News.
+- **Articles** : [Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Craf](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html) ; [Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Bo](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_

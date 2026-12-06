@@ -7,7 +7,7 @@
    "kpi": "D1_utilisations",
    "kpi_nom": "Utilisations de l'information collectée",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-06T07:42:59Z",
+   "last_seen": "2026-12-06T20:38:11Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -19,7 +19,7 @@
    "kpi": "B6_disponibilite_flux",
    "kpi_nom": "Disponibilité des flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-06T07:42:59Z",
+   "last_seen": "2026-12-06T20:38:11Z",
    "periods": 14,
    "status": "ouverte",
    "sujet": null
@@ -31,8 +31,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-06T07:42:59Z",
-   "periods": 23,
+   "last_seen": "2026-12-06T20:38:11Z",
+   "periods": 24,
    "status": "ouverte",
    "sujet": "13Cubed (YouTube)"
   },
@@ -43,8 +43,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-06T07:42:59Z",
-   "periods": 23,
+   "last_seen": "2026-12-06T20:38:11Z",
+   "periods": 24,
    "status": "ouverte",
    "sujet": "Cloud Security Alliance"
   },
@@ -55,8 +55,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-06T07:42:59Z",
-   "periods": 23,
+   "last_seen": "2026-12-06T20:38:11Z",
+   "periods": 24,
    "status": "ouverte",
    "sujet": "Dark Reading"
   },
@@ -67,8 +67,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-06T07:42:59Z",
-   "periods": 23,
+   "last_seen": "2026-12-06T20:38:11Z",
+   "periods": 24,
    "status": "ouverte",
    "sujet": "HiddenLayer Blog"
   },
@@ -79,8 +79,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-06T07:42:59Z",
-   "periods": 23,
+   "last_seen": "2026-12-06T20:38:11Z",
+   "periods": 24,
    "status": "ouverte",
    "sujet": "LeMagIT"
   },
@@ -91,8 +91,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-06T07:42:59Z",
-   "periods": 23,
+   "last_seen": "2026-12-06T20:38:11Z",
+   "periods": 24,
    "status": "ouverte",
    "sujet": "NIST - Cybersecurity news"
   },
@@ -103,8 +103,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-06T07:42:59Z",
-   "periods": 23,
+   "last_seen": "2026-12-06T20:38:11Z",
+   "periods": 24,
    "status": "ouverte",
    "sujet": "Orca Security Blog"
   },
@@ -115,8 +115,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-06T07:42:59Z",
-   "periods": 23,
+   "last_seen": "2026-12-06T20:38:11Z",
+   "periods": 24,
    "status": "ouverte",
    "sujet": "SANS Blog (DFIR)"
   },
@@ -127,8 +127,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-06T07:42:59Z",
-   "periods": 23,
+   "last_seen": "2026-12-06T20:38:11Z",
+   "periods": 24,
    "status": "ouverte",
    "sujet": "SANS Internet Storm Center"
   },
@@ -139,8 +139,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-06T07:42:59Z",
-   "periods": 23,
+   "last_seen": "2026-12-06T20:38:11Z",
+   "periods": 24,
    "status": "ouverte",
    "sujet": "Sysdig Blog"
   },
@@ -151,8 +151,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-06T07:42:59Z",
-   "periods": 23,
+   "last_seen": "2026-12-06T20:38:11Z",
+   "periods": 24,
    "status": "ouverte",
    "sujet": "ZATAZ"
   },
@@ -163,7 +163,7 @@
    "kpi": "B5_delai_reception",
    "kpi_nom": "Délai de réception de l'information (TTRI)",
    "kpi_status": "orange",
-   "last_seen": "2026-12-06T07:42:59Z",
+   "last_seen": "2026-12-06T20:38:11Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -175,7 +175,7 @@
    "kpi": "F1_part_max_source",
    "kpi_nom": "Part de la source la plus représentée",
    "kpi_status": "orange",
-   "last_seen": "2026-12-06T07:42:59Z",
+   "last_seen": "2026-12-06T20:38:11Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -187,7 +187,7 @@
    "kpi": "F2_concentration_hhi",
    "kpi_nom": "Indice de concentration des sources (Herfindahl)",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-06T07:42:59Z",
+   "last_seen": "2026-12-06T20:38:11Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -199,13 +199,13 @@
    "kpi": "D2_signaux_transformes",
    "kpi_nom": "Signaux faibles transformés en action ou hypothèse",
    "kpi_status": "orange",
-   "last_seen": "2026-12-06T07:42:59Z",
+   "last_seen": "2026-12-06T20:38:11Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
   }
  ],
- "generated_at": "2026-12-06T07:42:59Z",
+ "generated_at": "2026-12-06T20:38:11Z",
  "kpis": [
   {
    "action": "Axe {sujet} : revoir les mots-clés du thème et les sources peu pertinentes de l'axe.",
@@ -285,7 +285,7 @@
      ],
      [
       "2026-12-06",
-      93.5
+      93.3
      ]
     ],
     "H2": [
@@ -466,7 +466,7 @@
    "subs": {
     "H1": {
      "status": "vert",
-     "value": 93.5
+     "value": 93.3
     },
     "H2": {
      "status": "vert",
@@ -547,11 +547,11 @@
    "cible": 100,
    "details": {
     "H1": {
-     "articles_pertinents": 43,
+     "articles_pertinents": 42,
      "cible_hebdo": 10
     },
     "H2": {
-     "articles_pertinents": 26,
+     "articles_pertinents": 27,
      "cible_hebdo": 4
     },
     "H3": {
@@ -637,7 +637,7 @@
      ],
      [
       "2026-12-06",
-      430.0
+      420.0
      ]
     ],
     "H2": [
@@ -695,7 +695,7 @@
      ],
      [
       "2026-12-06",
-      650.0
+      675.0
      ]
     ],
     "H3": [
@@ -818,11 +818,11 @@
    "subs": {
     "H1": {
      "status": "vert",
-     "value": 430.0
+     "value": 420.0
     },
     "H2": {
      "status": "vert",
-     "value": 650.0
+     "value": 675.0
     },
     "H3": {
      "status": "vert",
@@ -888,11 +888,11 @@
     ],
     [
      "2026-12-06",
-     430.0
+     420.0
     ]
    ],
    "unite": "%",
-   "value": 430.0
+   "value": 420.0
   },
   {
    "action": "Trop d'articles hors sujet consultés : renforcer les exclusions (themes.yaml > exclusions).",
@@ -1099,7 +1099,7 @@
     },
     "BleepingComputer": {
      "status": "vert",
-     "value": 64.7
+     "value": 65.1
     },
     "CERT-FR - Alertes": {
      "status": "vert",
@@ -1529,11 +1529,11 @@
     ],
     [
      "2026-12-06",
-     12.1
+     11.8
     ]
    ],
    "unite": "h",
-   "value": 12.1
+   "value": 11.8
   },
   {
    "action": "Trop de flux en panne : lancer scripts/check_feeds.py et corriger feeds.yaml.",
@@ -1843,9 +1843,7 @@
   {
    "action": "",
    "cible": null,
-   "details": {
-    "apprentissage": "0.9 semaine(s) d'historique sur 1 requise"
-   },
+   "details": null,
    "famille": "C",
    "formule": "nombre de termes respectant les seuils de signaux_faibles",
    "id": "C1_signaux_faibles",
@@ -1862,8 +1860,8 @@
     "specifique": "Repérer tôt les sujets émergents.",
     "temporel": "Chaque semaine."
    },
-   "status": "na",
-   "status_label": "Non disponible",
+   "status": "info",
+   "status_label": "Observation",
    "sub_trends": {
     "H1": [
      [
@@ -1920,7 +1918,7 @@
      ],
      [
       "2026-12-06",
-      null
+      1.0
      ]
     ],
     "H2": [
@@ -1978,7 +1976,7 @@
      ],
      [
       "2026-12-06",
-      null
+      2.0
      ]
     ],
     "H3": [
@@ -2036,7 +2034,7 @@
      ],
      [
       "2026-12-06",
-      null
+      0.0
      ]
     ],
     "H4": [
@@ -2094,11 +2092,28 @@
      ],
      [
       "2026-12-06",
-      null
+      16.0
      ]
     ]
    },
-   "subs": null,
+   "subs": {
+    "H1": {
+     "status": "info",
+     "value": 1.0
+    },
+    "H2": {
+     "status": "info",
+     "value": 2.0
+    },
+    "H3": {
+     "status": "info",
+     "value": 0.0
+    },
+    "H4": {
+     "status": "info",
+     "value": 16.0
+    }
+   },
    "trend": [
     [
      "2026-11-23",
@@ -2154,11 +2169,11 @@
     ],
     [
      "2026-12-06",
-     null
+     19.0
     ]
    ],
    "unite": "signaux",
-   "value": null
+   "value": 19.0
   },
   {
    "action": "La veille est peu utilisée : présenter la synthèse aux équipes et rappeler le lien « Signaler un usage ».",
@@ -2332,7 +2347,7 @@
    "action": "Taux de transformation faible : prioriser les signaux faibles en revue et formuler des hypothèses.",
    "cible": 20,
    "details": {
-    "detectes": 0,
+    "detectes": 19,
     "transformes": 0
    },
    "famille": "D",
@@ -2351,8 +2366,8 @@
     "specifique": "Mesurer la part des signaux faibles exploités.",
     "temporel": "Mensuel."
    },
-   "status": "na",
-   "status_label": "Non disponible",
+   "status": "rouge",
+   "status_label": "Hors seuil",
    "subs": null,
    "trend": [
     [
@@ -2409,11 +2424,11 @@
     ],
     [
      "2026-12-06",
-     null
+     0.0
     ]
    ],
    "unite": "%",
-   "value": null
+   "value": 0.0
   },
   {
    "action": "",
@@ -2756,11 +2771,11 @@
     ],
     [
      "2026-12-06",
-     33.3
+     33.9
     ]
    ],
    "unite": "%",
-   "value": 33.3
+   "value": 33.9
   },
   {
    "action": "Veille trop concentrée sur quelques sources : diversifier le panel.",
@@ -2840,11 +2855,11 @@
     ],
     [
      "2026-12-06",
-     2249
+     2283
     ]
    ],
    "unite": "points",
-   "value": 2249
+   "value": 2283
   },
   {
    "action": "",
@@ -2883,7 +2898,7 @@
     },
     "presse": {
      "status": "info",
-     "value": 62.8
+     "value": 63.4
     },
     "recherche": {
      "status": "info",
@@ -2891,7 +2906,7 @@
     },
     "éditeur": {
      "status": "info",
-     "value": 12.6
+     "value": 12.0
     }
    },
    "trend": [
@@ -2949,11 +2964,11 @@
     ],
     [
      "2026-12-06",
-     12.6
+     12.0
     ]
    ],
    "unite": "%",
-   "value": 12.6
+   "value": 12.0
   },
   {
    "action": "",
@@ -3141,7 +3156,602 @@
    "value": 15.8
   }
  ],
- "signals": [],
+ "signals": [
+  {
+   "articles": [
+    {
+     "id": "dc6c0bc0d480b26c",
+     "source": "BleepingComputer",
+     "title": "G.SKILL website hacked to distribute malware in software downloads",
+     "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads"
+    },
+    {
+     "id": "aed08a179ce440aa",
+     "source": "The Hacker News",
+     "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+     "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+    },
+    {
+     "id": "343a6f28f0dcc919",
+     "source": "Microsoft Security Blog",
+     "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor"
+    },
+    {
+     "id": "ac11b42721464202",
+     "source": "BleepingComputer",
+     "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors"
+    },
+    {
+     "id": "98a346af275e20e1",
+     "source": "The Hacker News",
+     "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+     "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+    },
+    {
+     "id": "6a1c258515690270",
+     "source": "The Hacker News",
+     "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+     "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+    }
+   ],
+   "axis": "H2",
+   "baseline_weekly": 1.0,
+   "count_week": 6,
+   "key": "concept:persistance",
+   "kind": "concept",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "Microsoft Security Blog",
+    "The Hacker News"
+   ],
+   "term": "Persistance"
+  },
+  {
+   "articles": [
+    {
+     "id": "d969c555f3b1bf5a",
+     "source": "BleepingComputer",
+     "title": "FBI urges automated defenses against AI-powered cyberattacks",
+     "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks"
+    },
+    {
+     "id": "31511d391d9f2540",
+     "source": "BleepingComputer",
+     "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"
+    },
+    {
+     "id": "61a159ed73a3d2da",
+     "source": "BleepingComputer",
+     "title": "American Bar Association battles AI-powered cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack"
+    },
+    {
+     "id": "6e33af26d65f2a83",
+     "source": "BleepingComputer",
+     "title": "UK probes suspected AI-powered cyberattack on pensions department",
+     "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department"
+    },
+    {
+     "id": "89c6e977eaa31345",
+     "source": "BleepingComputer",
+     "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 5,
+   "key": "entity:ai-powered",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer"
+   ],
+   "term": "AI-powered"
+  },
+  {
+   "articles": [
+    {
+     "id": "67437944d09646a5",
+     "source": "BleepingComputer",
+     "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+     "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams"
+    },
+    {
+     "id": "b598add445032032",
+     "source": "BleepingComputer",
+     "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts"
+    },
+    {
+     "id": "ac11b42721464202",
+     "source": "BleepingComputer",
+     "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 3,
+   "key": "entity:store",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer"
+   ],
+   "term": "Store"
+  },
+  {
+   "articles": [
+    {
+     "id": "fb83346b4abe235d",
+     "source": "BleepingComputer",
+     "title": "New TZRat Android malware silently livestreams victims’ screens",
+     "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens"
+    },
+    {
+     "id": "1d5a342049d9f5b4",
+     "source": "BleepingComputer",
+     "title": "Google upgrades Android security and scam protection features",
+     "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:android",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer"
+   ],
+   "term": "Android"
+  },
+  {
+   "articles": [
+    {
+     "id": "445d49d94fec4cad",
+     "source": "BleepingComputer",
+     "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+     "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants"
+    },
+    {
+     "id": "26f092ff965d7517",
+     "source": "BleepingComputer",
+     "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud"
+    }
+   ],
+   "axis": "H1",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:entra",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer"
+   ],
+   "term": "Entra"
+  },
+  {
+   "articles": [
+    {
+     "id": "9c7a4a674eca5f11",
+     "source": "BleepingComputer",
+     "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+     "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads"
+    },
+    {
+     "id": "b598add445032032",
+     "source": "BleepingComputer",
+     "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:facebook",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer"
+   ],
+   "term": "Facebook"
+  },
+  {
+   "articles": [
+    {
+     "id": "e25efdb6416d3781",
+     "source": "BleepingComputer",
+     "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules"
+    },
+    {
+     "id": "dcfb10888b4cb3bf",
+     "source": "The Hacker News",
+     "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+     "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:ipv6",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "term": "IPv6"
+  },
+  {
+   "articles": [
+    {
+     "id": "4d6752de58a46c45",
+     "source": "BleepingComputer",
+     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
+    },
+    {
+     "id": "8c9e07c24d82057a",
+     "source": "The Hacker News",
+     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+     "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:jetbrains",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "term": "JetBrains"
+  },
+  {
+   "articles": [
+    {
+     "id": "c73bbbf48813a4cb",
+     "source": "The Hacker News",
+     "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    },
+    {
+     "id": "ec6c699e25ddba5f",
+     "source": "BleepingComputer",
+     "title": "OpenEMR healthcare software bugs exploited for credential theft",
+     "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:openemr",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "term": "OpenEMR"
+  },
+  {
+   "articles": [
+    {
+     "id": "83b2f19f7e73420d",
+     "source": "CERT-FR - Avis",
+     "title": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654"
+    },
+    {
+     "id": "0f590b5bed584f74",
+     "source": "CERT-FR - Avis",
+     "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:openoffice",
+   "kind": "entité",
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    "CERT-FR - Avis"
+   ],
+   "term": "OpenOffice"
+  },
+  {
+   "articles": [
+    {
+     "id": "ae222cd99fc68e81",
+     "source": "BleepingComputer",
+     "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+     "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings"
+    },
+    {
+     "id": "400e7dc88988082e",
+     "source": "The Hacker News",
+     "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+     "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:p-256",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "term": "P-256"
+  },
+  {
+   "articles": [
+    {
+     "id": "5ece0a54bb2e2a81",
+     "source": "The Hacker News",
+     "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+     "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
+    },
+    {
+     "id": "52043a30865f39d0",
+     "source": "CERT-FR - Avis",
+     "title": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:rabbitmq",
+   "kind": "entité",
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "sources": [
+    "CERT-FR - Avis",
+    "The Hacker News"
+   ],
+   "term": "RabbitMQ"
+  },
+  {
+   "articles": [
+    {
+     "id": "d969c555f3b1bf5a",
+     "source": "BleepingComputer",
+     "title": "FBI urges automated defenses against AI-powered cyberattacks",
+     "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks"
+    },
+    {
+     "id": "e079eae8de9187f7",
+     "source": "Unit 42 (Palo Alto Networks)",
+     "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+     "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point"
+    }
+   ],
+   "axis": "H2",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "concept:reponse-incident",
+   "kind": "concept",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "Unit 42 (Palo Alto Networks)"
+   ],
+   "term": "Réponse à incident"
+  },
+  {
+   "articles": [
+    {
+     "id": "3ca4acc89ad7e32d",
+     "source": "CERT-FR - Avis",
+     "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660"
+    },
+    {
+     "id": "30df345d5b4fcf96",
+     "source": "Wiz Blog",
+     "title": "Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands",
+     "url": "https://www.wiz.io/blog/wiz-at-reinvent-2026"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:secure",
+   "kind": "entité",
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "sources": [
+    "CERT-FR - Avis",
+    "Wiz Blog"
+   ],
+   "term": "Secure"
+  },
+  {
+   "articles": [
+    {
+     "id": "3ca4acc89ad7e32d",
+     "source": "CERT-FR - Avis",
+     "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660"
+    },
+    {
+     "id": "fd0a630652f50646",
+     "source": "CERT-FR - Avis",
+     "title": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:service",
+   "kind": "entité",
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    "CERT-FR - Avis"
+   ],
+   "term": "Service"
+  },
+  {
+   "articles": [
+    {
+     "id": "4d6752de58a46c45",
+     "source": "BleepingComputer",
+     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
+    },
+    {
+     "id": "8c9e07c24d82057a",
+     "source": "The Hacker News",
+     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+     "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:teamcity",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "term": "TeamCity"
+  },
+  {
+   "articles": [
+    {
+     "id": "fb83346b4abe235d",
+     "source": "BleepingComputer",
+     "title": "New TZRat Android malware silently livestreams victims’ screens",
+     "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens"
+    },
+    {
+     "id": "b2659a44053d01c8",
+     "source": "The Hacker News",
+     "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+     "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:tzrat",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "term": "TZRat"
+  },
+  {
+   "articles": [
+    {
+     "id": "a201ff6868516883",
+     "source": "BleepingComputer",
+     "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+     "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions"
+    },
+    {
+     "id": "c703e7c4e607a050",
+     "source": "The Hacker News",
+     "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+     "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:whatsapp",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "term": "WhatsApp"
+  },
+  {
+   "articles": [
+    {
+     "id": "dcfb10888b4cb3bf",
+     "source": "The Hacker News",
+     "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+     "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+    },
+    {
+     "id": "8fa00f315dca2190",
+     "source": "The Hacker News",
+     "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+     "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:year-old",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "The Hacker News"
+   ],
+   "term": "Year-Old"
+  }
+ ],
  "sources": [
   {
    "articles": 2,
@@ -3336,19 +3946,19 @@
    "type": "presse"
   },
   {
-   "articles": 123,
+   "articles": 126,
    "authority": 58.7,
    "country": "US",
    "credibilite": 67.0,
-   "efficacite": 65.7,
+   "efficacite": 66.4,
    "nouveaute": 99.2,
    "org": "BleepingComputer",
-   "pertinence": 33.3,
+   "pertinence": 34.1,
    "referenced": true,
    "reprise": 1.6,
    "source": "BleepingComputer",
-   "sqs": 64.7,
-   "ttri_h": 7.8,
+   "sqs": 65.1,
+   "ttri_h": 7.4,
    "type": "presse"
   },
   {
@@ -3384,7 +3994,7 @@
    "type": "recherche"
   },
   {
-   "articles": 2,
+   "articles": 1,
    "authority": 65.0,
    "country": "US",
    "credibilite": 80.0,
