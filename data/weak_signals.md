@@ -413,3 +413,33 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:exchange -->
+## 2026-W50 · Exchange (H4)
+
+- **Signal** : « Exchange » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer.
+- **Articles** : [CISA orders feds to mitigate exploited Exchange flaw by Thursday](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday) ; [Microsoft warns of Exchange Server zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:hashicorp -->
+## 2026-W50 · HashiCorp (H4)
+
+- **Signal** : « HashiCorp » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI A](https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html) ; [HashiCorp GitHub breach exposes keys used to publish software](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:inesia -->
+## 2026-W50 · INESIA (H3)
+
+- **Signal** : « INESIA » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par ANSSI - Actualités.
+- **Articles** : [Retour sur la journée scientifique de l’INESIA](https://cyber.gouv.fr/actualites/retour-sur-la-journee-scientifique-de-linesia) ; [Retour sur la journée sur l’évaluation et la sécurité de l’IA organisée par l’IN](https://cyber.gouv.fr/actualites/retour-sur-la-journee-evaluation-securite-ia-de-linesia)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
