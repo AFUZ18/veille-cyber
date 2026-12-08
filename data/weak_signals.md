@@ -373,3 +373,43 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:doordash -->
+## 2026-W50 · DoorDash (H4)
+
+- **Signal** : « DoorDash » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer.
+- **Articles** : [DoorDash hack allegedly exposed 274 million email addresses](https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses) ; [DoorDash discloses data breach caused by AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:energy -->
+## 2026-W50 · Energy (H4)
+
+- **Signal** : « Energy » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer.
+- **Articles** : [LG Energy Solution cyberattack disrupts global production](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production) ; [NRG Energy discloses data breach exposing customer information](https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:ml-kem -->
+## 2026-W50 · ML-KEM (H1)
+
+- **Signal** : « ML-KEM » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par AWS Security Blog, The Hacker News.
+- **Articles** : [Using ML-KEM keys in AWS KMS to replace RSA encryption](https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption) ; [Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Pra](https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:teamviewer -->
+## 2026-W50 · TeamViewer (H4)
+
+- **Signal** : « TeamViewer » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Executi](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html) ; [TeamViewer urges customers to patch max severity RCE chain](https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
