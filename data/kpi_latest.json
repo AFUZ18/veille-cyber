@@ -7,7 +7,7 @@
    "kpi": "D1_utilisations",
    "kpi_nom": "Utilisations de l'information collectée",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-08T18:42:55Z",
+   "last_seen": "2026-12-09T11:37:10Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -19,8 +19,8 @@
    "kpi": "B6_disponibilite_flux",
    "kpi_nom": "Disponibilité des flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-08T18:42:55Z",
-   "periods": 16,
+   "last_seen": "2026-12-09T11:37:10Z",
+   "periods": 17,
    "status": "ouverte",
    "sujet": null
   },
@@ -31,8 +31,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-08T18:42:55Z",
-   "periods": 27,
+   "last_seen": "2026-12-09T11:37:10Z",
+   "periods": 28,
    "status": "ouverte",
    "sujet": "13Cubed (YouTube)"
   },
@@ -43,8 +43,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-08T18:42:55Z",
-   "periods": 27,
+   "last_seen": "2026-12-09T11:37:10Z",
+   "periods": 28,
    "status": "ouverte",
    "sujet": "Cloud Security Alliance"
   },
@@ -55,8 +55,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-08T18:42:55Z",
-   "periods": 27,
+   "last_seen": "2026-12-09T11:37:10Z",
+   "periods": 28,
    "status": "ouverte",
    "sujet": "Dark Reading"
   },
@@ -67,8 +67,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-08T18:42:55Z",
-   "periods": 27,
+   "last_seen": "2026-12-09T11:37:10Z",
+   "periods": 28,
    "status": "ouverte",
    "sujet": "HiddenLayer Blog"
   },
@@ -79,8 +79,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-08T18:42:55Z",
-   "periods": 27,
+   "last_seen": "2026-12-09T11:37:10Z",
+   "periods": 28,
    "status": "ouverte",
    "sujet": "LeMagIT"
   },
@@ -91,8 +91,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-08T18:42:55Z",
-   "periods": 27,
+   "last_seen": "2026-12-09T11:37:10Z",
+   "periods": 28,
    "status": "ouverte",
    "sujet": "NIST - Cybersecurity news"
   },
@@ -103,8 +103,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-08T18:42:55Z",
-   "periods": 27,
+   "last_seen": "2026-12-09T11:37:10Z",
+   "periods": 28,
    "status": "ouverte",
    "sujet": "Orca Security Blog"
   },
@@ -115,8 +115,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-08T18:42:55Z",
-   "periods": 27,
+   "last_seen": "2026-12-09T11:37:10Z",
+   "periods": 28,
    "status": "ouverte",
    "sujet": "SANS Blog (DFIR)"
   },
@@ -127,8 +127,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-08T18:42:55Z",
-   "periods": 27,
+   "last_seen": "2026-12-09T11:37:10Z",
+   "periods": 28,
    "status": "ouverte",
    "sujet": "SANS Internet Storm Center"
   },
@@ -139,8 +139,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-08T18:42:55Z",
-   "periods": 27,
+   "last_seen": "2026-12-09T11:37:10Z",
+   "periods": 28,
    "status": "ouverte",
    "sujet": "Sysdig Blog"
   },
@@ -151,8 +151,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-08T18:42:55Z",
-   "periods": 27,
+   "last_seen": "2026-12-09T11:37:10Z",
+   "periods": 28,
    "status": "ouverte",
    "sujet": "ZATAZ"
   },
@@ -163,7 +163,7 @@
    "kpi": "B5_delai_reception",
    "kpi_nom": "Délai de réception de l'information (TTRI)",
    "kpi_status": "orange",
-   "last_seen": "2026-12-08T18:42:55Z",
+   "last_seen": "2026-12-09T11:37:10Z",
    "periods": 3,
    "status": "ouverte",
    "sujet": null
@@ -175,7 +175,7 @@
    "kpi": "F1_part_max_source",
    "kpi_nom": "Part de la source la plus représentée",
    "kpi_status": "orange",
-   "last_seen": "2026-12-08T18:42:55Z",
+   "last_seen": "2026-12-09T11:37:10Z",
    "periods": 3,
    "status": "ouverte",
    "sujet": null
@@ -187,7 +187,7 @@
    "kpi": "F2_concentration_hhi",
    "kpi_nom": "Indice de concentration des sources (Herfindahl)",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-08T18:42:55Z",
+   "last_seen": "2026-12-09T11:37:10Z",
    "periods": 3,
    "status": "ouverte",
    "sujet": null
@@ -199,7 +199,7 @@
    "kpi": "D2_signaux_transformes",
    "kpi_nom": "Signaux faibles transformés en action ou hypothèse",
    "kpi_status": "orange",
-   "last_seen": "2026-12-08T18:42:55Z",
+   "last_seen": "2026-12-09T11:37:10Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -211,13 +211,13 @@
    "kpi": "F5_part_sources_francaises",
    "kpi_nom": "Part des sources françaises",
    "kpi_status": "orange",
-   "last_seen": "2026-12-08T18:42:55Z",
+   "last_seen": "2026-12-09T11:37:10Z",
    "periods": 3,
    "status": "ouverte",
    "sujet": null
   }
  ],
- "generated_at": "2026-12-08T18:42:55Z",
+ "generated_at": "2026-12-09T11:37:10Z",
  "kpis": [
   {
    "action": "Axe {sujet} : revoir les mots-clés du thème et les sources peu pertinentes de l'axe.",
@@ -306,6 +306,10 @@
      [
       "2026-12-08",
       95.1
+     ],
+     [
+      "2026-12-09",
+      95.0
      ]
     ],
     "H2": [
@@ -372,6 +376,10 @@
      [
       "2026-12-08",
       96.6
+     ],
+     [
+      "2026-12-09",
+      95.7
      ]
     ],
     "H3": [
@@ -438,6 +446,10 @@
      [
       "2026-12-08",
       92.3
+     ],
+     [
+      "2026-12-09",
+      92.6
      ]
     ],
     "H4": [
@@ -504,25 +516,29 @@
      [
       "2026-12-08",
       61.5
+     ],
+     [
+      "2026-12-09",
+      58.5
      ]
     ]
    },
    "subs": {
     "H1": {
      "status": "vert",
-     "value": 95.1
+     "value": 95.0
     },
     "H2": {
      "status": "vert",
-     "value": 96.6
+     "value": 95.7
     },
     "H3": {
      "status": "vert",
-     "value": 92.3
+     "value": 92.6
     },
     "H4": {
      "status": "vert",
-     "value": 61.5
+     "value": 58.5
     }
    },
    "trend": [
@@ -589,25 +605,29 @@
     [
      "2026-12-08",
      64.1
+    ],
+    [
+     "2026-12-09",
+     61.0
     ]
    ],
    "unite": "%",
-   "value": 64.1
+   "value": 61.0
   },
   {
    "action": "Axe {sujet} sous-couvert : ajouter au moins une source spécialisée sur cet axe (feeds.yaml).",
    "cible": 100,
    "details": {
     "H1": {
-     "articles_pertinents": 39,
+     "articles_pertinents": 38,
      "cible_hebdo": 10
     },
     "H2": {
-     "articles_pertinents": 28,
+     "articles_pertinents": 22,
      "cible_hebdo": 4
     },
     "H3": {
-     "articles_pertinents": 24,
+     "articles_pertinents": 25,
      "cible_hebdo": 3
     },
     "H4": {
@@ -698,6 +718,10 @@
      [
       "2026-12-08",
       390.0
+     ],
+     [
+      "2026-12-09",
+      380.0
      ]
     ],
     "H2": [
@@ -764,6 +788,10 @@
      [
       "2026-12-08",
       700.0
+     ],
+     [
+      "2026-12-09",
+      550.0
      ]
     ],
     "H3": [
@@ -830,6 +858,10 @@
      [
       "2026-12-08",
       800.0
+     ],
+     [
+      "2026-12-09",
+      833.3
      ]
     ],
     "H4": [
@@ -896,21 +928,25 @@
      [
       "2026-12-08",
       640.0
+     ],
+     [
+      "2026-12-09",
+      640.0
      ]
     ]
    },
    "subs": {
     "H1": {
      "status": "vert",
-     "value": 390.0
+     "value": 380.0
     },
     "H2": {
      "status": "vert",
-     "value": 700.0
+     "value": 550.0
     },
     "H3": {
      "status": "vert",
-     "value": 800.0
+     "value": 833.3
     },
     "H4": {
      "status": "vert",
@@ -981,10 +1017,14 @@
     [
      "2026-12-08",
      390.0
+    ],
+    [
+     "2026-12-09",
+     380.0
     ]
    ],
    "unite": "%",
-   "value": 390.0
+   "value": 380.0
   },
   {
    "action": "Trop d'articles hors sujet consultés : renforcer les exclusions (themes.yaml > exclusions).",
@@ -1072,6 +1112,10 @@
     ],
     [
      "2026-12-08",
+     null
+    ],
+    [
+     "2026-12-09",
      null
     ]
    ],
@@ -1165,10 +1209,14 @@
     [
      "2026-12-08",
      76.1
+    ],
+    [
+     "2026-12-09",
+     76.5
     ]
    ],
    "unite": "/100",
-   "value": 76.1
+   "value": 76.5
   },
   {
    "action": "Source « {sujet} » sous le score de qualité cible depuis 4 semaines : la remplacer ou la désactiver (feeds.yaml).",
@@ -1207,7 +1255,7 @@
     },
     "BleepingComputer": {
      "status": "vert",
-     "value": 64.4
+     "value": 65.0
     },
     "CERT-FR - Alertes": {
      "status": "vert",
@@ -1231,7 +1279,7 @@
     },
     "Cybermalveillance.gouv.fr - Actualités": {
      "status": "vert",
-     "value": 76.0
+     "value": 82.7
     },
     "Dark Reading": {
      "status": "na",
@@ -1247,7 +1295,7 @@
     },
     "Krebs on Security": {
      "status": "rouge",
-     "value": 49.2
+     "value": 49.6
     },
     "LeMagIT": {
      "status": "na",
@@ -1263,7 +1311,7 @@
     },
     "Microsoft Security Blog": {
      "status": "vert",
-     "value": 95.5
+     "value": 95.3
     },
     "NIST - Cybersecurity news": {
      "status": "na",
@@ -1299,7 +1347,7 @@
     },
     "The Hacker News": {
      "status": "vert",
-     "value": 67.8
+     "value": 67.6
     },
     "Trail of Bits Blog": {
      "status": "orange",
@@ -1394,10 +1442,14 @@
     [
      "2026-12-08",
      49.2
+    ],
+    [
+     "2026-12-09",
+     49.6
     ]
    ],
    "unite": "/100",
-   "value": 49.2
+   "value": 49.6
   },
   {
    "action": "Trop d'informations importantes non recoupées : ajouter une source officielle ou de presse indépendante.",
@@ -1486,10 +1538,14 @@
     [
      "2026-12-08",
      80.0
+    ],
+    [
+     "2026-12-09",
+     100.0
     ]
    ],
    "unite": "%",
-   "value": 80.0
+   "value": 100.0
   },
   {
    "action": "Des articles pointent vers des domaines non approuvés : vérifier ces domaines et compléter sources_quality.yaml.",
@@ -1577,6 +1633,10 @@
     ],
     [
      "2026-12-08",
+     0.0
+    ],
+    [
+     "2026-12-09",
      0.0
     ]
    ],
@@ -1670,10 +1730,14 @@
     [
      "2026-12-08",
      9.9
+    ],
+    [
+     "2026-12-09",
+     9.5
     ]
    ],
    "unite": "h",
-   "value": 9.9
+   "value": 9.5
   },
   {
    "action": "Trop de flux en panne : lancer scripts/check_feeds.py et corriger feeds.yaml.",
@@ -1761,6 +1825,10 @@
     ],
     [
      "2026-12-08",
+     67.6
+    ],
+    [
+     "2026-12-09",
      67.6
     ]
    ],
@@ -1991,6 +2059,10 @@
     [
      "2026-12-08",
      67.6
+    ],
+    [
+     "2026-12-09",
+     67.6
     ]
    ],
    "unite": "%",
@@ -2083,6 +2155,10 @@
      [
       "2026-12-08",
       0.0
+     ],
+     [
+      "2026-12-09",
+      0.0
      ]
     ],
     "H2": [
@@ -2149,6 +2225,10 @@
      [
       "2026-12-08",
       1.0
+     ],
+     [
+      "2026-12-09",
+      0.0
      ]
     ],
     "H3": [
@@ -2214,6 +2294,10 @@
      ],
      [
       "2026-12-08",
+      1.0
+     ],
+     [
+      "2026-12-09",
       1.0
      ]
     ],
@@ -2281,6 +2365,10 @@
      [
       "2026-12-08",
       15.0
+     ],
+     [
+      "2026-12-09",
+      13.0
      ]
     ]
    },
@@ -2291,7 +2379,7 @@
     },
     "H2": {
      "status": "info",
-     "value": 1.0
+     "value": 0.0
     },
     "H3": {
      "status": "info",
@@ -2299,7 +2387,7 @@
     },
     "H4": {
      "status": "info",
-     "value": 15.0
+     "value": 13.0
     }
    },
    "trend": [
@@ -2366,10 +2454,14 @@
     [
      "2026-12-08",
      17.0
+    ],
+    [
+     "2026-12-09",
+     14.0
     ]
    ],
    "unite": "signaux",
-   "value": 17.0
+   "value": 14.0
   },
   {
    "action": "La veille est peu utilisée : présenter la synthèse aux équipes et rappeler le lien « Signaler un usage ».",
@@ -2457,6 +2549,10 @@
     ],
     [
      "2026-12-08",
+     0.0
+    ],
+    [
+     "2026-12-09",
      0.0
     ]
    ],
@@ -2550,6 +2646,10 @@
     [
      "2026-12-08",
      0.0
+    ],
+    [
+     "2026-12-09",
+     0.0
     ]
    ],
    "unite": "signaux",
@@ -2559,7 +2659,7 @@
    "action": "Taux de transformation faible : prioriser les signaux faibles en revue et formuler des hypothèses.",
    "cible": 20,
    "details": {
-    "detectes": 26,
+    "detectes": 28,
     "transformes": 0
    },
    "famille": "D",
@@ -2645,6 +2745,10 @@
     [
      "2026-12-08",
      0.0
+    ],
+    [
+     "2026-12-09",
+     0.0
     ]
    ],
    "unite": "%",
@@ -2675,11 +2779,11 @@
    "subs": {
     "en": {
      "status": "info",
-     "value": 83.4
+     "value": 87.2
     },
     "fr": {
      "status": "info",
-     "value": 16.6
+     "value": 12.8
     }
    },
    "trend": [
@@ -2746,10 +2850,14 @@
     [
      "2026-12-08",
      83.4
+    ],
+    [
+     "2026-12-09",
+     87.2
     ]
    ],
    "unite": "%",
-   "value": 83.4
+   "value": 87.2
   },
   {
    "action": "Des articles ont subi plusieurs étapes de traduction : vérifier src/summarize.py.",
@@ -2837,6 +2945,10 @@
     ],
     [
      "2026-12-08",
+     100.0
+    ],
+    [
+     "2026-12-09",
      100.0
     ]
    ],
@@ -2930,10 +3042,14 @@
     [
      "2026-12-08",
      9.4
+    ],
+    [
+     "2026-12-09",
+     8.0
     ]
    ],
    "unite": "%",
-   "value": 9.4
+   "value": 8.0
   },
   {
    "action": "Une source pèse trop dans la veille : réduire max_entries_per_feed ou ajouter des sources sur ses sujets.",
@@ -3024,10 +3140,14 @@
     [
      "2026-12-08",
      34.3
+    ],
+    [
+     "2026-12-09",
+     37.4
     ]
    ],
    "unite": "%",
-   "value": 34.3
+   "value": 37.4
   },
   {
    "action": "Veille trop concentrée sur quelques sources : diversifier le panel.",
@@ -3116,10 +3236,14 @@
     [
      "2026-12-08",
      2090
+    ],
+    [
+     "2026-12-09",
+     2332
     ]
    ],
    "unite": "points",
-   "value": 2090
+   "value": 2332
   },
   {
    "action": "",
@@ -3146,27 +3270,27 @@
    "subs": {
     "communauté": {
      "status": "info",
-     "value": 0.6
+     "value": 1.1
     },
     "officielle": {
      "status": "info",
-     "value": 22.7
+     "value": 18.7
     },
     "outil": {
      "status": "info",
-     "value": 0.6
+     "value": 0.5
     },
     "presse": {
      "status": "info",
-     "value": 59.7
+     "value": 64.7
     },
     "recherche": {
      "status": "info",
-     "value": 4.4
+     "value": 2.7
     },
     "éditeur": {
      "status": "info",
-     "value": 12.2
+     "value": 12.3
     }
    },
    "trend": [
@@ -3233,10 +3357,14 @@
     [
      "2026-12-08",
      12.2
+    ],
+    [
+     "2026-12-09",
+     12.3
     ]
    ],
    "unite": "%",
-   "value": 12.2
+   "value": 12.3
   },
   {
    "action": "",
@@ -3263,19 +3391,19 @@
    "subs": {
     "CA": {
      "status": "info",
-     "value": 1.7
+     "value": 1.6
     },
     "FR": {
      "status": "info",
-     "value": 16.6
+     "value": 12.8
     },
     "IN": {
      "status": "info",
-     "value": 25.4
+     "value": 27.3
     },
     "US": {
      "status": "info",
-     "value": 56.4
+     "value": 58.3
     }
    },
    "trend": [
@@ -3342,10 +3470,14 @@
     [
      "2026-12-08",
      56.4
+    ],
+    [
+     "2026-12-09",
+     58.3
     ]
    ],
    "unite": "%",
-   "value": 56.4
+   "value": 58.3
   },
   {
    "action": "Biais géographique : ajouter des sources françaises (presse, CERT sectoriels, CLUSIF…).",
@@ -3434,85 +3566,36 @@
     [
      "2026-12-08",
      16.6
+    ],
+    [
+     "2026-12-09",
+     12.8
     ]
    ],
    "unite": "%",
-   "value": 16.6
+   "value": 12.8
   }
  ],
  "signals": [
   {
    "articles": [
     {
-     "id": "940dbabdc7e32f79",
-     "source": "The Hacker News",
-     "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-     "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+     "id": "aca43a42acb27f65",
+     "source": "BleepingComputer",
+     "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks"
     },
     {
-     "id": "d969c555f3b1bf5a",
-     "source": "BleepingComputer",
-     "title": "FBI urges automated defenses against AI-powered cyberattacks",
-     "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks"
-    },
-    {
-     "id": "31511d391d9f2540",
-     "source": "BleepingComputer",
-     "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"
-    },
-    {
-     "id": "61a159ed73a3d2da",
-     "source": "BleepingComputer",
-     "title": "American Bar Association battles AI-powered cyberattack",
-     "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack"
-    },
-    {
-     "id": "6e33af26d65f2a83",
-     "source": "BleepingComputer",
-     "title": "UK probes suspected AI-powered cyberattack on pensions department",
-     "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department"
-    }
-   ],
-   "axis": "H4",
-   "baseline_weekly": 0.78,
-   "count_week": 5,
-   "key": "entity:ai-powered",
-   "kind": "entité",
-   "languages": [
-    "en"
-   ],
-   "sources": [
-    "BleepingComputer",
-    "The Hacker News"
-   ],
-   "term": "AI-Powered"
-  },
-  {
-   "articles": [
-    {
-     "id": "04d909f1550a7b61",
+     "id": "3be92a96262d42fd",
      "source": "CERT-FR - Avis",
-     "title": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687"
-    },
-    {
-     "id": "fb83346b4abe235d",
-     "source": "BleepingComputer",
-     "title": "New TZRat Android malware silently livestreams victims’ screens",
-     "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens"
-    },
-    {
-     "id": "1d5a342049d9f5b4",
-     "source": "BleepingComputer",
-     "title": "Google upgrades Android security and scam protection features",
-     "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features"
+     "title": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685"
     }
    ],
    "axis": "H4",
    "baseline_weekly": 0.0,
-   "count_week": 3,
-   "key": "entity:android",
+   "count_week": 2,
+   "key": "entity:apereo",
    "kind": "entité",
    "languages": [
     "en",
@@ -3522,41 +3605,36 @@
     "BleepingComputer",
     "CERT-FR - Avis"
    ],
-   "term": "Android"
+   "term": "Apereo"
   },
   {
    "articles": [
     {
-     "id": "67437944d09646a5",
-     "source": "BleepingComputer",
-     "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-     "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams"
+     "id": "177e685bdb95002a",
+     "source": "Microsoft Security Blog",
+     "title": "ClickFix campaign targets crypto users with AI coding agent",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent"
     },
     {
-     "id": "b598add445032032",
+     "id": "7fb3d9e122975ff7",
      "source": "BleepingComputer",
-     "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-     "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts"
-    },
-    {
-     "id": "ac11b42721464202",
-     "source": "BleepingComputer",
-     "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-     "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors"
+     "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+     "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains"
     }
    ],
    "axis": "H4",
    "baseline_weekly": 0.0,
-   "count_week": 3,
-   "key": "entity:store",
+   "count_week": 2,
+   "key": "entity:clickfix",
    "kind": "entité",
    "languages": [
     "en"
    ],
    "sources": [
-    "BleepingComputer"
+    "BleepingComputer",
+    "Microsoft Security Blog"
    ],
-   "term": "Store"
+   "term": "ClickFix"
   },
   {
    "articles": [
@@ -3846,35 +3924,6 @@
   {
    "articles": [
     {
-     "id": "d969c555f3b1bf5a",
-     "source": "BleepingComputer",
-     "title": "FBI urges automated defenses against AI-powered cyberattacks",
-     "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks"
-    },
-    {
-     "id": "e079eae8de9187f7",
-     "source": "Unit 42 (Palo Alto Networks)",
-     "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
-     "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point"
-    }
-   ],
-   "axis": "H2",
-   "baseline_weekly": 0.0,
-   "count_week": 2,
-   "key": "concept:reponse-incident",
-   "kind": "concept",
-   "languages": [
-    "en"
-   ],
-   "sources": [
-    "BleepingComputer",
-    "Unit 42 (Palo Alto Networks)"
-   ],
-   "term": "Réponse à incident"
-  },
-  {
-   "articles": [
-    {
      "id": "4d6752de58a46c45",
      "source": "BleepingComputer",
      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
@@ -3929,40 +3978,11 @@
     "The Hacker News"
    ],
    "term": "TeamViewer"
-  },
-  {
-   "articles": [
-    {
-     "id": "fb83346b4abe235d",
-     "source": "BleepingComputer",
-     "title": "New TZRat Android malware silently livestreams victims’ screens",
-     "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens"
-    },
-    {
-     "id": "b2659a44053d01c8",
-     "source": "The Hacker News",
-     "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-     "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
-    }
-   ],
-   "axis": "H4",
-   "baseline_weekly": 0.0,
-   "count_week": 2,
-   "key": "entity:tzrat",
-   "kind": "entité",
-   "languages": [
-    "en"
-   ],
-   "sources": [
-    "BleepingComputer",
-    "The Hacker News"
-   ],
-   "term": "TZRat"
   }
  ],
  "sources": [
   {
-   "articles": 2,
+   "articles": 1,
    "authority": 71.0,
    "country": "FR",
    "credibilite": 92.0,
@@ -3994,22 +4014,6 @@
    "type": "officielle"
   },
   {
-   "articles": 17,
-   "authority": 67.5,
-   "country": "US",
-   "credibilite": 82.0,
-   "efficacite": 100.0,
-   "nouveaute": 100.0,
-   "org": "Microsoft",
-   "pertinence": 100.0,
-   "referenced": true,
-   "reprise": 5.9,
-   "source": "Microsoft Security Blog",
-   "sqs": 95.5,
-   "ttri_h": 5.0,
-   "type": "éditeur"
-  },
-  {
    "articles": 41,
    "authority": 73.5,
    "country": "US",
@@ -4024,6 +4028,22 @@
    "sqs": 95.5,
    "ttri_h": 10.5,
    "type": "officielle"
+  },
+  {
+   "articles": 18,
+   "authority": 67.4,
+   "country": "US",
+   "credibilite": 82.0,
+   "efficacite": 99.0,
+   "nouveaute": 100.0,
+   "org": "Microsoft",
+   "pertinence": 100.0,
+   "referenced": true,
+   "reprise": 5.6,
+   "source": "Microsoft Security Blog",
+   "sqs": 95.3,
+   "ttri_h": 7.4,
+   "type": "éditeur"
   },
   {
    "articles": 17,
@@ -4058,19 +4078,19 @@
    "type": "officielle"
   },
   {
-   "articles": 40,
+   "articles": 41,
    "authority": 63.5,
    "country": "US",
    "credibilite": 77.0,
    "efficacite": 98.8,
    "nouveaute": 100.0,
    "org": "Amazon",
-   "pertinence": 97.5,
+   "pertinence": 97.6,
    "referenced": true,
    "reprise": 0.0,
    "source": "AWS Security Blog",
    "sqs": 93.3,
-   "ttri_h": 4.4,
+   "ttri_h": 4.9,
    "type": "éditeur"
   },
   {
@@ -4106,6 +4126,22 @@
    "type": "éditeur"
   },
   {
+   "articles": 3,
+   "authority": 67.0,
+   "country": "FR",
+   "credibilite": 84.0,
+   "efficacite": 83.3,
+   "nouveaute": 100.0,
+   "org": "GIP ACYMA",
+   "pertinence": 66.7,
+   "referenced": true,
+   "reprise": 0.0,
+   "source": "Cybermalveillance.gouv.fr - Actualités",
+   "sqs": 82.7,
+   "ttri_h": 0.2,
+   "type": "officielle"
+  },
+  {
    "articles": 28,
    "authority": 60.0,
    "country": "US",
@@ -4122,51 +4158,35 @@
    "type": "éditeur"
   },
   {
-   "articles": 4,
-   "authority": 67.0,
-   "country": "FR",
-   "credibilite": 84.0,
-   "efficacite": 75.0,
-   "nouveaute": 100.0,
-   "org": "GIP ACYMA",
-   "pertinence": 50.0,
-   "referenced": true,
-   "reprise": 0.0,
-   "source": "Cybermalveillance.gouv.fr - Actualités",
-   "sqs": 76.0,
-   "ttri_h": 0.2,
-   "type": "officielle"
-  },
-  {
-   "articles": 148,
-   "authority": 54.0,
+   "articles": 156,
+   "authority": 54.1,
    "country": "IN",
    "credibilite": 57.0,
-   "efficacite": 75.1,
-   "nouveaute": 93.2,
+   "efficacite": 74.6,
+   "nouveaute": 93.6,
    "org": "The Hacker News",
-   "pertinence": 50.7,
+   "pertinence": 50.0,
    "referenced": true,
-   "reprise": 8.8,
+   "reprise": 9.0,
    "source": "The Hacker News",
-   "sqs": 67.8,
+   "sqs": 67.6,
    "ttri_h": 10.3,
    "type": "presse"
   },
   {
-   "articles": 145,
-   "authority": 58.7,
+   "articles": 159,
+   "authority": 58.6,
    "country": "US",
    "credibilite": 67.0,
-   "efficacite": 65.5,
-   "nouveaute": 98.6,
+   "efficacite": 65.9,
+   "nouveaute": 98.1,
    "org": "BleepingComputer",
-   "pertinence": 33.1,
+   "pertinence": 35.2,
    "referenced": true,
-   "reprise": 2.1,
+   "reprise": 2.5,
    "source": "BleepingComputer",
-   "sqs": 64.4,
-   "ttri_h": 7.8,
+   "sqs": 65.0,
+   "ttri_h": 8.7,
    "type": "presse"
   },
   {
@@ -4250,19 +4270,19 @@
    "type": "outil"
   },
   {
-   "articles": 5,
+   "articles": 6,
    "authority": 56.5,
    "country": "US",
    "credibilite": 63.0,
-   "efficacite": 42.2,
+   "efficacite": 44.2,
    "nouveaute": 100.0,
    "org": "Brian Krebs",
    "pertinence": 0.0,
    "referenced": true,
    "reprise": 0.0,
    "source": "Krebs on Security",
-   "sqs": 49.2,
-   "ttri_h": 16.3,
+   "sqs": 49.6,
+   "ttri_h": 13.6,
    "type": "communauté"
   },
   {
