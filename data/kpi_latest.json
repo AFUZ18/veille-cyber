@@ -7,7 +7,7 @@
    "kpi": "D1_utilisations",
    "kpi_nom": "Utilisations de l'information collectée",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-10T03:15:00Z",
+   "last_seen": "2026-12-10T22:59:40Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -19,7 +19,7 @@
    "kpi": "B6_disponibilite_flux",
    "kpi_nom": "Disponibilité des flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-10T03:15:00Z",
+   "last_seen": "2026-12-10T22:59:40Z",
    "periods": 18,
    "status": "ouverte",
    "sujet": null
@@ -31,8 +31,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-10T03:15:00Z",
-   "periods": 29,
+   "last_seen": "2026-12-10T22:59:40Z",
+   "periods": 30,
    "status": "ouverte",
    "sujet": "13Cubed (YouTube)"
   },
@@ -43,8 +43,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-10T03:15:00Z",
-   "periods": 29,
+   "last_seen": "2026-12-10T22:59:40Z",
+   "periods": 30,
    "status": "ouverte",
    "sujet": "Cloud Security Alliance"
   },
@@ -55,8 +55,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-10T03:15:00Z",
-   "periods": 29,
+   "last_seen": "2026-12-10T22:59:40Z",
+   "periods": 30,
    "status": "ouverte",
    "sujet": "Dark Reading"
   },
@@ -67,8 +67,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-10T03:15:00Z",
-   "periods": 29,
+   "last_seen": "2026-12-10T22:59:40Z",
+   "periods": 30,
    "status": "ouverte",
    "sujet": "HiddenLayer Blog"
   },
@@ -79,8 +79,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-10T03:15:00Z",
-   "periods": 29,
+   "last_seen": "2026-12-10T22:59:40Z",
+   "periods": 30,
    "status": "ouverte",
    "sujet": "LeMagIT"
   },
@@ -91,8 +91,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-10T03:15:00Z",
-   "periods": 29,
+   "last_seen": "2026-12-10T22:59:40Z",
+   "periods": 30,
    "status": "ouverte",
    "sujet": "NIST - Cybersecurity news"
   },
@@ -103,8 +103,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-10T03:15:00Z",
-   "periods": 29,
+   "last_seen": "2026-12-10T22:59:40Z",
+   "periods": 30,
    "status": "ouverte",
    "sujet": "Orca Security Blog"
   },
@@ -115,8 +115,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-10T03:15:00Z",
-   "periods": 29,
+   "last_seen": "2026-12-10T22:59:40Z",
+   "periods": 30,
    "status": "ouverte",
    "sujet": "SANS Blog (DFIR)"
   },
@@ -127,8 +127,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-10T03:15:00Z",
-   "periods": 29,
+   "last_seen": "2026-12-10T22:59:40Z",
+   "periods": 30,
    "status": "ouverte",
    "sujet": "SANS Internet Storm Center"
   },
@@ -139,8 +139,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-10T03:15:00Z",
-   "periods": 29,
+   "last_seen": "2026-12-10T22:59:40Z",
+   "periods": 30,
    "status": "ouverte",
    "sujet": "Sysdig Blog"
   },
@@ -151,8 +151,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-10T03:15:00Z",
-   "periods": 29,
+   "last_seen": "2026-12-10T22:59:40Z",
+   "periods": 30,
    "status": "ouverte",
    "sujet": "ZATAZ"
   },
@@ -163,7 +163,7 @@
    "kpi": "B5_delai_reception",
    "kpi_nom": "Délai de réception de l'information (TTRI)",
    "kpi_status": "orange",
-   "last_seen": "2026-12-10T03:15:00Z",
+   "last_seen": "2026-12-10T22:59:40Z",
    "periods": 3,
    "status": "ouverte",
    "sujet": null
@@ -175,7 +175,7 @@
    "kpi": "F1_part_max_source",
    "kpi_nom": "Part de la source la plus représentée",
    "kpi_status": "orange",
-   "last_seen": "2026-12-10T03:15:00Z",
+   "last_seen": "2026-12-10T22:59:40Z",
    "periods": 3,
    "status": "ouverte",
    "sujet": null
@@ -187,7 +187,7 @@
    "kpi": "F2_concentration_hhi",
    "kpi_nom": "Indice de concentration des sources (Herfindahl)",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-10T03:15:00Z",
+   "last_seen": "2026-12-10T22:59:40Z",
    "periods": 3,
    "status": "ouverte",
    "sujet": null
@@ -199,7 +199,7 @@
    "kpi": "D2_signaux_transformes",
    "kpi_nom": "Signaux faibles transformés en action ou hypothèse",
    "kpi_status": "orange",
-   "last_seen": "2026-12-10T03:15:00Z",
+   "last_seen": "2026-12-10T22:59:40Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -211,13 +211,13 @@
    "kpi": "F5_part_sources_francaises",
    "kpi_nom": "Part des sources françaises",
    "kpi_status": "orange",
-   "last_seen": "2026-12-10T03:15:00Z",
+   "last_seen": "2026-12-10T22:59:40Z",
    "periods": 3,
    "status": "ouverte",
    "sujet": null
   }
  ],
- "generated_at": "2026-12-10T03:15:00Z",
+ "generated_at": "2026-12-10T22:59:40Z",
  "kpis": [
   {
    "action": "Axe {sujet} : revoir les mots-clés du thème et les sources peu pertinentes de l'axe.",
@@ -313,7 +313,7 @@
      ],
      [
       "2026-12-10",
-      95.3
+      95.0
      ]
     ],
     "H2": [
@@ -387,7 +387,7 @@
      ],
      [
       "2026-12-10",
-      90.9
+      85.0
      ]
     ],
     "H3": [
@@ -461,7 +461,7 @@
      ],
      [
       "2026-12-10",
-      92.6
+      88.5
      ]
     ],
     "H4": [
@@ -535,26 +535,26 @@
      ],
      [
       "2026-12-10",
-      59.8
+      61.2
      ]
     ]
    },
    "subs": {
     "H1": {
      "status": "vert",
-     "value": 95.3
+     "value": 95.0
     },
     "H2": {
      "status": "vert",
-     "value": 90.9
+     "value": 85.0
     },
     "H3": {
      "status": "vert",
-     "value": 92.6
+     "value": 88.5
     },
     "H4": {
      "status": "vert",
-     "value": 59.8
+     "value": 61.2
     }
    },
    "trend": [
@@ -639,19 +639,19 @@
    "cible": 100,
    "details": {
     "H1": {
-     "articles_pertinents": 41,
+     "articles_pertinents": 38,
      "cible_hebdo": 10
     },
     "H2": {
-     "articles_pertinents": 20,
+     "articles_pertinents": 17,
      "cible_hebdo": 4
     },
     "H3": {
-     "articles_pertinents": 25,
+     "articles_pertinents": 23,
      "cible_hebdo": 3
     },
     "H4": {
-     "articles_pertinents": 98,
+     "articles_pertinents": 109,
      "cible_hebdo": 15
     }
    },
@@ -745,7 +745,7 @@
      ],
      [
       "2026-12-10",
-      410.0
+      380.0
      ]
     ],
     "H2": [
@@ -819,7 +819,7 @@
      ],
      [
       "2026-12-10",
-      500.0
+      425.0
      ]
     ],
     "H3": [
@@ -893,7 +893,7 @@
      ],
      [
       "2026-12-10",
-      833.3
+      766.7
      ]
     ],
     "H4": [
@@ -967,26 +967,26 @@
      ],
      [
       "2026-12-10",
-      653.3
+      726.7
      ]
     ]
    },
    "subs": {
     "H1": {
      "status": "vert",
-     "value": 410.0
+     "value": 380.0
     },
     "H2": {
      "status": "vert",
-     "value": 500.0
+     "value": 425.0
     },
     "H3": {
      "status": "vert",
-     "value": 833.3
+     "value": 766.7
     },
     "H4": {
      "status": "vert",
-     "value": 653.3
+     "value": 726.7
     }
    },
    "trend": [
@@ -1060,11 +1060,11 @@
     ],
     [
      "2026-12-10",
-     410.0
+     380.0
     ]
    ],
    "unite": "%",
-   "value": 410.0
+   "value": 380.0
   },
   {
    "action": "Trop d'articles hors sujet consultés : renforcer les exclusions (themes.yaml > exclusions).",
@@ -1295,7 +1295,7 @@
     },
     "ANSSI - Actualités": {
      "status": "vert",
-     "value": 96.9
+     "value": 96.6
     },
     "AWS Security Blog": {
      "status": "vert",
@@ -1303,15 +1303,15 @@
     },
     "BleepingComputer": {
      "status": "vert",
-     "value": 65.3
+     "value": 64.8
     },
     "CERT-FR - Alertes": {
      "status": "vert",
-     "value": 84.1
+     "value": 86.7
     },
     "CERT-FR - Avis": {
      "status": "vert",
-     "value": 94.3
+     "value": 94.6
     },
     "CERT-FR - Menaces et incidents": {
      "status": "vert",
@@ -1319,7 +1319,7 @@
     },
     "CISA - Cybersecurity Advisories": {
      "status": "vert",
-     "value": 95.4
+     "value": 95.2
     },
     "Cloud Security Alliance": {
      "status": "na",
@@ -1335,7 +1335,7 @@
     },
     "Google Cloud - Security & Identity": {
      "status": "vert",
-     "value": 82.7
+     "value": 82.8
     },
     "HiddenLayer Blog": {
      "status": "na",
@@ -1355,11 +1355,11 @@
     },
     "Magnet Forensics Blog": {
      "status": "orange",
-     "value": 58.2
+     "value": 57.9
     },
     "Microsoft Security Blog": {
      "status": "vert",
-     "value": 95.3
+     "value": 95.5
     },
     "NIST - Cybersecurity news": {
      "status": "na",
@@ -1399,7 +1399,7 @@
     },
     "Trail of Bits Blog": {
      "status": "orange",
-     "value": 54.8
+     "value": 54.6
     },
     "Unit 42 (Palo Alto Networks)": {
      "status": "vert",
@@ -1415,7 +1415,7 @@
     },
     "Wiz Blog": {
      "status": "vert",
-     "value": 77.0
+     "value": 76.5
     },
     "ZATAZ": {
      "status": "na",
@@ -1597,11 +1597,11 @@
     ],
     [
      "2026-12-10",
-     100.0
+     82.4
     ]
    ],
    "unite": "%",
-   "value": 100.0
+   "value": 82.4
   },
   {
    "action": "Des articles pointent vers des domaines non approuvés : vérifier ces domaines et compléter sources_quality.yaml.",
@@ -1797,11 +1797,11 @@
     ],
     [
      "2026-12-10",
-     9.8
+     9.3
     ]
    ],
    "unite": "h",
-   "value": 9.8
+   "value": 9.3
   },
   {
    "action": "Trop de flux en panne : lancer scripts/check_feeds.py et corriger feeds.yaml.",
@@ -2234,7 +2234,7 @@
      ],
      [
       "2026-12-10",
-      0.0
+      1.0
      ]
     ],
     "H2": [
@@ -2456,14 +2456,14 @@
      ],
      [
       "2026-12-10",
-      15.0
+      21.0
      ]
     ]
    },
    "subs": {
     "H1": {
      "status": "info",
-     "value": 0.0
+     "value": 1.0
     },
     "H2": {
      "status": "info",
@@ -2475,7 +2475,7 @@
     },
     "H4": {
      "status": "info",
-     "value": 15.0
+     "value": 21.0
     }
    },
    "trend": [
@@ -2549,11 +2549,11 @@
     ],
     [
      "2026-12-10",
-     16.0
+     23.0
     ]
    ],
    "unite": "signaux",
-   "value": 16.0
+   "value": 23.0
   },
   {
    "action": "La veille est peu utilisée : présenter la synthèse aux équipes et rappeler le lien « Signaler un usage ».",
@@ -2759,7 +2759,7 @@
    "action": "Taux de transformation faible : prioriser les signaux faibles en revue et formuler des hypothèses.",
    "cible": 20,
    "details": {
-    "detectes": 29,
+    "detectes": 41,
     "transformes": 0
    },
    "famille": "D",
@@ -2883,11 +2883,11 @@
    "subs": {
     "en": {
      "status": "info",
-     "value": 87.2
+     "value": 86.1
     },
     "fr": {
      "status": "info",
-     "value": 12.8
+     "value": 13.9
     }
    },
    "trend": [
@@ -2961,11 +2961,11 @@
     ],
     [
      "2026-12-10",
-     87.2
+     86.1
     ]
    ],
    "unite": "%",
-   "value": 87.2
+   "value": 86.1
   },
   {
    "action": "Des articles ont subi plusieurs étapes de traduction : vérifier src/summarize.py.",
@@ -3161,11 +3161,11 @@
     ],
     [
      "2026-12-10",
-     8.0
+     7.0
     ]
    ],
    "unite": "%",
-   "value": 8.0
+   "value": 7.0
   },
   {
    "action": "Une source pèse trop dans la veille : réduire max_entries_per_feed ou ajouter des sources sur ses sujets.",
@@ -3263,11 +3263,11 @@
     ],
     [
      "2026-12-10",
-     36.2
+     34.8
     ]
    ],
    "unite": "%",
-   "value": 36.2
+   "value": 34.8
   },
   {
    "action": "Veille trop concentrée sur quelques sources : diversifier le panel.",
@@ -3363,11 +3363,11 @@
     ],
     [
      "2026-12-10",
-     2347
+     2178
     ]
    ],
    "unite": "points",
-   "value": 2347
+   "value": 2178
   },
   {
    "action": "",
@@ -3398,7 +3398,7 @@
     },
     "officielle": {
      "status": "info",
-     "value": 18.1
+     "value": 22.9
     },
     "outil": {
      "status": "info",
@@ -3406,15 +3406,15 @@
     },
     "presse": {
      "status": "info",
-     "value": 65.4
+     "value": 61.7
     },
     "recherche": {
      "status": "info",
-     "value": 2.7
+     "value": 3.0
     },
     "éditeur": {
      "status": "info",
-     "value": 12.8
+     "value": 11.4
     }
    },
    "trend": [
@@ -3488,11 +3488,11 @@
     ],
     [
      "2026-12-10",
-     12.8
+     11.4
     ]
    ],
    "unite": "%",
-   "value": 12.8
+   "value": 11.4
   },
   {
    "action": "",
@@ -3519,19 +3519,19 @@
    "subs": {
     "CA": {
      "status": "info",
-     "value": 2.1
+     "value": 1.5
     },
     "FR": {
      "status": "info",
-     "value": 12.8
+     "value": 13.9
     },
     "IN": {
      "status": "info",
-     "value": 29.3
+     "value": 26.9
     },
     "US": {
      "status": "info",
-     "value": 55.9
+     "value": 57.7
     }
    },
    "trend": [
@@ -3605,11 +3605,11 @@
     ],
     [
      "2026-12-10",
-     55.9
+     57.7
     ]
    ],
    "unite": "%",
-   "value": 55.9
+   "value": 57.7
   },
   {
    "action": "Biais géographique : ajouter des sources françaises (presse, CERT sectoriels, CLUSIF…).",
@@ -3705,48 +3705,47 @@
     ],
     [
      "2026-12-10",
-     12.8
+     13.9
     ]
    ],
    "unite": "%",
-   "value": 12.8
+   "value": 13.9
   }
  ],
  "signals": [
   {
    "articles": [
     {
-     "id": "f012d9ff435b0dde",
-     "source": "BleepingComputer",
-     "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-     "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data"
+     "id": "37d2927d0d823757",
+     "source": "The Hacker News",
+     "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+     "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
     },
     {
-     "id": "177e685bdb95002a",
-     "source": "Microsoft Security Blog",
-     "title": "ClickFix campaign targets crypto users with AI coding agent",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent"
+     "id": "336e0ce7e8e4586e",
+     "source": "The Hacker News",
+     "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+     "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
     },
     {
-     "id": "7fb3d9e122975ff7",
-     "source": "BleepingComputer",
-     "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-     "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains"
+     "id": "38986ea40c4c163b",
+     "source": "The Hacker News",
+     "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
     }
    ],
    "axis": "H4",
-   "baseline_weekly": 0.0,
+   "baseline_weekly": 0.63,
    "count_week": 3,
-   "key": "entity:clickfix",
+   "key": "entity:cvss",
    "kind": "entité",
    "languages": [
     "en"
    ],
    "sources": [
-    "BleepingComputer",
-    "Microsoft Security Blog"
+    "The Hacker News"
    ],
-   "term": "ClickFix"
+   "term": "CVSS"
   },
   {
    "articles": [
@@ -3786,36 +3785,32 @@
   {
    "articles": [
     {
-     "id": "180c455b0154719c",
-     "source": "The Hacker News",
-     "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-     "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+     "id": "0030c62a64b0019a",
+     "source": "BleepingComputer",
+     "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks"
     },
     {
-     "id": "cb0be675e5d0824c",
-     "source": "The Hacker News",
-     "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-     "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
-    },
-    {
-     "id": "dcfb10888b4cb3bf",
-     "source": "The Hacker News",
-     "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-     "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+     "id": "2acfa3ffea9eb86e",
+     "source": "CERT-FR - Avis",
+     "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716"
     }
    ],
    "axis": "H4",
-   "baseline_weekly": 0.68,
-   "count_week": 3,
-   "key": "entity:year-old",
+   "baseline_weekly": 0.63,
+   "count_week": 2,
+   "key": "entity:alto",
    "kind": "entité",
    "languages": [
-    "en"
+    "en",
+    "fr"
    ],
    "sources": [
-    "The Hacker News"
+    "BleepingComputer",
+    "CERT-FR - Avis"
    ],
-   "term": "Year-Old"
+   "term": "Alto"
   },
   {
    "articles": [
@@ -3846,6 +3841,93 @@
     "CERT-FR - Avis"
    ],
    "term": "Apereo"
+  },
+  {
+   "articles": [
+    {
+     "id": "a230d2539242b1ad",
+     "source": "BleepingComputer",
+     "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks"
+    },
+    {
+     "id": "966e4e6c07e0c93a",
+     "source": "CERT-FR - Avis",
+     "title": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674"
+    }
+   ],
+   "axis": "H1",
+   "baseline_weekly": 0.63,
+   "count_week": 2,
+   "key": "entity:azure",
+   "kind": "entité",
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "CERT-FR - Avis"
+   ],
+   "term": "Azure"
+  },
+  {
+   "articles": [
+    {
+     "id": "f012d9ff435b0dde",
+     "source": "BleepingComputer",
+     "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+     "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data"
+    },
+    {
+     "id": "177e685bdb95002a",
+     "source": "Microsoft Security Blog",
+     "title": "ClickFix campaign targets crypto users with AI coding agent",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.63,
+   "count_week": 2,
+   "key": "entity:clickfix",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "Microsoft Security Blog"
+   ],
+   "term": "ClickFix"
+  },
+  {
+   "articles": [
+    {
+     "id": "6cf55435c0d0b425",
+     "source": "BleepingComputer",
+     "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates"
+    },
+    {
+     "id": "0a98f4aac90a8e91",
+     "source": "BleepingComputer",
+     "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:december",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer"
+   ],
+   "term": "December"
   },
   {
    "articles": [
@@ -3934,30 +4016,32 @@
   {
    "articles": [
     {
-     "id": "9c7a4a674eca5f11",
+     "id": "478d622510d4f890",
      "source": "BleepingComputer",
-     "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-     "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads"
+     "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks"
     },
     {
-     "id": "b598add445032032",
-     "source": "BleepingComputer",
-     "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-     "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts"
+     "id": "a18482a8774ced49",
+     "source": "CERT-FR - Alertes",
+     "title": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021"
     }
    ],
    "axis": "H4",
    "baseline_weekly": 0.0,
    "count_week": 2,
-   "key": "entity:facebook",
+   "key": "entity:fortimanager",
    "kind": "entité",
    "languages": [
-    "en"
+    "en",
+    "fr"
    ],
    "sources": [
-    "BleepingComputer"
+    "BleepingComputer",
+    "CERT-FR - Alertes"
    ],
-   "term": "Facebook"
+   "term": "FortiManager"
   },
   {
    "articles": [
@@ -4019,22 +4103,22 @@
   {
    "articles": [
     {
-     "id": "e25efdb6416d3781",
-     "source": "BleepingComputer",
-     "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules"
+     "id": "37d2927d0d823757",
+     "source": "The Hacker News",
+     "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+     "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
     },
     {
-     "id": "dcfb10888b4cb3bf",
-     "source": "The Hacker News",
-     "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-     "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+     "id": "a83790a6519e7057",
+     "source": "BleepingComputer",
+     "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw"
     }
    ],
    "axis": "H4",
    "baseline_weekly": 0.0,
    "count_week": 2,
-   "key": "entity:ipv6",
+   "key": "entity:itsm",
    "kind": "entité",
    "languages": [
     "en"
@@ -4043,27 +4127,85 @@
     "BleepingComputer",
     "The Hacker News"
    ],
-   "term": "IPv6"
+   "term": "ITSM"
   },
   {
    "articles": [
     {
-     "id": "4d6752de58a46c45",
-     "source": "BleepingComputer",
-     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
+     "id": "8277f082134c7539",
+     "source": "CERT-FR - Avis",
+     "title": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682"
     },
     {
-     "id": "8c9e07c24d82057a",
+     "id": "821394733810a38f",
+     "source": "CERT-FR - Avis",
+     "title": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.63,
+   "count_week": 2,
+   "key": "entity:mongodb",
+   "kind": "entité",
+   "languages": [
+    "fr"
+   ],
+   "sources": [
+    "CERT-FR - Avis"
+   ],
+   "term": "MongoDB"
+  },
+  {
+   "articles": [
+    {
+     "id": "0030c62a64b0019a",
+     "source": "BleepingComputer",
+     "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks"
+    },
+    {
+     "id": "2acfa3ffea9eb86e",
+     "source": "CERT-FR - Avis",
+     "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.63,
+   "count_week": 2,
+   "key": "entity:networks",
+   "kind": "entité",
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "CERT-FR - Avis"
+   ],
+   "term": "Networks"
+  },
+  {
+   "articles": [
+    {
+     "id": "308be684dd6a1e69",
      "source": "The Hacker News",
-     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-     "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+     "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+     "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
+    },
+    {
+     "id": "900f3d1f311fe0aa",
+     "source": "BleepingComputer",
+     "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach"
     }
    ],
    "axis": "H4",
    "baseline_weekly": 0.0,
    "count_week": 2,
-   "key": "entity:jetbrains",
+   "key": "entity:nvidia",
    "kind": "entité",
    "languages": [
     "en"
@@ -4072,7 +4214,36 @@
     "BleepingComputer",
     "The Hacker News"
    ],
-   "term": "JetBrains"
+   "term": "NVIDIA"
+  },
+  {
+   "articles": [
+    {
+     "id": "1019b80de5e9edc9",
+     "source": "The Hacker News",
+     "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+     "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+    },
+    {
+     "id": "f012d9ff435b0dde",
+     "source": "BleepingComputer",
+     "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+     "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:opencode",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "term": "OpenCode"
   },
   {
    "articles": [
@@ -4135,31 +4306,32 @@
   {
    "articles": [
     {
-     "id": "4d6752de58a46c45",
+     "id": "0030c62a64b0019a",
      "source": "BleepingComputer",
-     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents"
+     "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks"
     },
     {
-     "id": "8c9e07c24d82057a",
-     "source": "The Hacker News",
-     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-     "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+     "id": "2acfa3ffea9eb86e",
+     "source": "CERT-FR - Avis",
+     "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716"
     }
    ],
    "axis": "H4",
    "baseline_weekly": 0.0,
    "count_week": 2,
-   "key": "entity:teamcity",
+   "key": "entity:palo",
    "kind": "entité",
    "languages": [
-    "en"
+    "en",
+    "fr"
    ],
    "sources": [
     "BleepingComputer",
-    "The Hacker News"
+    "CERT-FR - Avis"
    ],
-   "term": "TeamCity"
+   "term": "Palo"
   },
   {
    "articles": [
@@ -4189,6 +4361,35 @@
     "The Hacker News"
    ],
    "term": "TeamViewer"
+  },
+  {
+   "articles": [
+    {
+     "id": "0eb9eb4e3d341782",
+     "source": "BleepingComputer",
+     "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+     "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities"
+    },
+    {
+     "id": "6796bc275394c335",
+     "source": "The Hacker News",
+     "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+     "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:turntag",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "term": "TurnTag"
   }
  ],
  "sources": [
@@ -4209,19 +4410,19 @@
    "type": "officielle"
   },
   {
-   "articles": 7,
+   "articles": 8,
    "authority": 71.0,
    "country": "FR",
    "credibilite": 92.0,
-   "efficacite": 94.7,
+   "efficacite": 93.1,
    "nouveaute": 100.0,
    "org": "ANSSI",
    "pertinence": 100.0,
    "referenced": true,
    "reprise": 0.0,
    "source": "ANSSI - Actualités",
-   "sqs": 96.9,
-   "ttri_h": 13.0,
+   "sqs": 96.6,
+   "ttri_h": 15.1,
    "type": "officielle"
   },
   {
@@ -4241,51 +4442,51 @@
    "type": "officielle"
   },
   {
-   "articles": 40,
-   "authority": 73.5,
-   "country": "US",
-   "credibilite": 92.0,
-   "efficacite": 96.6,
-   "nouveaute": 92.5,
-   "org": "CISA",
-   "pertinence": 100.0,
-   "referenced": true,
-   "reprise": 17.5,
-   "source": "CISA - Cybersecurity Advisories",
-   "sqs": 95.4,
-   "ttri_h": 10.5,
-   "type": "officielle"
-  },
-  {
-   "articles": 17,
-   "authority": 67.5,
+   "articles": 18,
+   "authority": 67.4,
    "country": "US",
    "credibilite": 82.0,
-   "efficacite": 99.0,
+   "efficacite": 100.0,
    "nouveaute": 100.0,
    "org": "Microsoft",
    "pertinence": 100.0,
    "referenced": true,
-   "reprise": 5.9,
+   "reprise": 5.6,
    "source": "Microsoft Security Blog",
-   "sqs": 95.3,
-   "ttri_h": 7.4,
+   "sqs": 95.5,
+   "ttri_h": 5.0,
    "type": "éditeur"
   },
   {
-   "articles": 76,
-   "authority": 71.3,
+   "articles": 48,
+   "authority": 73.1,
+   "country": "US",
+   "credibilite": 92.0,
+   "efficacite": 96.3,
+   "nouveaute": 91.7,
+   "org": "CISA",
+   "pertinence": 100.0,
+   "referenced": true,
+   "reprise": 16.7,
+   "source": "CISA - Cybersecurity Advisories",
+   "sqs": 95.2,
+   "ttri_h": 10.9,
+   "type": "officielle"
+  },
+  {
+   "articles": 79,
+   "authority": 71.7,
    "country": "FR",
    "credibilite": 92.0,
-   "efficacite": 84.7,
-   "nouveaute": 97.4,
+   "efficacite": 86.3,
+   "nouveaute": 97.5,
    "org": "ANSSI",
    "pertinence": 100.0,
    "referenced": true,
-   "reprise": 3.9,
+   "reprise": 5.1,
    "source": "CERT-FR - Avis",
-   "sqs": 94.3,
-   "ttri_h": 26.2,
+   "sqs": 94.6,
+   "ttri_h": 24.0,
    "type": "officielle"
   },
   {
@@ -4305,7 +4506,7 @@
    "type": "recherche"
   },
   {
-   "articles": 39,
+   "articles": 38,
    "authority": 63.5,
    "country": "US",
    "credibilite": 77.0,
@@ -4317,23 +4518,23 @@
    "reprise": 0.0,
    "source": "AWS Security Blog",
    "sqs": 93.2,
-   "ttri_h": 4.9,
+   "ttri_h": 4.7,
    "type": "éditeur"
   },
   {
-   "articles": 3,
-   "authority": 77.7,
+   "articles": 4,
+   "authority": 83.5,
    "country": "FR",
    "credibilite": 92.0,
-   "efficacite": 80.6,
-   "nouveaute": 60.0,
+   "efficacite": 74.8,
+   "nouveaute": 75.0,
    "org": "ANSSI",
    "pertinence": 100.0,
    "referenced": true,
-   "reprise": 66.7,
+   "reprise": 75.0,
    "source": "CERT-FR - Alertes",
-   "sqs": 84.1,
-   "ttri_h": 31.6,
+   "sqs": 86.7,
+   "ttri_h": 39.3,
    "type": "officielle"
   },
   {
@@ -4341,79 +4542,79 @@
    "authority": 63.0,
    "country": "US",
    "credibilite": 79.0,
-   "efficacite": 84.6,
+   "efficacite": 85.3,
    "nouveaute": 94.1,
    "org": "Google",
    "pertinence": 75.0,
    "referenced": true,
    "reprise": 0.0,
    "source": "Google Cloud - Security & Identity",
-   "sqs": 82.7,
-   "ttri_h": 9.8,
+   "sqs": 82.8,
+   "ttri_h": 8.9,
    "type": "éditeur"
   },
   {
-   "articles": 29,
+   "articles": 28,
    "authority": 60.0,
    "country": "US",
    "credibilite": 70.0,
-   "efficacite": 82.1,
-   "nouveaute": 89.7,
+   "efficacite": 81.4,
+   "nouveaute": 89.3,
    "org": "Wiz",
-   "pertinence": 69.0,
+   "pertinence": 67.9,
    "referenced": true,
-   "reprise": 10.3,
+   "reprise": 10.7,
    "source": "Wiz Blog",
-   "sqs": 77.0,
-   "ttri_h": 9.2,
+   "sqs": 76.5,
+   "ttri_h": 9.3,
    "type": "éditeur"
   },
   {
-   "articles": 163,
+   "articles": 174,
    "authority": 54.3,
    "country": "IN",
    "credibilite": 57.0,
-   "efficacite": 75.1,
-   "nouveaute": 93.9,
+   "efficacite": 75.7,
+   "nouveaute": 93.1,
    "org": "The Hacker News",
-   "pertinence": 50.9,
+   "pertinence": 51.1,
    "referenced": true,
-   "reprise": 9.2,
+   "reprise": 10.3,
    "source": "The Hacker News",
    "sqs": 68.0,
-   "ttri_h": 10.5,
+   "ttri_h": 10.4,
    "type": "presse"
   },
   {
-   "articles": 165,
+   "articles": 178,
    "authority": 58.7,
    "country": "US",
    "credibilite": 67.0,
-   "efficacite": 66.1,
-   "nouveaute": 98.2,
+   "efficacite": 65.9,
+   "nouveaute": 97.8,
    "org": "BleepingComputer",
-   "pertinence": 35.8,
+   "pertinence": 34.8,
    "referenced": true,
-   "reprise": 2.4,
+   "reprise": 2.8,
    "source": "BleepingComputer",
-   "sqs": 65.3,
+   "sqs": 64.8,
    "ttri_h": 8.7,
    "type": "presse"
   },
   {
-   "articles": 11,
+   "articles": 12,
    "authority": 58.2,
    "country": "CA",
    "credibilite": 66.5,
-   "efficacite": 55.7,
+   "efficacite": 56.5,
    "nouveaute": 100.0,
    "org": "Magnet Forensics",
-   "pertinence": 18.2,
+   "pertinence": 16.7,
    "referenced": true,
    "reprise": 0.0,
    "source": "Magnet Forensics Blog",
-   "sqs": 58.2,
-   "ttri_h": 10.4,
+   "sqs": 57.9,
+   "ttri_h": 8.4,
    "type": "éditeur"
   },
   {
@@ -4433,19 +4634,19 @@
    "type": "recherche"
   },
   {
-   "articles": 2,
+   "articles": 3,
    "authority": 65.0,
    "country": "US",
    "credibilite": 80.0,
-   "efficacite": 48.9,
+   "efficacite": 48.2,
    "nouveaute": 100.0,
    "org": "Trail of Bits",
    "pertinence": 0.0,
    "referenced": true,
    "reprise": 0.0,
    "source": "Trail of Bits Blog",
-   "sqs": 54.8,
-   "ttri_h": 7.5,
+   "sqs": 54.6,
+   "ttri_h": 8.3,
    "type": "recherche"
   },
   {
@@ -4481,7 +4682,7 @@
    "type": "outil"
   },
   {
-   "articles": 6,
+   "articles": 5,
    "authority": 56.5,
    "country": "US",
    "credibilite": 63.0,

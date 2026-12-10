@@ -473,3 +473,123 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:cvss -->
+## 2026-W50 · CVSS (H4)
+
+- **Signal** : « CVSS » cité 3 fois cette semaine (moyenne précédente : 0.63/semaine) par The Hacker News.
+- **Articles** : [Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE](https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html) ; [Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs](https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html) ; [TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Executi](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:alto -->
+## 2026-W50 · Alto (H4)
+
+- **Signal** : « Alto » cité 2 fois cette semaine (moyenne précédente : 0.63/semaine) par BleepingComputer, CERT-FR - Avis.
+- **Articles** : [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks) ; [Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:azure -->
+## 2026-W50 · Azure (H1)
+
+- **Signal** : « Azure » cité 2 fois cette semaine (moyenne précédente : 0.63/semaine) par BleepingComputer, CERT-FR - Avis.
+- **Articles** : [CISA warns of Microsoft Azure vulnerability exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks) ; [Vulnérabilité dans Microsoft Azure (04 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:december -->
+## 2026-W50 · December (H4)
+
+- **Signal** : « December » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer.
+- **Articles** : [Microsoft confirms Bluetooth issues after December Windows updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates) ; [Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days](https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:fortimanager -->
+## 2026-W50 · FortiManager (H4)
+
+- **Signal** : « FortiManager » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, CERT-FR - Alertes.
+- **Articles** : [Fortinet warns of critical FortiManager flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks) ; [Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)](https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:itsm -->
+## 2026-W50 · ITSM (H4)
+
+- **Signal** : « ITSM » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE](https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html) ; [Ivanti warns of max-severity ITSM remote code execution flaw](https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:mongodb -->
+## 2026-W50 · MongoDB (H4)
+
+- **Signal** : « MongoDB » cité 2 fois cette semaine (moyenne précédente : 0.63/semaine) par CERT-FR - Avis.
+- **Articles** : [Multiples vulnérabilités dans MongoDB (07 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682) ; [Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:networks -->
+## 2026-W50 · Networks (H4)
+
+- **Signal** : « Networks » cité 2 fois cette semaine (moyenne précédente : 0.63/semaine) par BleepingComputer, CERT-FR - Avis.
+- **Articles** : [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks) ; [Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:nvidia -->
+## 2026-W50 · NVIDIA (H4)
+
+- **Signal** : « NVIDIA » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Dri](https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html) ; [Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:opencode -->
+## 2026-W50 · OpenCode (H4)
+
+- **Signal** : « OpenCode » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html) ; [ClickFix attacks install OpenCode AI agent to steal victim’s data](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:palo -->
+## 2026-W50 · Palo (H4)
+
+- **Signal** : « Palo » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, CERT-FR - Avis.
+- **Articles** : [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks) ; [Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:turntag -->
+## 2026-W50 · TurnTag (H4)
+
+- **Signal** : « TurnTag » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [New TurnTag ICS malware changed settings in attacks on water utilities](https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities) ; [New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwel](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
