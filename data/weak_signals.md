@@ -593,3 +593,33 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:big-ip -->
+## 2026-W50 · BIG-IP (H4)
+
+- **Signal** : « BIG-IP » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [F5 warns of BIG-IP APM, AI security zero-days exploited in attacks](https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days) ; [F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerab](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:netscaler -->
+## 2026-W50 · NetScaler (H4)
+
+- **Signal** : « NetScaler » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par The Hacker News.
+- **Articles** : [SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resis](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html) ; [Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authenticat](https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:siemens -->
+## 2026-W50 · Siemens (H4)
+
+- **Signal** : « Siemens » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par CERT-FR - Avis.
+- **Articles** : [Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723) ; [Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
