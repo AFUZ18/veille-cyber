@@ -7,7 +7,7 @@
    "kpi": "D1_utilisations",
    "kpi_nom": "Utilisations de l'information collectée",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-11T15:20:01Z",
+   "last_seen": "2026-12-12T09:43:12Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -19,8 +19,8 @@
    "kpi": "B6_disponibilite_flux",
    "kpi_nom": "Disponibilité des flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-11T15:20:01Z",
-   "periods": 19,
+   "last_seen": "2026-12-12T09:43:12Z",
+   "periods": 20,
    "status": "ouverte",
    "sujet": null
   },
@@ -31,8 +31,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-11T15:20:01Z",
-   "periods": 31,
+   "last_seen": "2026-12-12T09:43:12Z",
+   "periods": 32,
    "status": "ouverte",
    "sujet": "13Cubed (YouTube)"
   },
@@ -43,8 +43,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-11T15:20:01Z",
-   "periods": 31,
+   "last_seen": "2026-12-12T09:43:12Z",
+   "periods": 32,
    "status": "ouverte",
    "sujet": "Cloud Security Alliance"
   },
@@ -55,8 +55,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-11T15:20:01Z",
-   "periods": 31,
+   "last_seen": "2026-12-12T09:43:12Z",
+   "periods": 32,
    "status": "ouverte",
    "sujet": "Dark Reading"
   },
@@ -67,8 +67,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-11T15:20:01Z",
-   "periods": 31,
+   "last_seen": "2026-12-12T09:43:12Z",
+   "periods": 32,
    "status": "ouverte",
    "sujet": "HiddenLayer Blog"
   },
@@ -79,8 +79,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-11T15:20:01Z",
-   "periods": 31,
+   "last_seen": "2026-12-12T09:43:12Z",
+   "periods": 32,
    "status": "ouverte",
    "sujet": "LeMagIT"
   },
@@ -91,8 +91,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-11T15:20:01Z",
-   "periods": 31,
+   "last_seen": "2026-12-12T09:43:12Z",
+   "periods": 32,
    "status": "ouverte",
    "sujet": "NIST - Cybersecurity news"
   },
@@ -103,8 +103,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-11T15:20:01Z",
-   "periods": 31,
+   "last_seen": "2026-12-12T09:43:12Z",
+   "periods": 32,
    "status": "ouverte",
    "sujet": "Orca Security Blog"
   },
@@ -115,8 +115,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-11T15:20:01Z",
-   "periods": 31,
+   "last_seen": "2026-12-12T09:43:12Z",
+   "periods": 32,
    "status": "ouverte",
    "sujet": "SANS Blog (DFIR)"
   },
@@ -127,8 +127,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-11T15:20:01Z",
-   "periods": 31,
+   "last_seen": "2026-12-12T09:43:12Z",
+   "periods": 32,
    "status": "ouverte",
    "sujet": "SANS Internet Storm Center"
   },
@@ -139,8 +139,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-11T15:20:01Z",
-   "periods": 31,
+   "last_seen": "2026-12-12T09:43:12Z",
+   "periods": 32,
    "status": "ouverte",
    "sujet": "Sysdig Blog"
   },
@@ -151,8 +151,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-11T15:20:01Z",
-   "periods": 31,
+   "last_seen": "2026-12-12T09:43:12Z",
+   "periods": 32,
    "status": "ouverte",
    "sujet": "ZATAZ"
   },
@@ -163,7 +163,7 @@
    "kpi": "B5_delai_reception",
    "kpi_nom": "Délai de réception de l'information (TTRI)",
    "kpi_status": "orange",
-   "last_seen": "2026-12-11T15:20:01Z",
+   "last_seen": "2026-12-12T09:43:12Z",
    "periods": 3,
    "status": "ouverte",
    "sujet": null
@@ -175,7 +175,7 @@
    "kpi": "F1_part_max_source",
    "kpi_nom": "Part de la source la plus représentée",
    "kpi_status": "orange",
-   "last_seen": "2026-12-11T15:20:01Z",
+   "last_seen": "2026-12-12T09:43:12Z",
    "periods": 3,
    "status": "ouverte",
    "sujet": null
@@ -187,7 +187,7 @@
    "kpi": "F2_concentration_hhi",
    "kpi_nom": "Indice de concentration des sources (Herfindahl)",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-11T15:20:01Z",
+   "last_seen": "2026-12-12T09:43:12Z",
    "periods": 3,
    "status": "ouverte",
    "sujet": null
@@ -199,7 +199,7 @@
    "kpi": "D2_signaux_transformes",
    "kpi_nom": "Signaux faibles transformés en action ou hypothèse",
    "kpi_status": "orange",
-   "last_seen": "2026-12-11T15:20:01Z",
+   "last_seen": "2026-12-12T09:43:12Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -211,13 +211,13 @@
    "kpi": "F5_part_sources_francaises",
    "kpi_nom": "Part des sources françaises",
    "kpi_status": "orange",
-   "last_seen": "2026-12-11T15:20:01Z",
+   "last_seen": "2026-12-12T09:43:12Z",
    "periods": 3,
    "status": "ouverte",
    "sujet": null
   }
  ],
- "generated_at": "2026-12-11T15:20:01Z",
+ "generated_at": "2026-12-12T09:43:12Z",
  "kpis": [
   {
    "action": "Axe {sujet} : revoir les mots-clés du thème et les sources peu pertinentes de l'axe.",
@@ -318,6 +318,10 @@
      [
       "2026-12-11",
       94.9
+     ],
+     [
+      "2026-12-12",
+      93.0
      ]
     ],
     "H2": [
@@ -396,6 +400,10 @@
      [
       "2026-12-11",
       83.3
+     ],
+     [
+      "2026-12-12",
+      81.2
      ]
     ],
     "H3": [
@@ -473,6 +481,10 @@
      ],
      [
       "2026-12-11",
+      90.9
+     ],
+     [
+      "2026-12-12",
       90.9
      ]
     ],
@@ -552,17 +564,21 @@
      [
       "2026-12-11",
       62.6
+     ],
+     [
+      "2026-12-12",
+      62.0
      ]
     ]
    },
    "subs": {
     "H1": {
      "status": "vert",
-     "value": 94.9
+     "value": 93.0
     },
     "H2": {
      "status": "vert",
-     "value": 83.3
+     "value": 81.2
     },
     "H3": {
      "status": "vert",
@@ -570,7 +586,7 @@
     },
     "H4": {
      "status": "vert",
-     "value": 62.6
+     "value": 62.0
     }
    },
    "trend": [
@@ -649,21 +665,25 @@
     [
      "2026-12-11",
      62.8
+    ],
+    [
+     "2026-12-12",
+     61.8
     ]
    ],
    "unite": "%",
-   "value": 62.8
+   "value": 61.8
   },
   {
    "action": "Axe {sujet} sous-couvert : ajouter au moins une source spécialisée sur cet axe (feeds.yaml).",
    "cible": 100,
    "details": {
     "H1": {
-     "articles_pertinents": 37,
+     "articles_pertinents": 40,
      "cible_hebdo": 10
     },
     "H2": {
-     "articles_pertinents": 15,
+     "articles_pertinents": 13,
      "cible_hebdo": 4
     },
     "H3": {
@@ -671,7 +691,7 @@
      "cible_hebdo": 3
     },
     "H4": {
-     "articles_pertinents": 112,
+     "articles_pertinents": 114,
      "cible_hebdo": 15
     }
    },
@@ -770,6 +790,10 @@
      [
       "2026-12-11",
       370.0
+     ],
+     [
+      "2026-12-12",
+      400.0
      ]
     ],
     "H2": [
@@ -848,6 +872,10 @@
      [
       "2026-12-11",
       375.0
+     ],
+     [
+      "2026-12-12",
+      325.0
      ]
     ],
     "H3": [
@@ -925,6 +953,10 @@
      ],
      [
       "2026-12-11",
+      666.7
+     ],
+     [
+      "2026-12-12",
       666.7
      ]
     ],
@@ -1004,17 +1036,21 @@
      [
       "2026-12-11",
       746.7
+     ],
+     [
+      "2026-12-12",
+      760.0
      ]
     ]
    },
    "subs": {
     "H1": {
      "status": "vert",
-     "value": 370.0
+     "value": 400.0
     },
     "H2": {
      "status": "vert",
-     "value": 375.0
+     "value": 325.0
     },
     "H3": {
      "status": "vert",
@@ -1022,7 +1058,7 @@
     },
     "H4": {
      "status": "vert",
-     "value": 746.7
+     "value": 760.0
     }
    },
    "trend": [
@@ -1101,10 +1137,14 @@
     [
      "2026-12-11",
      370.0
+    ],
+    [
+     "2026-12-12",
+     325.0
     ]
    ],
    "unite": "%",
-   "value": 370.0
+   "value": 325.0
   },
   {
    "action": "Trop d'articles hors sujet consultés : renforcer les exclusions (themes.yaml > exclusions).",
@@ -1204,6 +1244,10 @@
     ],
     [
      "2026-12-11",
+     null
+    ],
+    [
+     "2026-12-12",
      null
     ]
    ],
@@ -1309,10 +1353,14 @@
     [
      "2026-12-11",
      77.0
+    ],
+    [
+     "2026-12-12",
+     75.7
     ]
    ],
    "unite": "/100",
-   "value": 77.0
+   "value": 75.7
   },
   {
    "action": "Source « {sujet} » sous le score de qualité cible depuis 4 semaines : la remplacer ou la désactiver (feeds.yaml).",
@@ -1347,11 +1395,11 @@
     },
     "AWS Security Blog": {
      "status": "vert",
-     "value": 93.2
+     "value": 93.1
     },
     "BleepingComputer": {
      "status": "vert",
-     "value": 64.9
+     "value": 64.8
     },
     "CERT-FR - Alertes": {
      "status": "vert",
@@ -1362,8 +1410,8 @@
      "value": 94.7
     },
     "CERT-FR - Menaces et incidents": {
-     "status": "vert",
-     "value": 98.0
+     "status": "na",
+     "value": null
     },
     "CISA - Cybersecurity Advisories": {
      "status": "vert",
@@ -1383,7 +1431,7 @@
     },
     "Google Cloud - Security & Identity": {
      "status": "vert",
-     "value": 82.8
+     "value": 81.0
     },
     "HiddenLayer Blog": {
      "status": "na",
@@ -1402,12 +1450,12 @@
      "value": 55.6
     },
     "Magnet Forensics Blog": {
-     "status": "orange",
-     "value": 58.5
+     "status": "vert",
+     "value": 60.9
     },
     "Microsoft Security Blog": {
      "status": "vert",
-     "value": 95.5
+     "value": 93.8
     },
     "NIST - Cybersecurity news": {
      "status": "na",
@@ -1443,7 +1491,7 @@
     },
     "The Hacker News": {
      "status": "vert",
-     "value": 68.6
+     "value": 68.1
     },
     "Trail of Bits Blog": {
      "status": "orange",
@@ -1451,7 +1499,7 @@
     },
     "Unit 42 (Palo Alto Networks)": {
      "status": "vert",
-     "value": 93.4
+     "value": 93.3
     },
     "Velociraptor - releases": {
      "status": "orange",
@@ -1463,7 +1511,7 @@
     },
     "Wiz Blog": {
      "status": "vert",
-     "value": 77.0
+     "value": 76.2
     },
     "ZATAZ": {
      "status": "na",
@@ -1549,6 +1597,10 @@
     ],
     [
      "2026-12-11",
+     50.0
+    ],
+    [
+     "2026-12-12",
      50.0
     ]
    ],
@@ -1654,6 +1706,10 @@
     [
      "2026-12-11",
      83.3
+    ],
+    [
+     "2026-12-12",
+     83.3
     ]
    ],
    "unite": "%",
@@ -1757,6 +1813,10 @@
     ],
     [
      "2026-12-11",
+     0.0
+    ],
+    [
+     "2026-12-12",
      0.0
     ]
    ],
@@ -1862,10 +1922,14 @@
     [
      "2026-12-11",
      9.0
+    ],
+    [
+     "2026-12-12",
+     10.0
     ]
    ],
    "unite": "h",
-   "value": 9.0
+   "value": 10.0
   },
   {
    "action": "Trop de flux en panne : lancer scripts/check_feeds.py et corriger feeds.yaml.",
@@ -1965,6 +2029,10 @@
     ],
     [
      "2026-12-11",
+     67.6
+    ],
+    [
+     "2026-12-12",
      67.6
     ]
    ],
@@ -2207,6 +2275,10 @@
     [
      "2026-12-11",
      67.6
+    ],
+    [
+     "2026-12-12",
+     67.6
     ]
    ],
    "unite": "%",
@@ -2311,6 +2383,10 @@
      [
       "2026-12-11",
       0.0
+     ],
+     [
+      "2026-12-12",
+      0.0
      ]
     ],
     "H2": [
@@ -2388,6 +2464,10 @@
      ],
      [
       "2026-12-11",
+      0.0
+     ],
+     [
+      "2026-12-12",
       0.0
      ]
     ],
@@ -2467,6 +2547,10 @@
      [
       "2026-12-11",
       1.0
+     ],
+     [
+      "2026-12-12",
+      1.0
      ]
     ],
     "H4": [
@@ -2544,6 +2628,10 @@
      ],
      [
       "2026-12-11",
+      20.0
+     ],
+     [
+      "2026-12-12",
       20.0
      ]
     ]
@@ -2641,6 +2729,10 @@
     ],
     [
      "2026-12-11",
+     21.0
+    ],
+    [
+     "2026-12-12",
      21.0
     ]
    ],
@@ -2746,6 +2838,10 @@
     [
      "2026-12-11",
      0.0
+    ],
+    [
+     "2026-12-12",
+     0.0
     ]
    ],
    "unite": "usages",
@@ -2849,6 +2945,10 @@
     ],
     [
      "2026-12-11",
+     0.0
+    ],
+    [
+     "2026-12-12",
      0.0
     ]
    ],
@@ -2957,6 +3057,10 @@
     [
      "2026-12-11",
      0.0
+    ],
+    [
+     "2026-12-12",
+     0.0
     ]
    ],
    "unite": "%",
@@ -2987,11 +3091,11 @@
    "subs": {
     "en": {
      "status": "info",
-     "value": 85.9
+     "value": 86.3
     },
     "fr": {
      "status": "info",
-     "value": 14.1
+     "value": 13.7
     }
    },
    "trend": [
@@ -3070,10 +3174,14 @@
     [
      "2026-12-11",
      85.9
+    ],
+    [
+     "2026-12-12",
+     86.3
     ]
    ],
    "unite": "%",
-   "value": 85.9
+   "value": 86.3
   },
   {
    "action": "Des articles ont subi plusieurs étapes de traduction : vérifier src/summarize.py.",
@@ -3173,6 +3281,10 @@
     ],
     [
      "2026-12-11",
+     100.0
+    ],
+    [
+     "2026-12-12",
      100.0
     ]
    ],
@@ -3278,10 +3390,14 @@
     [
      "2026-12-11",
      8.5
+    ],
+    [
+     "2026-12-12",
+     6.9
     ]
    ],
    "unite": "%",
-   "value": 8.5
+   "value": 6.9
   },
   {
    "action": "Une source pèse trop dans la veille : réduire max_entries_per_feed ou ajouter des sources sur ses sujets.",
@@ -3384,10 +3500,14 @@
     [
      "2026-12-11",
      34.2
+    ],
+    [
+     "2026-12-12",
+     34.8
     ]
    ],
    "unite": "%",
-   "value": 34.2
+   "value": 34.8
   },
   {
    "action": "Veille trop concentrée sur quelques sources : diversifier le panel.",
@@ -3488,10 +3608,14 @@
     [
      "2026-12-11",
      2203
+    ],
+    [
+     "2026-12-12",
+     2150
     ]
    ],
    "unite": "points",
-   "value": 2203
+   "value": 2150
   },
   {
    "action": "",
@@ -3522,11 +3646,11 @@
     },
     "officielle": {
      "status": "info",
-     "value": 23.1
+     "value": 22.5
     },
     "presse": {
      "status": "info",
-     "value": 62.3
+     "value": 61.3
     },
     "recherche": {
      "status": "info",
@@ -3534,7 +3658,7 @@
     },
     "éditeur": {
      "status": "info",
-     "value": 11.1
+     "value": 12.7
     }
    },
    "trend": [
@@ -3613,10 +3737,14 @@
     [
      "2026-12-11",
      11.1
+    ],
+    [
+     "2026-12-12",
+     12.7
     ]
    ],
    "unite": "%",
-   "value": 11.1
+   "value": 12.7
   },
   {
    "action": "",
@@ -3643,19 +3771,19 @@
    "subs": {
     "CA": {
      "status": "info",
-     "value": 1.5
+     "value": 2.0
     },
     "FR": {
      "status": "info",
-     "value": 14.1
+     "value": 13.7
     },
     "IN": {
      "status": "info",
-     "value": 28.1
+     "value": 26.5
     },
     "US": {
      "status": "info",
-     "value": 56.3
+     "value": 57.8
     }
    },
    "trend": [
@@ -3734,10 +3862,14 @@
     [
      "2026-12-11",
      56.3
+    ],
+    [
+     "2026-12-12",
+     57.8
     ]
    ],
    "unite": "%",
-   "value": 56.3
+   "value": 57.8
   },
   {
    "action": "Biais géographique : ajouter des sources françaises (presse, CERT sectoriels, CLUSIF…).",
@@ -3838,10 +3970,14 @@
     [
      "2026-12-11",
      14.1
+    ],
+    [
+     "2026-12-12",
+     13.7
     ]
    ],
    "unite": "%",
-   "value": 14.1
+   "value": 13.7
   }
  ],
  "signals": [
@@ -3867,7 +4003,7 @@
     }
    ],
    "axis": "H4",
-   "baseline_weekly": 0.59,
+   "baseline_weekly": 0.56,
    "count_week": 3,
    "key": "entity:cvss",
    "kind": "entité",
@@ -3999,7 +4135,7 @@
     }
    ],
    "axis": "H4",
-   "baseline_weekly": 0.59,
+   "baseline_weekly": 0.56,
    "count_week": 2,
    "key": "entity:alto",
    "kind": "entité",
@@ -4088,7 +4224,7 @@
     }
    ],
    "axis": "H4",
-   "baseline_weekly": 0.59,
+   "baseline_weekly": 0.56,
    "count_week": 2,
    "key": "entity:clickfix",
    "kind": "entité",
@@ -4288,7 +4424,7 @@
     }
    ],
    "axis": "H4",
-   "baseline_weekly": 0.59,
+   "baseline_weekly": 0.56,
    "count_week": 2,
    "key": "entity:networks",
    "kind": "entité",
@@ -4479,22 +4615,6 @@
  ],
  "sources": [
   {
-   "articles": 1,
-   "authority": 71.0,
-   "country": "FR",
-   "credibilite": 92.0,
-   "efficacite": 100.0,
-   "nouveaute": 100.0,
-   "org": "ANSSI",
-   "pertinence": 100.0,
-   "referenced": true,
-   "reprise": 0.0,
-   "source": "CERT-FR - Menaces et incidents",
-   "sqs": 98.0,
-   "ttri_h": null,
-   "type": "officielle"
-  },
-  {
    "articles": 8,
    "authority": 71.0,
    "country": "FR",
@@ -4525,22 +4645,6 @@
    "sqs": 96.0,
    "ttri_h": 0.2,
    "type": "officielle"
-  },
-  {
-   "articles": 17,
-   "authority": 67.5,
-   "country": "US",
-   "credibilite": 82.0,
-   "efficacite": 100.0,
-   "nouveaute": 100.0,
-   "org": "Microsoft",
-   "pertinence": 100.0,
-   "referenced": true,
-   "reprise": 5.9,
-   "source": "Microsoft Security Blog",
-   "sqs": 95.5,
-   "ttri_h": 5.0,
-   "type": "éditeur"
   },
   {
    "articles": 48,
@@ -4576,33 +4680,49 @@
   },
   {
    "articles": 18,
+   "authority": 67.4,
+   "country": "US",
+   "credibilite": 82.0,
+   "efficacite": 98.4,
+   "nouveaute": 94.4,
+   "org": "Microsoft",
+   "pertinence": 100.0,
+   "referenced": true,
+   "reprise": 11.1,
+   "source": "Microsoft Security Blog",
+   "sqs": 93.8,
+   "ttri_h": 8.1,
+   "type": "éditeur"
+  },
+  {
+   "articles": 17,
    "authority": 65.0,
    "country": "US",
    "credibilite": 80.0,
    "efficacite": 98.8,
-   "nouveaute": 94.4,
+   "nouveaute": 94.1,
    "org": "Palo Alto Networks",
    "pertinence": 100.0,
    "referenced": true,
-   "reprise": 5.6,
+   "reprise": 5.9,
    "source": "Unit 42 (Palo Alto Networks)",
-   "sqs": 93.4,
+   "sqs": 93.3,
    "ttri_h": 7.5,
    "type": "recherche"
   },
   {
-   "articles": 37,
+   "articles": 35,
    "authority": 63.5,
    "country": "US",
    "credibilite": 77.0,
    "efficacite": 98.6,
    "nouveaute": 100.0,
    "org": "Amazon",
-   "pertinence": 97.3,
+   "pertinence": 97.1,
    "referenced": true,
    "reprise": 0.0,
    "source": "AWS Security Blog",
-   "sqs": 93.2,
+   "sqs": 93.1,
    "ttri_h": 4.7,
    "type": "éditeur"
   },
@@ -4623,19 +4743,19 @@
    "type": "officielle"
   },
   {
-   "articles": 16,
-   "authority": 63.0,
+   "articles": 17,
+   "authority": 63.1,
    "country": "US",
    "credibilite": 79.0,
-   "efficacite": 85.3,
-   "nouveaute": 94.1,
+   "efficacite": 82.4,
+   "nouveaute": 94.4,
    "org": "Google",
-   "pertinence": 75.0,
+   "pertinence": 70.6,
    "referenced": true,
    "reprise": 0.0,
    "source": "Google Cloud - Security & Identity",
-   "sqs": 82.8,
-   "ttri_h": 8.9,
+   "sqs": 81.0,
+   "ttri_h": 9.8,
    "type": "éditeur"
   },
   {
@@ -4643,63 +4763,63 @@
    "authority": 60.0,
    "country": "US",
    "credibilite": 70.0,
-   "efficacite": 82.1,
-   "nouveaute": 89.7,
+   "efficacite": 82.0,
+   "nouveaute": 86.2,
    "org": "Wiz",
    "pertinence": 69.0,
    "referenced": true,
-   "reprise": 10.3,
+   "reprise": 13.8,
    "source": "Wiz Blog",
-   "sqs": 77.0,
-   "ttri_h": 9.2,
+   "sqs": 76.2,
+   "ttri_h": 9.3,
    "type": "éditeur"
   },
   {
-   "articles": 183,
-   "authority": 54.3,
+   "articles": 184,
+   "authority": 53.9,
    "country": "IN",
    "credibilite": 57.0,
-   "efficacite": 76.7,
-   "nouveaute": 92.3,
+   "efficacite": 76.8,
+   "nouveaute": 90.8,
    "org": "The Hacker News",
-   "pertinence": 53.0,
+   "pertinence": 52.7,
    "referenced": true,
    "reprise": 10.9,
    "source": "The Hacker News",
-   "sqs": 68.6,
-   "ttri_h": 10.0,
+   "sqs": 68.1,
+   "ttri_h": 10.1,
    "type": "presse"
   },
   {
-   "articles": 184,
+   "articles": 190,
    "authority": 58.8,
    "country": "US",
    "credibilite": 67.0,
-   "efficacite": 66.2,
-   "nouveaute": 97.8,
+   "efficacite": 65.8,
+   "nouveaute": 97.9,
    "org": "BleepingComputer",
-   "pertinence": 34.8,
+   "pertinence": 34.7,
    "referenced": true,
-   "reprise": 3.3,
+   "reprise": 3.2,
    "source": "BleepingComputer",
-   "sqs": 64.9,
-   "ttri_h": 8.3,
+   "sqs": 64.8,
+   "ttri_h": 8.8,
    "type": "presse"
   },
   {
-   "articles": 11,
+   "articles": 12,
    "authority": 58.2,
    "country": "CA",
    "credibilite": 66.5,
-   "efficacite": 57.3,
+   "efficacite": 59.1,
    "nouveaute": 100.0,
    "org": "Magnet Forensics",
-   "pertinence": 18.2,
+   "pertinence": 25.0,
    "referenced": true,
    "reprise": 0.0,
    "source": "Magnet Forensics Blog",
-   "sqs": 58.5,
-   "ttri_h": 8.4,
+   "sqs": 60.9,
+   "ttri_h": 10.4,
    "type": "éditeur"
   },
   {
@@ -4767,7 +4887,7 @@
    "type": "outil"
   },
   {
-   "articles": 6,
+   "articles": 5,
    "authority": 56.5,
    "country": "US",
    "credibilite": 63.0,
@@ -4970,6 +5090,22 @@
    "referenced": true,
    "reprise": null,
    "source": "NIST - Cybersecurity news",
+   "sqs": null,
+   "ttri_h": null,
+   "type": "officielle"
+  },
+  {
+   "articles": 0,
+   "authority": null,
+   "country": "FR",
+   "credibilite": 92.0,
+   "efficacite": null,
+   "nouveaute": null,
+   "org": "ANSSI",
+   "pertinence": null,
+   "referenced": true,
+   "reprise": null,
+   "source": "CERT-FR - Menaces et incidents",
    "sqs": null,
    "ttri_h": null,
    "type": "officielle"
