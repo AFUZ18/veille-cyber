@@ -623,3 +623,13 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W50:entity:shadowwraith -->
+## 2026-W50 · ShadowWraith (H4)
+
+- **Signal** : « ShadowWraith » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par Microsoft Security Blog, The Hacker News.
+- **Articles** : [Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Mem](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html) ; [ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal](https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
