@@ -12,6 +12,938 @@
     "not_sensational": true,
     "plausible_date": true
    },
+   "collected": "2026-12-14T14:20:19Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "hameconnage"
+   ],
+   "id": "0f408e0e4b01e5d4",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "phishing"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-14T14:04:56Z",
+   "relevance": 35,
+   "reliability": "À recouper",
+   "sectors": [
+    "Microsoft 365"
+   ],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-14T14:20:19Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : zero-day"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [
+    "H2"
+   ],
+   "glossary_concepts": [
+    "vulnerabilite-jour-zero",
+    "logiciel-espion"
+   ],
+   "id": "dfe1632f6631d0b2",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "zero-day"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-14T13:16:33Z",
+   "relevance": 42,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H2",
+    "H4"
+   ],
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-14T14:20:19Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "agents-ia"
+   ],
+   "id": "03ade0e1c4da372e",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H3": [
+     "MCP server"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-14T13:16:08Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H3",
+    "H4"
+   ],
+   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-14T14:20:19Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "correctif"
+   ],
+   "id": "d559bb486053acec",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-14T12:53:26Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Microsoft"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-14T14:20:19Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "correctif"
+   ],
+   "id": "a0b056f9357428a3",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-14T11:46:23Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Microsoft"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Microsoft says December security updates may fail on some PCs",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-14T14:20:19Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "860b8c99f41c0fa4",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H1": [
+     "cloud"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-14T11:40:03Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H1",
+    "H4"
+   ],
+   "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-14T14:20:19Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "d9c9bfbd9f1d3bdd",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-14T10:59:08Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-14T14:20:19Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : data breach"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "fuite-donnees"
+   ],
+   "id": "02681837f8b1459b",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "data breach"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-14T10:40:07Z",
+   "relevance": 27,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": true,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-14T14:20:19Z",
+   "corroboration_orgs": [
+    "ANSSI",
+    "BleepingComputer",
+    "CISA",
+    "Microsoft",
+    "Palo Alto Networks",
+    "The Hacker News",
+    "Wiz"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer",
+    "CERT-FR - Alertes",
+    "CISA - Cybersecurity Advisories",
+    "Microsoft Security Blog",
+    "The Hacker News",
+    "Unit 42 (Palo Alto Networks)",
+    "Wiz Blog"
+   ],
+   "criticality": 42,
+   "criticality_reasons": [
+    "CISA KEV (CVE-2026-142748)",
+    "EPSS 9%"
+   ],
+   "cve_details": {
+    "CVE-2026-142748": {
+     "cvss": null,
+     "epss": 0.09176,
+     "kev": true,
+     "nvd_found": null
+    },
+    "CVE-2026-145705": {
+     "cvss": null,
+     "epss": 0.01317,
+     "kev": false,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2026-142748",
+    "CVE-2026-145705"
+   ],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "CERT-FR - Alertes"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "891a414a100159e5",
+   "is_event": false,
+   "kev": true,
+   "kev_ransomware": true,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Moyen",
+   "official": false,
+   "published": "2026-12-14T10:03:00Z",
+   "relevance": 33,
+   "reliability": "Vérifié",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-14T14:20:19Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "7adcdbc751aa4494",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-14T09:28:23Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-14T14:20:19Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "correctif"
+   ],
+   "id": "bbb5f9d765aee032",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-14T08:44:29Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Microsoft"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": true,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-14T14:20:19Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 40,
+   "criticality_reasons": [
+    "CISA KEV (CVE-2026-140097)",
+    "EPSS 2%"
+   ],
+   "cve_details": {
+    "CVE-2026-140097": {
+     "cvss": null,
+     "epss": 0.0233,
+     "kev": true,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [
+    "H2"
+   ],
+   "glossary_concepts": [
+    "persistance"
+   ],
+   "id": "7bb9572f2d6a1cc7",
+   "is_event": false,
+   "kev": true,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Moyen",
+   "official": false,
+   "published": "2026-12-14T07:57:25Z",
+   "relevance": 48,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H2",
+    "H4"
+   ],
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-14T14:20:19Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : actively exploited"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "exploitation-active",
+    "correctif"
+   ],
+   "id": "61c2d53483995818",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "patch"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-14T07:48:35Z",
+   "relevance": 27,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
    "collected": "2026-12-13T21:48:45Z",
    "corroboration_orgs": [
     "BleepingComputer"
@@ -1759,12 +2691,22 @@
    },
    "collected": "2026-12-11T15:16:45Z",
    "corroboration_orgs": [
+    "ANSSI",
     "BleepingComputer",
-    "The Hacker News"
+    "CISA",
+    "Microsoft",
+    "Palo Alto Networks",
+    "The Hacker News",
+    "Wiz"
    ],
    "corroboration_sources": [
     "BleepingComputer",
-    "The Hacker News"
+    "CERT-FR - Alertes",
+    "CISA - Cybersecurity Advisories",
+    "Microsoft Security Blog",
+    "The Hacker News",
+    "Unit 42 (Palo Alto Networks)",
+    "Wiz Blog"
    ],
    "criticality": 0,
    "criticality_reasons": [
@@ -1789,7 +2731,7 @@
     "H4"
    ],
    "first_publishers": [
-    "BleepingComputer"
+    "CERT-FR - Alertes"
    ],
    "glossary_axes_added": [],
    "glossary_concepts": [],
@@ -6894,12 +7836,22 @@
    },
    "collected": "2026-12-10T03:13:23Z",
    "corroboration_orgs": [
+    "ANSSI",
     "BleepingComputer",
-    "The Hacker News"
+    "CISA",
+    "Microsoft",
+    "Palo Alto Networks",
+    "The Hacker News",
+    "Wiz"
    ],
    "corroboration_sources": [
     "BleepingComputer",
-    "The Hacker News"
+    "CERT-FR - Alertes",
+    "CISA - Cybersecurity Advisories",
+    "Microsoft Security Blog",
+    "The Hacker News",
+    "Unit 42 (Palo Alto Networks)",
+    "Wiz Blog"
    ],
    "criticality": 20,
    "criticality_reasons": [
@@ -6925,7 +7877,7 @@
     "H4"
    ],
    "first_publishers": [
-    "BleepingComputer"
+    "CERT-FR - Alertes"
    ],
    "glossary_axes_added": [],
    "glossary_concepts": [
@@ -11017,15 +11969,15 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 25,
+   "criticality": 23,
    "criticality_reasons": [
-    "EPSS 73%",
+    "EPSS 63%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.72539,
+     "epss": 0.63296,
      "kev": false,
      "nvd_found": null
     }
@@ -11057,7 +12009,7 @@
     ]
    },
    "language": "en",
-   "level": "Moyen",
+   "level": "Info",
    "official": true,
    "published": "2026-12-08T12:00:00Z",
    "relevance": 40,
@@ -11172,15 +12124,15 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 25,
+   "criticality": 23,
    "criticality_reasons": [
-    "EPSS 73%",
+    "EPSS 63%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.72539,
+     "epss": 0.63296,
      "kev": false,
      "nvd_found": null
     }
@@ -11206,7 +12158,7 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Moyen",
+   "level": "Info",
    "official": true,
    "published": "2026-12-08T12:00:00Z",
    "relevance": 50,
@@ -11249,15 +12201,15 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 25,
+   "criticality": 23,
    "criticality_reasons": [
-    "EPSS 73%",
+    "EPSS 63%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.72539,
+     "epss": 0.63296,
      "kev": false,
      "nvd_found": null
     }
@@ -11283,7 +12235,7 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Moyen",
+   "level": "Info",
    "official": true,
    "published": "2026-12-08T12:00:00Z",
    "relevance": 40,
@@ -11399,9 +12351,9 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 19,
+   "criticality": 16,
    "criticality_reasons": [
-    "EPSS 46%",
+    "EPSS 31%",
     "source officielle"
    ],
    "cve_details": {
@@ -11419,13 +12371,13 @@
     },
     "CVE-2026-123007": {
      "cvss": null,
-     "epss": 0.45977,
+     "epss": 0.31089,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-123633": {
      "cvss": null,
-     "epss": 0.22445,
+     "epss": 0.19274,
      "kev": false,
      "nvd_found": null
     },
@@ -11464,7 +12416,7 @@
    "level": "Info",
    "official": true,
    "published": "2026-12-08T12:00:00Z",
-   "relevance": 49,
+   "relevance": 48,
    "reliability": "Vérifié",
    "sectors": [
     "industrie"
@@ -14589,12 +15541,12 @@
    ],
    "criticality": 0,
    "criticality_reasons": [
-    "EPSS 1%"
+    "EPSS 2%"
    ],
    "cve_details": {
     "CVE-2026-129817": {
      "cvss": null,
-     "epss": 0.00926,
+     "epss": 0.0183,
      "kev": false,
      "nvd_found": null
     }
@@ -33415,12 +34367,12 @@
    ],
    "criticality": 4,
    "criticality_reasons": [
-    "EPSS 22%"
+    "EPSS 19%"
    ],
    "cve_details": {
     "CVE-2026-123633": {
      "cvss": null,
-     "epss": 0.22445,
+     "epss": 0.19274,
      "kev": false,
      "nvd_found": null
     }
@@ -39780,12 +40732,12 @@
    "criticality": 40,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-23871)",
-    "EPSS 0%"
+    "EPSS 2%"
    ],
    "cve_details": {
     "CVE-2026-23871": {
      "cvss": null,
-     "epss": 0.0048,
+     "epss": 0.01586,
      "kev": true,
      "nvd_found": null
     }
@@ -40929,16 +41881,16 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 51,
+   "criticality": 53,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-123890)",
-    "EPSS 5%",
+    "EPSS 14%",
     "mots-clés : zero-day"
    ],
    "cve_details": {
     "CVE-2026-123890": {
      "cvss": null,
-     "epss": 0.0493,
+     "epss": 0.13788,
      "kev": true,
      "nvd_found": null
     }
@@ -40972,7 +41924,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-11-20T09:38:15Z",
-   "relevance": 45,
+   "relevance": 46,
    "reliability": "À recouper",
    "sectors": [
     "VMware"
@@ -42134,15 +43086,15 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 27,
+   "criticality": 28,
    "criticality_reasons": [
-    "EPSS 87%",
+    "EPSS 88%",
     "mots-clés : remote code execution"
    ],
    "cve_details": {
     "CVE-2026-115560": {
      "cvss": null,
-     "epss": 0.86584,
+     "epss": 0.88119,
      "kev": false,
      "nvd_found": null
     }
@@ -42177,7 +43129,7 @@
    "level": "Moyen",
    "official": false,
    "published": "2026-11-19T15:18:07Z",
-   "relevance": 30,
+   "relevance": 31,
    "reliability": "À recouper",
    "sectors": [],
    "source": "The Hacker News",
@@ -43716,14 +44668,14 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 9,
+   "criticality": 6,
    "criticality_reasons": [
-    "EPSS 46%"
+    "EPSS 31%"
    ],
    "cve_details": {
     "CVE-2026-123007": {
      "cvss": null,
-     "epss": 0.45977,
+     "epss": 0.31089,
      "kev": false,
      "nvd_found": null
     }
@@ -43751,7 +44703,7 @@
    "level": "Info",
    "official": false,
    "published": "2026-11-18T18:31:17Z",
-   "relevance": 27,
+   "relevance": 26,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -43937,21 +44889,21 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 19,
+   "criticality": 16,
    "criticality_reasons": [
-    "EPSS 46%",
+    "EPSS 31%",
     "mots-clés : remote code execution"
    ],
    "cve_details": {
     "CVE-2026-123007": {
      "cvss": null,
-     "epss": 0.45977,
+     "epss": 0.31089,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-123633": {
      "cvss": null,
-     "epss": 0.22445,
+     "epss": 0.19274,
      "kev": false,
      "nvd_found": null
     }
@@ -43984,7 +44936,7 @@
    "level": "Info",
    "official": false,
    "published": "2026-11-18T15:13:20Z",
-   "relevance": 44,
+   "relevance": 43,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "Wiz Blog",
@@ -44222,15 +45174,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 25,
+   "criticality": 23,
    "criticality_reasons": [
-    "EPSS 73%",
+    "EPSS 63%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.72539,
+     "epss": 0.63296,
      "kev": false,
      "nvd_found": null
     }
@@ -44257,7 +45209,7 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Moyen",
+   "level": "Info",
    "official": false,
    "published": "2026-11-18T11:55:49Z",
    "relevance": 30,
@@ -44450,15 +45402,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 25,
+   "criticality": 23,
    "criticality_reasons": [
-    "EPSS 73%",
+    "EPSS 63%",
     "mots-clés : remote code execution"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.72539,
+     "epss": 0.63296,
      "kev": false,
      "nvd_found": null
     }
@@ -44491,7 +45443,7 @@
     ]
    },
    "language": "en",
-   "level": "Moyen",
+   "level": "Info",
    "official": false,
    "published": "2026-11-18T08:24:23Z",
    "relevance": 30,
@@ -44832,15 +45784,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 25,
+   "criticality": 23,
    "criticality_reasons": [
-    "EPSS 73%",
+    "EPSS 63%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.72539,
+     "epss": 0.63296,
      "kev": false,
      "nvd_found": null
     }
@@ -44865,7 +45817,7 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "fr",
-   "level": "Moyen",
+   "level": "Info",
    "official": true,
    "published": "2026-11-18T00:00:00Z",
    "relevance": 40,
@@ -44910,21 +45862,21 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 19,
+   "criticality": 16,
    "criticality_reasons": [
-    "EPSS 46%",
+    "EPSS 31%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-123007": {
      "cvss": null,
-     "epss": 0.45977,
+     "epss": 0.31089,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-123633": {
      "cvss": null,
-     "epss": 0.22445,
+     "epss": 0.19274,
      "kev": false,
      "nvd_found": null
     }
@@ -44953,7 +45905,7 @@
    "level": "Info",
    "official": true,
    "published": "2026-11-18T00:00:00Z",
-   "relevance": 39,
+   "relevance": 38,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "CERT-FR - Alertes",
@@ -45344,15 +46296,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 25,
+   "criticality": 23,
    "criticality_reasons": [
-    "EPSS 73%",
+    "EPSS 63%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.72539,
+     "epss": 0.63296,
      "kev": false,
      "nvd_found": null
     }
@@ -45381,7 +46333,7 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Moyen",
+   "level": "Info",
    "official": false,
    "published": "2026-11-17T22:29:57Z",
    "relevance": 45,
@@ -46307,15 +47259,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 25,
+   "criticality": 23,
    "criticality_reasons": [
-    "EPSS 73%",
+    "EPSS 63%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.72539,
+     "epss": 0.63296,
      "kev": false,
      "nvd_found": null
     }
@@ -46347,7 +47299,7 @@
     ]
    },
    "language": "en",
-   "level": "Moyen",
+   "level": "Info",
    "official": true,
    "published": "2026-11-17T12:00:00Z",
    "relevance": 40,
@@ -46397,7 +47349,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99998,
+     "epss": 0.99987,
      "kev": true,
      "nvd_found": null
     }
@@ -46629,7 +47581,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99998,
+     "epss": 0.99987,
      "kev": true,
      "nvd_found": null
     }
@@ -48513,7 +49465,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99998,
+     "epss": 0.99987,
      "kev": true,
      "nvd_found": null
     }
@@ -48594,7 +49546,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99998,
+     "epss": 0.99987,
      "kev": true,
      "nvd_found": null
     }
@@ -48956,15 +49908,15 @@
    "corroboration_sources": [
     "Wiz Blog"
    ],
-   "criticality": 16,
+   "criticality": 15,
    "criticality_reasons": [
-    "EPSS 28%",
+    "EPSS 25%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-119618": {
      "cvss": null,
-     "epss": 0.28224,
+     "epss": 0.24851,
      "kev": false,
      "nvd_found": null
     }
@@ -52247,14 +53199,14 @@
    "corroboration_sources": [
     "Trail of Bits Blog"
    ],
-   "criticality": 17,
+   "criticality": 16,
    "criticality_reasons": [
-    "EPSS 87%"
+    "EPSS 82%"
    ],
    "cve_details": {
     "CVE-2026-98432": {
      "cvss": null,
-     "epss": 0.86655,
+     "epss": 0.81643,
      "kev": false,
      "nvd_found": null
     }
@@ -53260,7 +54212,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99998,
+     "epss": 0.99987,
      "kev": true,
      "nvd_found": null
     }
@@ -54274,16 +55226,16 @@
    "corroboration_sources": [
     "CERT-FR - Alertes"
    ],
-   "criticality": 37,
+   "criticality": 38,
    "criticality_reasons": [
-    "EPSS 87%",
+    "EPSS 88%",
     "mots-clés : exécution de code arbitraire à distance",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-115560": {
      "cvss": null,
-     "epss": 0.86584,
+     "epss": 0.88119,
      "kev": false,
      "nvd_found": null
     }
@@ -54313,7 +55265,7 @@
    "level": "Moyen",
    "official": true,
    "published": "2026-10-21T00:00:00Z",
-   "relevance": 42,
+   "relevance": 43,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "CERT-FR - Alertes",
@@ -54424,13 +55376,13 @@
    "criticality": 69,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-0257)",
-    "EPSS 96%",
+    "EPSS 95%",
     "mots-clés : ransomware"
    ],
    "cve_details": {
     "CVE-2026-0257": {
      "cvss": null,
-     "epss": 0.96119,
+     "epss": 0.95003,
      "kev": true,
      "nvd_found": null
     }
@@ -57795,200 +58747,8 @@
    "translation_steps": 0,
    "url": "https://github.com/mitre-atlas/atlas-data/releases/tag/v2026.09",
    "why": null
-  },
-  {
-   "action": null,
-   "action_type": null,
-   "ai_tags": [],
-   "checks": {
-    "approved_domain": true,
-    "corroborated": false,
-    "cves_confirmed": null,
-    "https": true,
-    "not_sensational": true,
-    "plausible_date": true
-   },
-   "collected": "2026-11-22T20:26:59Z",
-   "corroboration_orgs": [
-    "Trail of Bits"
-   ],
-   "corroboration_sources": [
-    "Trail of Bits Blog"
-   ],
-   "criticality": 0,
-   "criticality_reasons": [],
-   "cve_details": {},
-   "cves": [],
-   "domain": "blog.trailofbits.com",
-   "excerpt": "1Password’s FLAWED report , published on August 6, 2026, gives defenders a misleading picture of AI patching. Its headline says models produced clean fixes only 26% of the time. That figure includes experiments that deliberately instructed agents to apply the wrong fix, along with experiments in…",
-   "feed_priority": 2,
-   "feed_themes": [
-    "H3"
-   ],
-   "first_publishers": [
-    "Trail of Bits Blog"
-   ],
-   "glossary_axes_added": [],
-   "glossary_concepts": [],
-   "id": "57a8cf53413a25f5",
-   "is_event": false,
-   "kev": false,
-   "kev_ransomware": false,
-   "keyword_hits": {},
-   "language": "en",
-   "level": "Info",
-   "official": false,
-   "published": "2026-09-15T11:00:00Z",
-   "relevance": 25,
-   "reliability": "À recouper",
-   "sectors": [],
-   "source": "Trail of Bits Blog",
-   "source_country": "US",
-   "source_language": "en",
-   "source_type": "recherche",
-   "summary": "1Password’s FLAWED report , published on August 6, 2026, gives defenders a misleading picture of AI patching. Its headline says models produced clean fixes only 26% of the time. That figure includes experiments that deliberately instructed agents to apply the wrong fix, along with experiments in…",
-   "summary_from": "original",
-   "summary_source": "extrait",
-   "tags": [],
-   "themes": [
-    "H3"
-   ],
-   "title": "1Password's AI patching benchmark is misleading",
-   "translation_steps": 0,
-   "url": "https://blog.trailofbits.com/2026/09/15/1passwords-ai-patching-benchmark-is-misleading",
-   "why": null
-  },
-  {
-   "action": null,
-   "action_type": null,
-   "ai_tags": [],
-   "checks": {
-    "approved_domain": true,
-    "corroborated": false,
-    "cves_confirmed": null,
-    "https": true,
-    "not_sensational": true,
-    "plausible_date": true
-   },
-   "collected": "2026-11-22T20:26:59Z",
-   "corroboration_orgs": [
-    "GIP ACYMA"
-   ],
-   "corroboration_sources": [
-    "Cybermalveillance.gouv.fr - Actualités"
-   ],
-   "criticality": 10,
-   "criticality_reasons": [
-    "source officielle"
-   ],
-   "cve_details": {},
-   "cves": [],
-   "domain": "www.cybermalveillance.gouv.fr",
-   "excerpt": "À l’occasion de la 14e édition du Cybermois, Cybermalveillance.gouv.fr repart sur les routes avec le CyberTour de France 2026. Du 1er octobre au 4 novembre, six étapes organisées avec les Campus Cyber territoriaux, les collectivités et leurs partenaires permettront d’aller à la…",
-   "feed_priority": 2,
-   "feed_themes": [
-    "H4"
-   ],
-   "first_publishers": [
-    "Cybermalveillance.gouv.fr - Actualités"
-   ],
-   "glossary_axes_added": [],
-   "glossary_concepts": [],
-   "id": "855f590f59ecf001",
-   "is_event": false,
-   "kev": false,
-   "kev_ransomware": false,
-   "keyword_hits": {},
-   "language": "fr",
-   "level": "Info",
-   "official": true,
-   "published": "2026-09-15T10:52:39Z",
-   "relevance": 37,
-   "reliability": "À recouper",
-   "sectors": [
-    "collectivités"
-   ],
-   "source": "Cybermalveillance.gouv.fr - Actualités",
-   "source_country": "FR",
-   "source_language": "fr",
-   "source_type": "officielle",
-   "summary": "À l’occasion de la 14e édition du Cybermois, Cybermalveillance.gouv.fr repart sur les routes avec le CyberTour de France 2026. Du 1er octobre au 4 novembre, six étapes organisées avec les Campus Cyber territoriaux, les collectivités et leurs partenaires permettront d’aller à la…",
-   "summary_from": "original",
-   "summary_source": "extrait",
-   "tags": [],
-   "themes": [
-    "H4"
-   ],
-   "title": "CyberTour de France 2026 : le cybermois au plus près des territoires",
-   "translation_steps": 0,
-   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/cybertour-france-2026",
-   "why": null
-  },
-  {
-   "action": null,
-   "action_type": null,
-   "ai_tags": [],
-   "checks": {
-    "approved_domain": true,
-    "corroborated": false,
-    "cves_confirmed": null,
-    "https": true,
-    "not_sensational": true,
-    "plausible_date": true
-   },
-   "collected": "2026-11-22T20:26:59Z",
-   "corroboration_orgs": [
-    "GIP ACYMA"
-   ],
-   "corroboration_sources": [
-    "Cybermalveillance.gouv.fr - Actualités"
-   ],
-   "criticality": 10,
-   "criticality_reasons": [
-    "source officielle"
-   ],
-   "cve_details": {},
-   "cves": [],
-   "domain": "www.cybermalveillance.gouv.fr",
-   "excerpt": "À l’occasion du lancement de la 14ème édition du Cybermois, Cybermalveillance.gouv.fr, le dispositif national d’assistance et de prévention en cybersécurité, dévoile les résultats de son 3ème baromètre sur la perception cyber des Français, réalisé avec Ipsos Digital. L’étude…",
-   "feed_priority": 2,
-   "feed_themes": [
-    "H4"
-   ],
-   "first_publishers": [
-    "Cybermalveillance.gouv.fr - Actualités"
-   ],
-   "glossary_axes_added": [],
-   "glossary_concepts": [],
-   "id": "d7312b03123d048b",
-   "is_event": false,
-   "kev": false,
-   "kev_ransomware": false,
-   "keyword_hits": {},
-   "language": "fr",
-   "level": "Info",
-   "official": true,
-   "published": "2026-09-15T10:50:28Z",
-   "relevance": 27,
-   "reliability": "À recouper",
-   "sectors": [],
-   "source": "Cybermalveillance.gouv.fr - Actualités",
-   "source_country": "FR",
-   "source_language": "fr",
-   "source_type": "officielle",
-   "summary": "À l’occasion du lancement de la 14ème édition du Cybermois, Cybermalveillance.gouv.fr, le dispositif national d’assistance et de prévention en cybersécurité, dévoile les résultats de son 3ème baromètre sur la perception cyber des Français, réalisé avec Ipsos Digital. L’étude…",
-   "summary_from": "original",
-   "summary_source": "extrait",
-   "tags": [],
-   "themes": [
-    "H4"
-   ],
-   "title": "Cybermois 2026 : près d’un Français sur deux désormais notifié suite à une violation de ses données",
-   "translation_steps": 0,
-   "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/cp-cybermois-2026",
-   "why": null
   }
  ],
- "count": 800,
- "updated": "2026-12-13T21:49:02Z"
+ "count": 810,
+ "updated": "2026-12-14T14:23:34Z"
 }

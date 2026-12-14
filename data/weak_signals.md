@@ -633,3 +633,193 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:december -->
+## 2026-W51 · December (H4)
+
+- **Signal** : « December » cité 4 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer.
+- **Articles** : [Microsoft says December security updates may fail on some PCs](https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs) ; [Microsoft confirms Windows Hello issues after December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates) ; [Microsoft confirms Bluetooth issues after December Windows updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:hashicorp -->
+## 2026-W51 · HashiCorp (H4)
+
+- **Signal** : « HashiCorp » cité 4 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Of](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html) ; [HashiCorp confirms Terraform cloud breach, suspends services](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services) ; [HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI A](https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:iis2bleed -->
+## 2026-W51 · IIS2Bleed (H4)
+
+- **Signal** : « IIS2Bleed » cité 3 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,20](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html) ; [Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce) ; [IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on I](https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:alto -->
+## 2026-W51 · Alto (H4)
+
+- **Signal** : « Alto » cité 2 fois cette semaine (moyenne précédente : 0.47/semaine) par BleepingComputer, CERT-FR - Avis.
+- **Articles** : [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks) ; [Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:apereo -->
+## 2026-W51 · Apereo (H4)
+
+- **Signal** : « Apereo » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, CERT-FR - Avis.
+- **Articles** : [AI-assisted hackers stole auth secrets in Apereo CAS attacks](https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks) ; [Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:big-ip -->
+## 2026-W51 · BIG-IP (H4)
+
+- **Signal** : « BIG-IP » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [F5 warns of BIG-IP APM, AI security zero-days exploited in attacks](https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days) ; [F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerab](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:bluetooth -->
+## 2026-W51 · Bluetooth (H4)
+
+- **Signal** : « Bluetooth » cité 2 fois cette semaine (moyenne précédente : 0.47/semaine) par BleepingComputer.
+- **Articles** : [Microsoft releases emergency fix for Windows Bluetooth issues](https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues) ; [Microsoft confirms Bluetooth issues after December Windows updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:clickfix -->
+## 2026-W51 · ClickFix (H4)
+
+- **Signal** : « ClickFix » cité 2 fois cette semaine (moyenne précédente : 0.47/semaine) par BleepingComputer, Microsoft Security Blog.
+- **Articles** : [ClickFix attacks install OpenCode AI agent to steal victim’s data](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data) ; [ClickFix campaign targets crypto users with AI coding agent](https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:fortimanager -->
+## 2026-W51 · FortiManager (H4)
+
+- **Signal** : « FortiManager » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, CERT-FR - Alertes.
+- **Articles** : [Fortinet warns of critical FortiManager flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks) ; [Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)](https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:inesia -->
+## 2026-W51 · INESIA (H3)
+
+- **Signal** : « INESIA » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par ANSSI - Actualités.
+- **Articles** : [Retour sur la journée scientifique de l’INESIA](https://cyber.gouv.fr/actualites/retour-sur-la-journee-scientifique-de-linesia) ; [Retour sur la journée sur l’évaluation et la sécurité de l’IA organisée par l’IN](https://cyber.gouv.fr/actualites/retour-sur-la-journee-evaluation-securite-ia-de-linesia)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:itsm -->
+## 2026-W51 · ITSM (H4)
+
+- **Signal** : « ITSM » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE](https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html) ; [Ivanti warns of max-severity ITSM remote code execution flaw](https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:netscaler -->
+## 2026-W51 · NetScaler (H4)
+
+- **Signal** : « NetScaler » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par The Hacker News.
+- **Articles** : [SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resis](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html) ; [Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authenticat](https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:networks -->
+## 2026-W51 · Networks (H4)
+
+- **Signal** : « Networks » cité 2 fois cette semaine (moyenne précédente : 0.47/semaine) par BleepingComputer, CERT-FR - Avis.
+- **Articles** : [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks) ; [Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:nvidia -->
+## 2026-W51 · NVIDIA (H4)
+
+- **Signal** : « NVIDIA » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Dri](https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html) ; [Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:opencode -->
+## 2026-W51 · OpenCode (H4)
+
+- **Signal** : « OpenCode » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html) ; [ClickFix attacks install OpenCode AI agent to steal victim’s data](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:palo -->
+## 2026-W51 · Palo (H4)
+
+- **Signal** : « Palo » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, CERT-FR - Avis.
+- **Articles** : [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks) ; [Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:shadowwraith -->
+## 2026-W51 · ShadowWraith (H4)
+
+- **Signal** : « ShadowWraith » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par Microsoft Security Blog, The Hacker News.
+- **Articles** : [Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Mem](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html) ; [ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal](https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:siemens -->
+## 2026-W51 · Siemens (H4)
+
+- **Signal** : « Siemens » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par CERT-FR - Avis.
+- **Articles** : [Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723) ; [Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:turntag -->
+## 2026-W51 · TurnTag (H4)
+
+- **Signal** : « TurnTag » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [New TurnTag ICS malware changed settings in attacks on water utilities](https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities) ; [New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwel](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
