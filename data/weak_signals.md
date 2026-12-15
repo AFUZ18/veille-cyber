@@ -823,3 +823,23 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:wordpress -->
+## 2026-W51 · WordPress (H1)
+
+- **Signal** : « WordPress » cité 3 fois cette semaine (moyenne précédente : 0.89/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Hackers poison Popup Maker plugin feed to backdoor WordPress websites](https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites) ; [Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Account](https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html) ; [ExtendThemes supply chain attack creates rogue WordPress admins](https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:zero-days -->
+## 2026-W51 · Zero-Days (H4)
+
+- **Signal** : « Zero-Days » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par The Hacker News, Wiz Blog.
+- **Articles** : [ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days](https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results) ; [Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spy](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
