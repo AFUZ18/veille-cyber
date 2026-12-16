@@ -843,3 +843,23 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:plcs -->
+## 2026-W51 · PLCs (H4)
+
+- **Signal** : « PLCs » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par CISA - Cybersecurity Advisories, The Hacker News.
+- **Articles** : [Siemens SIMATIC S7 PLCs Web Server](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13) ; [New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwel](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:simatic -->
+## 2026-W51 · SIMATIC (H4)
+
+- **Signal** : « SIMATIC » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par CISA - Cybersecurity Advisories.
+- **Articles** : [Siemens SIMATIC S7 PLCs Web Server](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13) ; [Siemens SIMATIC S7-1500](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
