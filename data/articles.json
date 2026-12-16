@@ -12,6 +12,1833 @@
     "not_sensational": true,
     "plausible_date": true
    },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "e32369d608d7d4b2",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T20:46:03Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security",
+    "Business"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Resy dining reservation service taken offline after security incident",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : authentication bypass"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [
+    "H2"
+   ],
+   "glossary_concepts": [
+    "persistance"
+   ],
+   "id": "cb98bfd5adad041d",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T20:42:34Z",
+   "relevance": 52,
+   "reliability": "À recouper",
+   "sectors": [
+    "Fortinet"
+   ],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H2",
+    "H4"
+   ],
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "Magnet Forensics"
+   ],
+   "corroboration_sources": [
+    "Magnet Forensics Blog"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.magnetforensics.com",
+   "excerpt": "Insider threats and AI-powered attacks are lowering the barrier to cybercrime. Why preservation, timelines and complete investigations matter heading into 2027. The post Who is getting coal this year? The insider who stole Christmas appeared first on Magnet Forensics .",
+   "feed_priority": 3,
+   "feed_themes": [
+    "H2"
+   ],
+   "first_publishers": [
+    "Magnet Forensics Blog"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "analyse-forensique"
+   ],
+   "id": "d154946833514065",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H2": [
+     "forensic",
+     "forensics",
+     "timeline"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T20:04:01Z",
+   "relevance": 20,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "Magnet Forensics Blog",
+   "source_country": "CA",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "Insider threats and AI-powered attacks are lowering the barrier to cybercrime. Why preservation, timelines and complete investigations matter heading into 2027. The post Who is getting coal this year? The insider who stole Christmas appeared first on Magnet Forensics .",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Industry News"
+   ],
+   "themes": [
+    "H2"
+   ],
+   "title": "Who is getting coal this year? The insider who stole Christmas",
+   "translation_steps": 0,
+   "url": "https://www.magnetforensics.com/blog/who-is-getting-coal-this-year-the-insider-who-stole-christmas",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {
+    "CVE-2026-145930": {
+     "cvss": null,
+     "epss": null,
+     "kev": false,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2026-145930"
+   ],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "conteneurs"
+   ],
+   "id": "9899deee36c60c27",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H1": [
+     "container"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T19:26:51Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H1",
+    "H4"
+   ],
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 20,
+   "criticality_reasons": [
+    "mots-clés : actively exploited, remote code execution"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "exploitation-active",
+    "execution-code-distance"
+   ],
+   "id": "c9aff83086926d77",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T19:04:36Z",
+   "relevance": 29,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": true,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 65,
+   "criticality_reasons": [
+    "CISA KEV (CVE-2026-131524)",
+    "mots-clés : actively exploited, in the wild, rce"
+   ],
+   "cve_details": {
+    "CVE-2026-131524": {
+     "cvss": null,
+     "epss": null,
+     "kev": true,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "exploitation-active",
+    "execution-code-distance"
+   ],
+   "id": "18a8f2f67d7b8ddc",
+   "is_event": false,
+   "kev": true,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Élevé",
+   "official": false,
+   "published": "2026-12-16T18:49:03Z",
+   "relevance": 38,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 20,
+   "criticality_reasons": [
+    "mots-clés : rce, remote code execution"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "execution-code-distance"
+   ],
+   "id": "180b05c26334947e",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T18:15:05Z",
+   "relevance": 29,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [
+    "H2"
+   ],
+   "glossary_concepts": [
+    "persistance"
+   ],
+   "id": "a55e01e3a2a41ea8",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T17:00:55Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H2",
+    "H4"
+   ],
+   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "Google"
+   ],
+   "corroboration_sources": [
+    "Google Cloud - Security & Identity"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "cloud.google.com",
+   "excerpt": "Threat actors in 2026 built networks of agents that can automate scans and accelerate operations — and in some cases, even compromise systems in under six hours. To help defenders stay ahead of today’s threats, Google Cloud gathered security experts, practitioners, and government leaders at our…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1"
+   ],
+   "first_publishers": [
+    "Google Cloud - Security & Identity"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "8f235f2f2888b643",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H1": [
+     "cloud",
+     "Google Cloud"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T17:00:00Z",
+   "relevance": 45,
+   "reliability": "À recouper",
+   "sectors": [
+    "industrie",
+    "GCP"
+   ],
+   "source": "Google Cloud - Security & Identity",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "Threat actors in 2026 built networks of agents that can automate scans and accelerate operations — and in some cases, even compromise systems in under six hours. To help defenders stay ahead of today’s threats, Google Cloud gathered security experts, practitioners, and government leaders at our…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security & Identity"
+   ],
+   "themes": [
+    "H1"
+   ],
+   "title": "The best of Cyber Defense Summit 2026, now on demand",
+   "translation_steps": 0,
+   "url": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "af2ba41796a23379",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H1": [
+     "AWS"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T16:56:17Z",
+   "relevance": 50,
+   "reliability": "À recouper",
+   "sectors": [
+    "AWS"
+   ],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H1",
+    "H4"
+   ],
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "a873c0b3ad1cf948",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T16:46:07Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "Wiz"
+   ],
+   "corroboration_sources": [
+    "Wiz Blog"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.wiz.io",
+   "excerpt": "How Wiz worked with Google DeepMind to train Gemini Titanium, a frontier cybersecurity model for AI pentesting and cyber defense",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1"
+   ],
+   "first_publishers": [
+    "Wiz Blog"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "06e7a94b163287a7",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T16:00:03Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "Wiz Blog",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "How Wiz worked with Google DeepMind to train Gemini Titanium, a frontier cybersecurity model for AI pentesting and cyber defense",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H1"
+   ],
+   "title": "Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model",
+   "translation_steps": 0,
+   "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "3940484c32f59d8c",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "CISA"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T15:28:51Z",
+   "relevance": 35,
+   "reliability": "À recouper",
+   "sectors": [
+    "VMware"
+   ],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "persistance"
+   ],
+   "id": "2d18873c0a8c1d40",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H2": [
+     "intrusion"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T15:16:11Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H2",
+    "H4"
+   ],
+   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "conteneurs"
+   ],
+   "id": "676c4dac6b0e6010",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H1": [
+     "container"
+    ],
+    "H4": [
+     "CISA"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T15:00:10Z",
+   "relevance": 50,
+   "reliability": "À recouper",
+   "sectors": [
+    "Microsoft 365"
+   ],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H1",
+    "H4"
+   ],
+   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "Wiz"
+   ],
+   "corroboration_sources": [
+    "Wiz Blog"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.wiz.io",
+   "excerpt": "NSPM-19 directs federal security and IT leaders to quickly inventory internet exposed systems and remediate risk for high-value systems. Wiz helps automate resource discovery and prioritize true risk through system context.",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1"
+   ],
+   "first_publishers": [
+    "Wiz Blog"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "c130cdd36f7b6367",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T13:00:00Z",
+   "relevance": 35,
+   "reliability": "À recouper",
+   "sectors": [
+    "industrie"
+   ],
+   "source": "Wiz Blog",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "NSPM-19 directs federal security and IT leaders to quickly inventory internet exposed systems and remediate risk for high-value systems. Wiz helps automate resource discovery and prioritize true risk through system context.",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H1"
+   ],
+   "title": "What NSPM-19 Means for Securing Federal and Critical Infrastructure",
+   "translation_steps": 0,
+   "url": "https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "Wiz"
+   ],
+   "corroboration_sources": [
+    "Wiz Blog"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.wiz.io",
+   "excerpt": "How new remediation templates, Atlassian MCP context, Action Templates, and end-to-end Run History help security teams match the pace of AI-driven threats and rapid development",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1"
+   ],
+   "first_publishers": [
+    "Wiz Blog"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "9c1bbafd8a0e2e8d",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T13:00:00Z",
+   "relevance": 35,
+   "reliability": "À recouper",
+   "sectors": [
+    "Microsoft 365"
+   ],
+   "source": "Wiz Blog",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "How new remediation templates, Atlassian MCP context, Action Templates, and end-to-end Run History help security teams match the pace of AI-driven threats and rapid development",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H1"
+   ],
+   "title": "What’s new with Workflows: Governed AI Remediation, Deeper Context, and Full Run Visibility",
+   "translation_steps": 0,
+   "url": "https://www.wiz.io/blog/wiz-workflows-security-automation",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "Wiz"
+   ],
+   "corroboration_sources": [
+    "Wiz Blog"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.wiz.io",
+   "excerpt": "Attackers use each credential they steal to get the next one, moving between people, service accounts, and AI agents, and AI is making that faster. Wiz shows teams where those identity paths lead so they can close them before an attacker does, and catch the ones already in use.",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1"
+   ],
+   "first_publishers": [
+    "Wiz Blog"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "agents-ia"
+   ],
+   "id": "fa9d74ff6f1b4dbd",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H3": [
+     "AI agent"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T13:00:00Z",
+   "relevance": 50,
+   "reliability": "À recouper",
+   "sectors": [
+    "Microsoft 365"
+   ],
+   "source": "Wiz Blog",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "Attackers use each credential they steal to get the next one, moving between people, service accounts, and AI agents, and AI is making that faster. Wiz shows teams where those identity paths lead so they can close them before an attacker does, and catch the ones already in use.",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H1",
+    "H3"
+   ],
+   "title": "Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents",
+   "translation_steps": 0,
+   "url": "https://www.wiz.io/blog/break-the-identity-chain",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "25fccf9df3fabbff",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T12:54:08Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "1d7447936065563e",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T11:46:04Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Rebuild the planet",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [
+    "EPSS 1%"
+   ],
+   "cve_details": {
+    "CVE-2026-151084": {
+     "cvss": null,
+     "epss": 0.0051,
+     "kev": false,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2026-151084"
+   ],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "correctif"
+   ],
+   "id": "060ccb7239dabcea",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "patch"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T11:24:34Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": true,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "ANSSI"
+   ],
+   "corroboration_sources": [
+    "ANSSI - Actualités"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "source officielle"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "cyber.gouv.fr",
+   "excerpt": "L’Agence nationale pour la cybersécurité de la République d’Italie (ACN) et l’Agence nationale de la sécurité des systèmes [...]",
+   "feed_priority": 1,
+   "feed_themes": [
+    "H3",
+    "H4"
+   ],
+   "first_publishers": [
+    "ANSSI - Actualités"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "1e678ba9864e1442",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "ANSSI"
+    ]
+   },
+   "language": "fr",
+   "level": "Info",
+   "official": true,
+   "published": "2026-12-16T11:16:00Z",
+   "relevance": 52,
+   "reliability": "Vérifié",
+   "sectors": [],
+   "source": "ANSSI - Actualités",
+   "source_country": "FR",
+   "source_language": "fr",
+   "source_type": "officielle",
+   "summary": "L’Agence nationale pour la cybersécurité de la République d’Italie (ACN) et l’Agence nationale de la sécurité des systèmes [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H3",
+    "H4"
+   ],
+   "title": "Déclaration d'entente : L'ANSSI et l'ACN renforce leur coopération",
+   "translation_steps": 0,
+   "url": "https://cyber.gouv.fr/actualites/declaration-anssi-acn",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "Google"
+   ],
+   "corroboration_sources": [
+    "Google Cloud - Security & Identity"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "cloud.google.com",
+   "excerpt": "Effective digital sovereignty needs more than local data storage. Today’s organizations require auditable operational independence. Following the launch of the PREMI3NS blueprint with S3NS in France, Google Cloud and Thales are marking a foundational milestone in Germany: Google Cloud Dedicated…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1"
+   ],
+   "first_publishers": [
+    "Google Cloud - Security & Identity"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "b4074edab4f34fe2",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H1": [
+     "cloud",
+     "Google Cloud",
+     "S3NS"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T11:00:00Z",
+   "relevance": 45,
+   "reliability": "À recouper",
+   "sectors": [
+    "GCP",
+    "S3NS"
+   ],
+   "source": "Google Cloud - Security & Identity",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "Effective digital sovereignty needs more than local data storage. Today’s organizations require auditable operational independence. Following the launch of the PREMI3NS blueprint with S3NS in France, Google Cloud and Thales are marking a foundational milestone in Germany: Google Cloud Dedicated…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Infrastructure",
+    "Security & Identity"
+   ],
+   "themes": [
+    "H1"
+   ],
+   "title": "Advancing sovereign hyperscaler innovation in Germany",
+   "translation_steps": 0,
+   "url": "https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "correctif"
+   ],
+   "id": "afd732399c1ceb74",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T10:54:04Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Microsoft"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Microsoft fixes Windows Hello issues caused by December updates",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": true,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 40,
+   "criticality_reasons": [
+    "CISA KEV (CVE-2026-120017)",
+    "EPSS 0%"
+   ],
+   "cve_details": {
+    "CVE-2026-120017": {
+     "cvss": null,
+     "epss": 0.0044,
+     "kev": true,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2026-120017"
+   ],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "f6332e48a957833f",
+   "is_event": false,
+   "kev": true,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Moyen",
+   "official": false,
+   "published": "2026-12-16T10:24:02Z",
+   "relevance": 33,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "efd3ada1f234a996",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T09:34:00Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
    "collected": "2026-12-16T08:39:20Z",
    "corroboration_orgs": [
     "BleepingComputer"
@@ -439,6 +2266,144 @@
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
    "translation_steps": 0,
    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": true,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "ANSSI"
+   ],
+   "corroboration_sources": [
+    "CERT-FR - Avis"
+   ],
+   "criticality": 20,
+   "criticality_reasons": [
+    "mots-clés : exécution de code arbitraire à distance",
+    "source officielle"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.cert.cyber.gouv.fr",
+   "excerpt": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "feed_priority": 1,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "CERT-FR - Avis"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "execution-code-distance"
+   ],
+   "id": "265850006d6502d1",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "fr",
+   "level": "Info",
+   "official": true,
+   "published": "2026-12-16T00:00:00Z",
+   "relevance": 39,
+   "reliability": "Vérifié",
+   "sectors": [],
+   "source": "CERT-FR - Avis",
+   "source_country": "FR",
+   "source_language": "fr",
+   "source_type": "officielle",
+   "summary": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+   "translation_steps": 0,
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": true,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "ANSSI"
+   ],
+   "corroboration_sources": [
+    "CERT-FR - Avis"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "source officielle"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.cert.cyber.gouv.fr",
+   "excerpt": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform. Aikido a publié un billet de blogue (cf....",
+   "feed_priority": 1,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "CERT-FR - Avis"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "1c1596570fc72a8c",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H1": [
+     "cloud"
+    ]
+   },
+   "language": "fr",
+   "level": "Info",
+   "official": true,
+   "published": "2026-12-16T00:00:00Z",
+   "relevance": 52,
+   "reliability": "Vérifié",
+   "sectors": [],
+   "source": "CERT-FR - Avis",
+   "source_country": "FR",
+   "source_language": "fr",
+   "source_type": "officielle",
+   "summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform. Aikido a publié un billet de blogue (cf....",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H1",
+    "H4"
+   ],
+   "title": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+   "translation_steps": 0,
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740",
    "why": null
   },
   {
@@ -1296,6 +3261,80 @@
    "ai_tags": [],
    "checks": {
     "approved_domain": true,
+    "corroborated": true,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "ANSSI"
+   ],
+   "corroboration_sources": [
+    "ANSSI - Actualités"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "source officielle"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "cyber.gouv.fr",
+   "excerpt": "Le référentiel d'exigences applicables aux prestataires de réponse aux incidents de sécurité cyber (PRIS) est mis à jour et intégrera le pilotage et la coordination de la remédiation.",
+   "feed_priority": 1,
+   "feed_themes": [
+    "H3",
+    "H4"
+   ],
+   "first_publishers": [
+    "ANSSI - Actualités"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "reponse-incident"
+   ],
+   "id": "b8088aeb35f64704",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H2": [
+     "réponse aux incidents"
+    ]
+   },
+   "language": "fr",
+   "level": "Info",
+   "official": true,
+   "published": "2026-12-15T13:39:00Z",
+   "relevance": 52,
+   "reliability": "Vérifié",
+   "sectors": [],
+   "source": "ANSSI - Actualités",
+   "source_country": "FR",
+   "source_language": "fr",
+   "source_type": "officielle",
+   "summary": "Le référentiel d'exigences applicables aux prestataires de réponse aux incidents de sécurité cyber (PRIS) est mis à jour et intégrera le pilotage et la coordination de la remédiation.",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H2",
+    "H3",
+    "H4"
+   ],
+   "title": "Mise à jour du référentiel d’exigences PRIS en version 3.3",
+   "translation_steps": 0,
+   "url": "https://cyber.gouv.fr/actualites/mise-a-jour-referentiel-pris",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
     "corroborated": false,
     "cves_confirmed": null,
     "https": true,
@@ -1918,6 +3957,7 @@
    "action": null,
    "action_type": null,
    "ai_tags": [],
+   "also_in": [],
    "checks": {
     "approved_domain": true,
     "corroborated": true,
@@ -2596,12 +4636,13 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-146700": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00671,
      "kev": false,
      "nvd_found": null
     }
@@ -2908,66 +4949,67 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-140285": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00514,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140286": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00476,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140287": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.0056,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140288": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00371,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140296": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00544,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140305": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00269,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140308": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00688,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140309": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00325,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140310": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00361,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140311": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00649,
      "kev": false,
      "nvd_found": null
     }
@@ -3752,6 +5794,74 @@
    "title": "Barnes & Noble discloses data breach exposing customer info",
    "translation_steps": 0,
    "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": true,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-16T21:09:36Z",
+   "corroboration_orgs": [
+    "ANSSI"
+   ],
+   "corroboration_sources": [
+    "CERT-FR - Avis"
+   ],
+   "criticality": 20,
+   "criticality_reasons": [
+    "mots-clés : exécution de code arbitraire à distance",
+    "source officielle"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.cert.cyber.gouv.fr",
+   "excerpt": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "feed_priority": 1,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "CERT-FR - Avis"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "execution-code-distance"
+   ],
+   "id": "06d15849ff3ebfdc",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "fr",
+   "level": "Info",
+   "official": true,
+   "published": "2026-12-15T00:00:00Z",
+   "relevance": 39,
+   "reliability": "Vérifié",
+   "sectors": [],
+   "source": "CERT-FR - Avis",
+   "source_country": "FR",
+   "source_language": "fr",
+   "source_type": "officielle",
+   "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+   "translation_steps": 0,
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738",
    "why": null
   },
   {
@@ -5289,7 +7399,7 @@
    "checks": {
     "approved_domain": true,
     "corroborated": true,
-    "cves_confirmed": null,
+    "cves_confirmed": true,
     "https": true,
     "not_sensational": true,
     "plausible_date": true
@@ -5315,7 +7425,7 @@
    ],
    "criticality": 42,
    "criticality_reasons": [
-    "CISA KEV (CVE-2026-142748)",
+    "CISA KEV (CVE-2026-142748, CVE-2026-145705)",
     "EPSS 9%"
    ],
    "cve_details": {
@@ -5328,7 +7438,7 @@
     "CVE-2026-145705": {
      "cvss": null,
      "epss": 0.01317,
-     "kev": false,
+     "kev": true,
      "nvd_found": null
     }
    },
@@ -7481,7 +9591,7 @@
    "checks": {
     "approved_domain": true,
     "corroborated": true,
-    "cves_confirmed": null,
+    "cves_confirmed": true,
     "https": true,
     "not_sensational": true,
     "plausible_date": true
@@ -7505,15 +9615,16 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 0,
+   "criticality": 40,
    "criticality_reasons": [
+    "CISA KEV (CVE-2026-145705)",
     "EPSS 1%"
    ],
    "cve_details": {
     "CVE-2026-145705": {
      "cvss": null,
      "epss": 0.01317,
-     "kev": false,
+     "kev": true,
      "nvd_found": null
     }
    },
@@ -7534,14 +9645,14 @@
    "glossary_concepts": [],
    "id": "c88ce3ac6b979191",
    "is_event": false,
-   "kev": false,
+   "kev": true,
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": false,
    "published": "2026-12-11T13:37:18Z",
-   "relevance": 25,
+   "relevance": 33,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -12626,7 +14737,7 @@
    "checks": {
     "approved_domain": true,
     "corroborated": true,
-    "cves_confirmed": null,
+    "cves_confirmed": true,
     "https": true,
     "not_sensational": true,
     "plausible_date": true
@@ -12650,8 +14761,9 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 20,
+   "criticality": 60,
    "criticality_reasons": [
+    "CISA KEV (CVE-2026-145705)",
     "EPSS 1%",
     "mots-clés : rce, remote code execution"
    ],
@@ -12659,7 +14771,7 @@
     "CVE-2026-145705": {
      "cvss": null,
      "epss": 0.01317,
-     "kev": false,
+     "kev": true,
      "nvd_found": null
     }
    },
@@ -12682,14 +14794,14 @@
    ],
    "id": "78b86ccb54315936",
    "is_event": false,
-   "kev": false,
+   "kev": true,
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Info",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-09T15:52:58Z",
-   "relevance": 29,
+   "relevance": 37,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "BleepingComputer",
@@ -21510,7 +23622,7 @@
    "checks": {
     "approved_domain": true,
     "corroborated": false,
-    "cves_confirmed": null,
+    "cves_confirmed": true,
     "https": true,
     "not_sensational": true,
     "plausible_date": true
@@ -21522,8 +23634,9 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 10,
+   "criticality": 50,
    "criticality_reasons": [
+    "CISA KEV (CVE-2026-58072)",
     "EPSS 0%",
     "mots-clés : in the wild"
    ],
@@ -21531,7 +23644,7 @@
     "CVE-2026-58072": {
      "cvss": null,
      "epss": 0.00474,
-     "kev": false,
+     "kev": true,
      "nvd_found": null
     }
    },
@@ -21554,14 +23667,14 @@
    ],
    "id": "c73bbbf48813a4cb",
    "is_event": false,
-   "kev": false,
+   "kev": true,
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Info",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-05T11:04:59Z",
-   "relevance": 37,
+   "relevance": 45,
    "reliability": "À recouper",
    "sectors": [
     "Veeam"
@@ -37883,13 +39996,13 @@
    "cve_details": {
     "CVE-2026-120705": {
      "cvss": null,
-     "epss": 0.40193,
+     "epss": 0.39686,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-129243": {
      "cvss": null,
-     "epss": 0.38507,
+     "epss": 0.39579,
      "kev": true,
      "nvd_found": null
     }
@@ -63406,74 +65519,8 @@
    "translation_steps": 0,
    "url": "https://blog.trailofbits.com/2026/09/18/auditing-in-the-age-of-good-enough-ai",
    "why": null
-  },
-  {
-   "action": null,
-   "action_type": null,
-   "ai_tags": [],
-   "checks": {
-    "approved_domain": true,
-    "corroborated": false,
-    "cves_confirmed": null,
-    "https": true,
-    "not_sensational": true,
-    "plausible_date": true
-   },
-   "collected": "2026-11-22T20:26:59Z",
-   "corroboration_orgs": [
-    "Volatility Foundation"
-   ],
-   "corroboration_sources": [
-    "Volatility 3 - releases"
-   ],
-   "criticality": 0,
-   "criticality_reasons": [],
-   "cve_details": {},
-   "cves": [],
-   "domain": "github.com",
-   "excerpt": "What's Changed Some of the improvements made in this release are as follows: General: Rework where the banner output happens by @ikelos in #1981 Make the renderers plugin directory a package by @Hmkz0x00 in #2015 Feature: new renderer support Mermaid 🧜‍♀️ (for tree relationship). by @digitalisx in…",
-   "feed_priority": 2,
-   "feed_themes": [
-    "H2"
-   ],
-   "first_publishers": [
-    "Volatility 3 - releases"
-   ],
-   "glossary_axes_added": [],
-   "glossary_concepts": [],
-   "id": "fa184164532ec705",
-   "is_event": false,
-   "kev": false,
-   "kev_ransomware": false,
-   "keyword_hits": {
-    "H2": [
-     "Volatility"
-    ]
-   },
-   "language": "en",
-   "level": "Info",
-   "official": false,
-   "published": "2026-09-17T19:47:09Z",
-   "relevance": 25,
-   "reliability": "À recouper",
-   "sectors": [],
-   "source": "Volatility 3 - releases",
-   "source_country": "INT",
-   "source_language": "en",
-   "source_type": "outil",
-   "summary": "What's Changed Some of the improvements made in this release are as follows: General: Rework where the banner output happens by @ikelos in #1981 Make the renderers plugin directory a package by @Hmkz0x00 in #2015 Feature: new renderer support Mermaid 🧜‍♀️ (for tree relationship). by @digitalisx in…",
-   "summary_from": "original",
-   "summary_source": "extrait",
-   "tags": [],
-   "themes": [
-    "H2"
-   ],
-   "title": "Volatility 3 2.28.2",
-   "translation_steps": 0,
-   "url": "https://github.com/volatilityfoundation/volatility3/releases/tag/v2.28.2",
-   "why": null
   }
  ],
- "count": 871,
- "updated": "2026-12-16T08:42:39Z"
+ "count": 900,
+ "updated": "2026-12-16T21:12:37Z"
 }

@@ -863,3 +863,53 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:gitlab -->
+## 2026-W51 · GitLab (H4)
+
+- **Signal** : « GitLab » cité 3 fois cette semaine (moyenne précédente : 0.0/semaine) par CERT-FR - Avis, The Hacker News.
+- **Articles** : [GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Craft](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html) ; [Vulnérabilité dans GitLab (15 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738) ; [GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a Fil](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:oracle24shell -->
+## 2026-W51 · Oracle24Shell (H4)
+
+- **Signal** : « Oracle24Shell » cité 3 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, CERT-FR - Avis, The Hacker News.
+- **Articles** : [24-year-old Oracle24Shell database flaw lets remote hackers run commands](https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands) ; [24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Witho](https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html) ; [Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:hello -->
+## 2026-W51 · Hello (H4)
+
+- **Signal** : « Hello » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer.
+- **Articles** : [Microsoft fixes Windows Hello issues caused by December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates) ; [Microsoft confirms Windows Hello issues after December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:randreaper -->
+## 2026-W51 · RandReaper (H4)
+
+- **Signal** : « RandReaper » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives](https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives) ; [New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Da](https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:uefi -->
+## 2026-W51 · UEFI (H4)
+
+- **Signal** : « UEFI » cité 2 fois cette semaine (moyenne précédente : 0.41/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives](https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives) ; [New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Da](https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
