@@ -12,6 +12,533 @@
     "not_sensational": true,
     "plausible_date": true
    },
+   "collected": "2026-12-17T05:59:39Z",
+   "corroboration_orgs": [
+    "Magnet Forensics"
+   ],
+   "corroboration_sources": [
+    "Magnet Forensics Blog"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.magnetforensics.com",
+   "excerpt": "More than a third of public sector digital investigation professionals have faced a claim that evidence was AI-generated. See how agencies verify and defend digital media. The post Digital evidence authenticity: when evidence is challenged as AI-generated appeared first on Magnet Forensics .",
+   "feed_priority": 3,
+   "feed_themes": [
+    "H2"
+   ],
+   "first_publishers": [
+    "Magnet Forensics Blog"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "analyse-forensique"
+   ],
+   "id": "c7ebc7cc3b8baab6",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H2": [
+     "forensic",
+     "forensics"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-17T03:22:10Z",
+   "relevance": 20,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "Magnet Forensics Blog",
+   "source_country": "CA",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "More than a third of public sector digital investigation professionals have faced a claim that evidence was AI-generated. See how agencies verify and defend digital media. The post Digital evidence authenticity: when evidence is challenged as AI-generated appeared first on Magnet Forensics .",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Featured news"
+   ],
+   "themes": [
+    "H2"
+   ],
+   "title": "Digital evidence authenticity: when evidence is challenged as AI-generated",
+   "translation_steps": 0,
+   "url": "https://www.magnetforensics.com/blog/digital-evidence-authenticity-when-evidence-is-challenged-as-ai-generated",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-17T05:59:39Z",
+   "corroboration_orgs": [
+    "Amazon"
+   ],
+   "corroboration_sources": [
+    "AWS Security Blog"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "aws.amazon.com",
+   "excerpt": "If you think your Amazon Web Services (AWS) account has been involved in a security event, open an AWS Support Case with AWS now and preserve evidence until you decide, with your business and legal stakeholders, which resources to change or remove. This guide covers the first day, how to recover…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1"
+   ],
+   "first_publishers": [
+    "AWS Security Blog"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "ae58ef3de3d4ea8c",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H1": [
+     "AWS"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-17T02:31:25Z",
+   "relevance": 35,
+   "reliability": "À recouper",
+   "sectors": [
+    "AWS"
+   ],
+   "source": "AWS Security Blog",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "If you think your Amazon Web Services (AWS) account has been involved in a security event, open an AWS Support Case with AWS now and preserve evidence until you decide, with your business and legal stakeholders, which resources to change or remove. This guide covers the first day, how to recover…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Best Practices",
+    "Security, Identity, & Compliance",
+    "Security Blog"
+   ],
+   "themes": [
+    "H1"
+   ],
+   "title": "What to do when you suspect a security event in your AWS account",
+   "translation_steps": 0,
+   "url": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-17T05:59:39Z",
+   "corroboration_orgs": [
+    "Amazon"
+   ],
+   "corroboration_sources": [
+    "AWS Security Blog"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "aws.amazon.com",
+   "excerpt": "In early December, Amazon, along with other technology providers including Anthropic and OpenAI, joined in support of the U.S. government’s guidance to accelerate the adoption of post-quantum cryptography (PQC). Advances in AI-assisted cryptographic research suggest that organizations should…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1"
+   ],
+   "first_publishers": [
+    "AWS Security Blog"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "b830d95206f975a7",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H1": [
+     "AWS"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-17T01:58:49Z",
+   "relevance": 35,
+   "reliability": "À recouper",
+   "sectors": [
+    "AWS"
+   ],
+   "source": "AWS Security Blog",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "In early December, Amazon, along with other technology providers including Anthropic and OpenAI, joined in support of the U.S. government’s guidance to accelerate the adoption of post-quantum cryptography (PQC). Advances in AI-assisted cryptographic research suggest that organizations should…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Foundational (100)",
+    "Security, Identity, & Compliance",
+    "Technical How-to",
+    "Security Blog"
+   ],
+   "themes": [
+    "H1"
+   ],
+   "title": "Accelerating PQC migration on AWS",
+   "translation_steps": 0,
+   "url": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-17T05:59:39Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : data breach"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "fuite-donnees"
+   ],
+   "id": "6ebcee1a0fc3ec8a",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "data breach"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-17T01:34:34Z",
+   "relevance": 27,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-17T05:59:39Z",
+   "corroboration_orgs": [
+    "Palo Alto Networks"
+   ],
+   "corroboration_sources": [
+    "Unit 42 (Palo Alto Networks)"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "unit42.paloaltonetworks.com",
+   "excerpt": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
+   "feed_priority": 1,
+   "feed_themes": [
+    "H1",
+    "H2"
+   ],
+   "first_publishers": [
+    "Unit 42 (Palo Alto Networks)"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "injection-prompt",
+    "ia-generative",
+    "agents-ia",
+    "hameconnage"
+   ],
+   "id": "94ef42004365a315",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H3": [
+     "prompt injection",
+     "LLM",
+     "AI agent",
+     "agentic"
+    ],
+    "H4": [
+     "phishing"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T23:00:45Z",
+   "relevance": 50,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "Unit 42 (Palo Alto Networks)",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "recherche",
+   "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "General",
+    "Insights",
+    "Agentic AI",
+    "LLM",
+    "phishing"
+   ],
+   "themes": [
+    "H1",
+    "H2",
+    "H3",
+    "H4"
+   ],
+   "title": "The Future of OAuth Threats",
+   "translation_steps": 0,
+   "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-17T05:59:39Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : data breach"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "fuite-donnees",
+    "protection-donnees"
+   ],
+   "id": "f9e24827a471ee74",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "data breach"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T22:32:21Z",
+   "relevance": 27,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-17T05:59:39Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : data breach"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "fuite-donnees"
+   ],
+   "id": "11522edfc52e6435",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "data breach"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-16T21:37:40Z",
+   "relevance": 27,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
    "collected": "2026-12-16T21:09:36Z",
    "corroboration_orgs": [
     "BleepingComputer"
@@ -5444,16 +5971,16 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 52,
+   "criticality": 70,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-142748)",
-    "EPSS 9%",
+    "EPSS 100%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.09176,
+     "epss": 0.99986,
      "kev": true,
      "nvd_found": null
     }
@@ -5484,7 +6011,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-12-15T09:27:30Z",
-   "relevance": 35,
+   "relevance": 39,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -5534,15 +6061,15 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 42,
+   "criticality": 60,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-142748)",
-    "EPSS 9%"
+    "EPSS 100%"
    ],
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.09176,
+     "epss": 0.99986,
      "kev": true,
      "nvd_found": null
     }
@@ -5568,10 +6095,10 @@
    "kev_ransomware": true,
    "keyword_hits": {},
    "language": "en",
-   "level": "Moyen",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-15T08:55:30Z",
-   "relevance": 43,
+   "relevance": 47,
    "reliability": "Vérifié",
    "sectors": [
     "industrie"
@@ -7423,21 +7950,21 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 42,
+   "criticality": 60,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-142748, CVE-2026-145705)",
-    "EPSS 9%"
+    "EPSS 100%"
    ],
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.09176,
+     "epss": 0.99986,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-145705": {
      "cvss": null,
-     "epss": 0.01317,
+     "epss": 0.76908,
      "kev": true,
      "nvd_found": null
     }
@@ -7464,10 +7991,10 @@
    "kev_ransomware": true,
    "keyword_hits": {},
    "language": "en",
-   "level": "Moyen",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-14T10:03:00Z",
-   "relevance": 33,
+   "relevance": 37,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -8567,10 +9094,10 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 42,
+   "criticality": 60,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-105519, CVE-2026-142748)",
-    "EPSS 9%"
+    "EPSS 100%"
    ],
    "cve_details": {
     "CVE-2026-105519": {
@@ -8581,7 +9108,7 @@
     },
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.09176,
+     "epss": 0.99986,
      "kev": true,
      "nvd_found": null
     }
@@ -8615,10 +9142,10 @@
     ]
    },
    "language": "en",
-   "level": "Moyen",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-11T21:40:18Z",
-   "relevance": 48,
+   "relevance": 52,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "Microsoft Security Blog",
@@ -9381,15 +9908,15 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 42,
+   "criticality": 60,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-142748)",
-    "EPSS 9%"
+    "EPSS 100%"
    ],
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.09176,
+     "epss": 0.99986,
      "kev": true,
      "nvd_found": null
     }
@@ -9421,10 +9948,10 @@
     ]
    },
    "language": "en",
-   "level": "Moyen",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-11T16:13:38Z",
-   "relevance": 48,
+   "relevance": 52,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "Wiz Blog",
@@ -9615,15 +10142,15 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 40,
+   "criticality": 55,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-145705)",
-    "EPSS 1%"
+    "EPSS 77%"
    ],
    "cve_details": {
     "CVE-2026-145705": {
      "cvss": null,
-     "epss": 0.01317,
+     "epss": 0.76908,
      "kev": true,
      "nvd_found": null
     }
@@ -9649,10 +10176,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Moyen",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-11T13:37:18Z",
-   "relevance": 33,
+   "relevance": 36,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -12218,15 +12745,15 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 42,
+   "criticality": 60,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-142748)",
-    "EPSS 9%"
+    "EPSS 100%"
    ],
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.09176,
+     "epss": 0.99986,
      "kev": true,
      "nvd_found": null
     }
@@ -12252,10 +12779,10 @@
    "kev_ransomware": true,
    "keyword_hits": {},
    "language": "en",
-   "level": "Moyen",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-10T14:00:57Z",
-   "relevance": 33,
+   "relevance": 37,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -13080,17 +13607,17 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 62,
+   "criticality": 80,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-142748)",
-    "EPSS 9%",
+    "EPSS 100%",
     "mots-clés : remote code execution",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.09176,
+     "epss": 0.99986,
      "kev": true,
      "nvd_found": null
     }
@@ -13125,10 +13652,10 @@
     ]
    },
    "language": "en",
-   "level": "Élevé",
+   "level": "Critique",
    "official": true,
    "published": "2026-12-10T12:00:00Z",
-   "relevance": 47,
+   "relevance": 51,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "CISA - Cybersecurity Advisories",
@@ -14297,16 +14824,16 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 62,
+   "criticality": 80,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-142748)",
-    "EPSS 9%",
+    "EPSS 100%",
     "mots-clés : actively exploited, rce"
    ],
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.09176,
+     "epss": 0.99986,
      "kev": true,
      "nvd_found": null
     }
@@ -14338,10 +14865,10 @@
    "kev_ransomware": true,
    "keyword_hits": {},
    "language": "en",
-   "level": "Élevé",
+   "level": "Critique",
    "official": false,
    "published": "2026-12-09T22:30:29Z",
-   "relevance": 62,
+   "relevance": 66,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "Unit 42 (Palo Alto Networks)",
@@ -14761,16 +15288,16 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 60,
+   "criticality": 75,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-145705)",
-    "EPSS 1%",
+    "EPSS 77%",
     "mots-clés : rce, remote code execution"
    ],
    "cve_details": {
     "CVE-2026-145705": {
      "cvss": null,
-     "epss": 0.01317,
+     "epss": 0.76908,
      "kev": true,
      "nvd_found": null
     }
@@ -14798,10 +15325,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Élevé",
+   "level": "Critique",
    "official": false,
    "published": "2026-12-09T15:52:58Z",
-   "relevance": 37,
+   "relevance": 40,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "BleepingComputer",
@@ -14913,7 +15440,7 @@
    "cve_details": {
     "CVE-2026-136270": {
      "cvss": null,
-     "epss": 0.00144,
+     "epss": 0.00238,
      "kev": false,
      "nvd_found": null
     }
@@ -15335,16 +15862,16 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 52,
+   "criticality": 70,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-142748)",
-    "EPSS 9%",
+    "EPSS 100%",
     "mots-clés : remote code execution"
    ],
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.09176,
+     "epss": 0.99986,
      "kev": true,
      "nvd_found": null
     }
@@ -15377,7 +15904,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-12-09T11:55:05Z",
-   "relevance": 50,
+   "relevance": 54,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "Wiz Blog",
@@ -15491,16 +16018,16 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 62,
+   "criticality": 80,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-142748)",
-    "EPSS 9%",
+    "EPSS 100%",
     "mots-clés : in the wild, remote code execution"
    ],
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.09176,
+     "epss": 0.99986,
      "kev": true,
      "nvd_found": null
     }
@@ -15529,10 +16056,10 @@
    "kev_ransomware": true,
    "keyword_hits": {},
    "language": "en",
-   "level": "Élevé",
+   "level": "Critique",
    "official": false,
    "published": "2026-12-09T11:26:24Z",
-   "relevance": 37,
+   "relevance": 41,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -15934,15 +16461,15 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 42,
+   "criticality": 60,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-142748)",
-    "EPSS 9%"
+    "EPSS 100%"
    ],
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.09176,
+     "epss": 0.99986,
      "kev": true,
      "nvd_found": null
     }
@@ -15972,10 +16499,10 @@
     ]
    },
    "language": "en",
-   "level": "Moyen",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-09T09:00:37Z",
-   "relevance": 43,
+   "relevance": 47,
    "reliability": "Vérifié",
    "sectors": [
     "Citrix"
@@ -16171,16 +16698,16 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 52,
+   "criticality": 70,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-142748)",
-    "EPSS 9%",
+    "EPSS 100%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.09176,
+     "epss": 0.99986,
      "kev": true,
      "nvd_found": null
     }
@@ -16217,7 +16744,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-12-09T06:42:54Z",
-   "relevance": 35,
+   "relevance": 39,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -65521,6 +66048,6 @@
    "why": null
   }
  ],
- "count": 900,
- "updated": "2026-12-16T21:12:37Z"
+ "count": 907,
+ "updated": "2026-12-17T06:00:33Z"
 }
