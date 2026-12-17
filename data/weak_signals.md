@@ -923,3 +923,33 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:ai-generated -->
+## 2026-W51 · AI-Generated (H4)
+
+- **Signal** : « AI-Generated » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par Magnet Forensics Blog, The Hacker News.
+- **Articles** : [AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays I](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) ; [Digital evidence authenticity: when evidence is challenged as AI-generated](https://www.magnetforensics.com/blog/digital-evidence-authenticity-when-evidence-is-challenged-as-ai-generated)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:gemini -->
+## 2026-W51 · Gemini (H4)
+
+- **Signal** : « Gemini » cité 2 fois cette semaine (moyenne précédente : 0.39/semaine) par BleepingComputer, Wiz Blog.
+- **Articles** : [FTC seeks $1 billion Google settlement over children’s Gemini privacy](https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy) ; [Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity ](https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:netweaver -->
+## 2026-W51 · NetWeaver (H4)
+
+- **Signal** : « NetWeaver » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Hackers now exploit max-severity SAP NetWeaver flaw in attacks](https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks) ; [Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
