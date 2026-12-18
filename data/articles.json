@@ -10,6 +10,771 @@
     "cves_confirmed": null,
     "https": true,
     "not_sensational": true,
+    "plausible_date": false
+   },
+   "collected": "2026-12-18T22:06:18Z",
+   "corroboration_orgs": [
+    "Google"
+   ],
+   "corroboration_sources": [
+    "Google Cloud - Security & Identity"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": true,
+   "domain": "cloud.google.com",
+   "excerpt": "",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1"
+   ],
+   "first_publishers": [
+    "Google Cloud - Security & Identity"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "cc5653c5d85f7c41",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H1": [
+     "cloud"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-18T22:06:18Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "Google Cloud - Security & Identity",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H1"
+   ],
+   "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+   "translation_steps": 0,
+   "url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-18T22:06:18Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "fa68a445c1673ca2",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H1": [
+     "cloud"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-18T21:11:31Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H1",
+    "H4"
+   ],
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-18T22:06:18Z",
+   "corroboration_orgs": [
+    "Google"
+   ],
+   "corroboration_sources": [
+    "Google Cloud - Security & Identity"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "cloud.google.com",
+   "excerpt": "In modern business, speed is the ultimate differentiator. Across every sector, organizations are rapidly adopting agents, workflows, and dynamic cloud architectures to outpace competition. However, innovation can’t act as an enterprise growth engine without foundational, proactive security. When…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1"
+   ],
+   "first_publishers": [
+    "Google Cloud - Security & Identity"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "e4bf2dc90354628b",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H1": [
+     "cloud"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-18T20:30:00Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "Google Cloud - Security & Identity",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "In modern business, speed is the ultimate differentiator. Across every sector, organizations are rapidly adopting agents, workflows, and dynamic cloud architectures to outpace competition. However, innovation can’t act as an enterprise growth engine without foundational, proactive security. When…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security & Identity",
+    "Startups"
+   ],
+   "themes": [
+    "H1"
+   ],
+   "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
+   "translation_steps": 0,
+   "url": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-18T22:06:18Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "31a2dfeae00ed0c9",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-18T20:12:09Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-18T22:06:18Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "5b22ccd64b12dc8b",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-18T19:54:51Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-18T22:06:18Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [
+    "H2"
+   ],
+   "glossary_concepts": [
+    "persistance"
+   ],
+   "id": "0841f86686a722e7",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-18T17:45:31Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H2",
+    "H4"
+   ],
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": true,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-18T22:06:18Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 50,
+   "criticality_reasons": [
+    "CISA KEV (CVE-2026-146888)",
+    "mots-clés : rce"
+   ],
+   "cve_details": {
+    "CVE-2026-146888": {
+     "cvss": null,
+     "epss": null,
+     "kev": true,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2026-146888"
+   ],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below -…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "execution-code-distance"
+   ],
+   "id": "6842dc17ec396b10",
+   "is_event": false,
+   "kev": true,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Élevé",
+   "official": false,
+   "published": "2026-12-18T17:44:35Z",
+   "relevance": 35,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below -…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-18T22:06:18Z",
+   "corroboration_orgs": [
+    "Microsoft"
+   ],
+   "corroboration_sources": [
+    "Microsoft Security Blog"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.microsoft.com",
+   "excerpt": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1",
+    "H4"
+   ],
+   "first_publishers": [
+    "Microsoft Security Blog"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "703fbbb2e439f90c",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-18T17:00:00Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "Microsoft Security Blog",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Quantum"
+   ],
+   "themes": [
+    "H1",
+    "H4"
+   ],
+   "title": "Accelerating the transition to stronger cryptography",
+   "translation_steps": 0,
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-18T22:06:18Z",
+   "corroboration_orgs": [
+    "Microsoft"
+   ],
+   "corroboration_sources": [
+    "Microsoft Security Blog"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.microsoft.com",
+   "excerpt": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1",
+    "H4"
+   ],
+   "first_publishers": [
+    "Microsoft Security Blog"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "3b662af7d6cdae3d",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-18T17:00:00Z",
+   "relevance": 50,
+   "reliability": "À recouper",
+   "sectors": [
+    "Microsoft 365"
+   ],
+   "source": "Microsoft Security Blog",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H1",
+    "H4"
+   ],
+   "title": "MDASH helps teams strengthen cryptography in source code",
+   "translation_steps": 0,
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-18T22:06:18Z",
+   "corroboration_orgs": [
+    "Palo Alto Networks"
+   ],
+   "corroboration_sources": [
+    "Unit 42 (Palo Alto Networks)"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "unit42.paloaltonetworks.com",
+   "excerpt": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .",
+   "feed_priority": 1,
+   "feed_themes": [
+    "H1",
+    "H2"
+   ],
+   "first_publishers": [
+    "Unit 42 (Palo Alto Networks)"
+   ],
+   "glossary_axes_added": [
+    "H4"
+   ],
+   "glossary_concepts": [
+    "mouvement-lateral",
+    "rancongiciel"
+   ],
+   "id": "822e907f29c285a8",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H1": [
+     "cloud"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-18T15:00:21Z",
+   "relevance": 50,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "Unit 42 (Palo Alto Networks)",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "recherche",
+   "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Cybercrime",
+    "Threat Research",
+    "Bling Libra",
+    "browser extension",
+    "data exfiltration",
+    "identity theft",
+    "Lateral Movement",
+    "MFA"
+   ],
+   "themes": [
+    "H1",
+    "H2",
+    "H4"
+   ],
+   "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+   "translation_steps": 0,
+   "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-18T22:06:18Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "41cc5fcfd6c4ee71",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-18T15:00:10Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
     "plausible_date": true
    },
    "collected": "2026-12-18T12:54:42Z",
@@ -572,12 +1337,13 @@
    ],
    "criticality": 40,
    "criticality_reasons": [
-    "CISA KEV (CVE-2026-133146)"
+    "CISA KEV (CVE-2026-133146)",
+    "EPSS 1%"
    ],
    "cve_details": {
     "CVE-2026-133146": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.0085,
      "kev": true,
      "nvd_found": null
     }
@@ -844,11 +1610,13 @@
     "The Hacker News"
    ],
    "criticality": 0,
-   "criticality_reasons": [],
+   "criticality_reasons": [
+    "EPSS 1%"
+   ],
    "cve_details": {
     "CVE-2026-138442": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00624,
      "kev": false,
      "nvd_found": null
     }
@@ -902,7 +1670,7 @@
    "ai_tags": [],
    "checks": {
     "approved_domain": true,
-    "corroborated": false,
+    "corroborated": true,
     "cves_confirmed": null,
     "https": true,
     "not_sensational": true,
@@ -910,19 +1678,22 @@
    },
    "collected": "2026-12-18T12:54:42Z",
    "corroboration_orgs": [
+    "ANSSI",
     "The Hacker News"
    ],
    "corroboration_sources": [
+    "CERT-FR - Alertes",
     "The Hacker News"
    ],
    "criticality": 20,
    "criticality_reasons": [
+    "EPSS 0%",
     "mots-clés : in the wild, authentication bypass"
    ],
    "cve_details": {
     "CVE-2026-152654": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00361,
      "kev": false,
      "nvd_found": null
     }
@@ -938,7 +1709,7 @@
     "H4"
    ],
    "first_publishers": [
-    "The Hacker News"
+    "CERT-FR - Alertes"
    ],
    "glossary_axes_added": [],
    "glossary_concepts": [
@@ -958,7 +1729,7 @@
    "official": false,
    "published": "2026-12-18T05:21:26Z",
    "relevance": 29,
-   "reliability": "À recouper",
+   "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
    "source_country": "IN",
@@ -996,11 +1767,13 @@
     "The Hacker News"
    ],
    "criticality": 0,
-   "criticality_reasons": [],
+   "criticality_reasons": [
+    "EPSS 0%"
+   ],
    "cve_details": {
     "CVE-2026-149556": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00192,
      "kev": false,
      "nvd_found": null
     }
@@ -1048,6 +1821,217 @@
    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
    "translation_steps": 0,
    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": true,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-18T22:06:18Z",
+   "corroboration_orgs": [
+    "ANSSI",
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "CERT-FR - Alertes",
+    "The Hacker News"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "EPSS 0%",
+    "source officielle"
+   ],
+   "cve_details": {
+    "CVE-2026-152654": {
+     "cvss": null,
+     "epss": 0.00361,
+     "kev": false,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "date_adjusted": false,
+   "domain": "www.cert.cyber.gouv.fr",
+   "excerpt": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareils Secure Mobile...",
+   "feed_priority": 1,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "CERT-FR - Alertes"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "b7a8ddfd776799b8",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "fr",
+   "level": "Info",
+   "official": true,
+   "published": "2026-12-18T00:00:00Z",
+   "relevance": 37,
+   "reliability": "Vérifié",
+   "sectors": [],
+   "source": "CERT-FR - Alertes",
+   "source_country": "FR",
+   "source_language": "fr",
+   "source_type": "officielle",
+   "summary": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareils Secure Mobile...",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+   "translation_steps": 0,
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": true,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-18T22:06:18Z",
+   "corroboration_orgs": [
+    "ANSSI"
+   ],
+   "corroboration_sources": [
+    "CERT-FR - Avis"
+   ],
+   "criticality": 20,
+   "criticality_reasons": [
+    "mots-clés : exécution de code arbitraire à distance",
+    "source officielle"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.cert.cyber.gouv.fr",
+   "excerpt": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+   "feed_priority": 1,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "CERT-FR - Avis"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "execution-code-distance",
+    "deni-service"
+   ],
+   "id": "5c313bd2ab63e245",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "fr",
+   "level": "Info",
+   "official": true,
+   "published": "2026-12-18T00:00:00Z",
+   "relevance": 39,
+   "reliability": "Vérifié",
+   "sectors": [],
+   "source": "CERT-FR - Avis",
+   "source_country": "FR",
+   "source_language": "fr",
+   "source_type": "officielle",
+   "summary": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
+   "translation_steps": 0,
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": true,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-18T22:06:18Z",
+   "corroboration_orgs": [
+    "ANSSI"
+   ],
+   "corroboration_sources": [
+    "CERT-FR - Avis"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "source officielle"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.cert.cyber.gouv.fr",
+   "excerpt": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+   "feed_priority": 1,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "CERT-FR - Avis"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "d8fb3bd0d48cac25",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "fr",
+   "level": "Info",
+   "official": true,
+   "published": "2026-12-18T00:00:00Z",
+   "relevance": 37,
+   "reliability": "Vérifié",
+   "sectors": [],
+   "source": "CERT-FR - Avis",
+   "source_country": "FR",
+   "source_language": "fr",
+   "source_type": "officielle",
+   "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+   "translation_steps": 0,
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746",
    "why": null
   },
   {
@@ -2608,12 +3592,13 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
+    "EPSS 0%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-146833": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00376,
      "kev": false,
      "nvd_found": null
     }
@@ -2682,12 +3667,13 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-147700": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00644,
      "kev": false,
      "nvd_found": null
     }
@@ -2756,102 +3742,103 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-134590": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00234,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-134906": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00409,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-134911": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00556,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140328": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00546,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140438": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00438,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140439": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00396,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-141678": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00269,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-144494": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00478,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-144495": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00591,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-146742": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00269,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-146745": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00409,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-146852": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00164,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-147462": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00509,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-147468": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00434,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-147469": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00409,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-149190": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.0032,
      "kev": false,
      "nvd_found": null
     }
@@ -2935,12 +3922,13 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
+    "EPSS 0%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-147536": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00498,
      "kev": false,
      "nvd_found": null
     }
@@ -3009,18 +3997,19 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-134905": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00653,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-146410": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00345,
      "kev": false,
      "nvd_found": null
     }
@@ -3088,14 +4077,15 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 10,
+   "criticality": 11,
    "criticality_reasons": [
+    "EPSS 3%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-147761": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.02638,
      "kev": false,
      "nvd_found": null
     }
@@ -3164,42 +4154,43 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-149932": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00779,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-149933": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00418,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-149934": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00621,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-149935": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00242,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-149936": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00775,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-149937": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00276,
      "kev": false,
      "nvd_found": null
     }
@@ -3273,13 +4264,13 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
-    "EPSS 0%",
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-125131": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00512,
      "kev": false,
      "nvd_found": null
     },
@@ -3355,12 +4346,13 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-144285": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.01046,
      "kev": false,
      "nvd_found": null
     }
@@ -3429,18 +4421,19 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
+    "EPSS 0%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-155310": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00185,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-155311": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00185,
      "kev": false,
      "nvd_found": null
     }
@@ -3510,12 +4503,13 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-123793": {
      "cvss": null,
-     "epss": null,
+     "epss": 0.00545,
      "kev": false,
      "nvd_found": null
     }
@@ -4746,6 +5740,7 @@
    "action": null,
    "action_type": null,
    "ai_tags": [],
+   "also_in": [],
    "checks": {
     "approved_domain": true,
     "corroborated": true,
@@ -7236,15 +8231,15 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 44,
+   "criticality": 57,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-123903)",
-    "EPSS 21%"
+    "EPSS 86%"
    ],
    "cve_details": {
     "CVE-2026-123903": {
      "cvss": null,
-     "epss": 0.20709,
+     "epss": 0.85561,
      "kev": true,
      "nvd_found": null
     }
@@ -7274,10 +8269,10 @@
     ]
    },
    "language": "en",
-   "level": "Moyen",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-16T05:46:48Z",
-   "relevance": 44,
+   "relevance": 46,
    "reliability": "Vérifié",
    "sectors": [
     "VMware"
@@ -9091,16 +10086,16 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 54,
+   "criticality": 67,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-123903, CVE-2026-142119)",
-    "EPSS 21%",
+    "EPSS 86%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-123903": {
      "cvss": null,
-     "epss": 0.20709,
+     "epss": 0.85561,
      "kev": true,
      "nvd_found": null
     },
@@ -9140,7 +10135,7 @@
    "level": "Élevé",
    "official": true,
    "published": "2026-12-15T12:00:00Z",
-   "relevance": 56,
+   "relevance": 58,
    "reliability": "Vérifié",
    "sectors": [
     "VMware"
@@ -13691,7 +14686,7 @@
    "cve_details": {
     "CVE-2026-105519": {
      "cvss": null,
-     "epss": 0.09476,
+     "epss": 0.9918,
      "kev": true,
      "nvd_found": null
     },
@@ -15661,16 +16656,16 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 67,
+   "criticality": 85,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-105519)",
-    "EPSS 9%",
+    "EPSS 99%",
     "mots-clés : actively exploited, in the wild, rce"
    ],
    "cve_details": {
     "CVE-2026-105519": {
      "cvss": null,
-     "epss": 0.09476,
+     "epss": 0.9918,
      "kev": true,
      "nvd_found": null
     }
@@ -15705,10 +16700,10 @@
     ]
    },
    "language": "en",
-   "level": "Élevé",
+   "level": "Critique",
    "official": false,
    "published": "2026-12-11T05:03:54Z",
-   "relevance": 38,
+   "relevance": 42,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -18289,19 +19284,19 @@
    "cve_details": {
     "CVE-2026-111182": {
      "cvss": null,
-     "epss": 0.00655,
+     "epss": 0.00728,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-111186": {
      "cvss": null,
-     "epss": 0.00533,
+     "epss": 0.00487,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-111189": {
      "cvss": null,
-     "epss": 0.00401,
+     "epss": 0.00439,
      "kev": false,
      "nvd_found": null
     },
@@ -22098,17 +23093,17 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 62,
+   "criticality": 80,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-105519)",
-    "EPSS 9%",
+    "EPSS 99%",
     "mots-clés : activement exploitée",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-105519": {
      "cvss": null,
-     "epss": 0.09476,
+     "epss": 0.9918,
      "kev": true,
      "nvd_found": null
     }
@@ -22136,10 +23131,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "fr",
-   "level": "Élevé",
+   "level": "Critique",
    "official": true,
    "published": "2026-12-09T00:00:00Z",
-   "relevance": 47,
+   "relevance": 51,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "CERT-FR - Alertes",
@@ -28886,7 +29881,7 @@
    "checks": {
     "approved_domain": true,
     "corroborated": false,
-    "cves_confirmed": true,
+    "cves_confirmed": null,
     "https": true,
     "not_sensational": true,
     "plausible_date": true
@@ -28898,16 +29893,15 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 46,
+   "criticality": 6,
    "criticality_reasons": [
-    "CISA KEV (CVE-2026-80325)",
     "EPSS 32%"
    ],
    "cve_details": {
     "CVE-2026-80325": {
      "cvss": null,
      "epss": 0.32436,
-     "kev": true,
+     "kev": false,
      "nvd_found": null
     }
    },
@@ -28928,7 +29922,7 @@
    "glossary_concepts": [],
    "id": "161b9f91c0fec8d8",
    "is_event": false,
-   "kev": true,
+   "kev": false,
    "kev_ransomware": false,
    "keyword_hits": {
     "H1": [
@@ -28939,10 +29933,10 @@
     ]
    },
    "language": "en",
-   "level": "Moyen",
+   "level": "Info",
    "official": false,
    "published": "2026-12-05T05:51:09Z",
-   "relevance": 59,
+   "relevance": 51,
    "reliability": "À recouper",
    "sectors": [
     "Azure"
@@ -29129,15 +30123,15 @@
     "BleepingComputer",
     "The Hacker News"
    ],
-   "criticality": 42,
+   "criticality": 54,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-136858)",
-    "EPSS 11%"
+    "EPSS 68%"
    ],
    "cve_details": {
     "CVE-2026-136858": {
      "cvss": null,
-     "epss": 0.10789,
+     "epss": 0.685,
      "kev": true,
      "nvd_found": null
     }
@@ -29167,10 +30161,10 @@
     ]
    },
    "language": "en",
-   "level": "Moyen",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-04T19:18:19Z",
-   "relevance": 33,
+   "relevance": 36,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "BleepingComputer",
@@ -33092,15 +34086,15 @@
     "BleepingComputer",
     "The Hacker News"
    ],
-   "criticality": 42,
+   "criticality": 54,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-136858)",
-    "EPSS 11%"
+    "EPSS 68%"
    ],
    "cve_details": {
     "CVE-2026-136858": {
      "cvss": null,
-     "epss": 0.10789,
+     "epss": 0.685,
      "kev": true,
      "nvd_found": null
     }
@@ -33126,10 +34120,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Moyen",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-03T06:44:42Z",
-   "relevance": 33,
+   "relevance": 36,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -43427,16 +44421,16 @@
     "CERT-FR - Avis",
     "The Hacker News"
    ],
-   "criticality": 61,
+   "criticality": 65,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-132165, CVE-2026-136716)",
-    "EPSS 55%",
+    "EPSS 77%",
     "mots-clés : in the wild"
    ],
    "cve_details": {
     "CVE-2026-132165": {
      "cvss": null,
-     "epss": 0.16849,
+     "epss": 0.77298,
      "kev": true,
      "nvd_found": null
     },
@@ -43474,7 +44468,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-11-26T07:02:34Z",
-   "relevance": 37,
+   "relevance": 38,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -45328,16 +46322,16 @@
     "CERT-FR - Avis",
     "The Hacker News"
    ],
-   "criticality": 53,
+   "criticality": 65,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-132165)",
-    "EPSS 17%",
+    "EPSS 77%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-132165": {
      "cvss": null,
-     "epss": 0.16849,
+     "epss": 0.77298,
      "kev": true,
      "nvd_found": null
     }
@@ -45372,7 +46366,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-11-25T11:23:26Z",
-   "relevance": 36,
+   "relevance": 38,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -47858,16 +48852,16 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 54,
+   "criticality": 67,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-123903)",
-    "EPSS 21%",
+    "EPSS 86%",
     "mots-clés : zero-day"
    ],
    "cve_details": {
     "CVE-2026-123903": {
      "cvss": null,
-     "epss": 0.20709,
+     "epss": 0.85561,
      "kev": true,
      "nvd_found": null
     }
@@ -47905,7 +48899,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-11-24T13:28:26Z",
-   "relevance": 46,
+   "relevance": 48,
    "reliability": "À recouper",
    "sectors": [
     "VMware"
@@ -70571,6 +71565,6 @@
    "why": null
   }
  ],
- "count": 969,
- "updated": "2026-12-18T12:57:58Z"
+ "count": 983,
+ "updated": "2026-12-18T22:09:34Z"
 }

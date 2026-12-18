@@ -963,3 +963,13 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:micollab -->
+## 2026-W51 · MiCollab (H4)
+
+- **Signal** : « MiCollab » cité 2 fois cette semaine (moyenne précédente : 0.37/semaine) par The Hacker News.
+- **Articles** : [Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE B](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html) ; [Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahea](https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
