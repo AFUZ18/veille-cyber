@@ -12,6 +12,74 @@
     "not_sensational": true,
     "plausible_date": true
    },
+   "collected": "2026-12-18T05:30:25Z",
+   "corroboration_orgs": [
+    "Microsoft"
+   ],
+   "corroboration_sources": [
+    "Microsoft Security Blog"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.microsoft.com",
+   "excerpt": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1",
+    "H4"
+   ],
+   "first_publishers": [
+    "Microsoft Security Blog"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "ef1792c35e2db76e",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-17T21:07:16Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "Microsoft Security Blog",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Frontier AI models",
+    "Vulnerability"
+   ],
+   "themes": [
+    "H1",
+    "H4"
+   ],
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "translation_steps": 0,
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
    "collected": "2026-12-17T22:11:09Z",
    "corroboration_orgs": [
     "BleepingComputer"
@@ -15320,16 +15388,16 @@
     "CERT-FR - Alertes",
     "The Hacker News"
    ],
-   "criticality": 60,
+   "criticality": 61,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-147577)",
-    "EPSS 1%",
+    "EPSS 4%",
     "mots-clés : in the wild, authentication bypass"
    ],
    "cve_details": {
     "CVE-2026-147577": {
      "cvss": null,
-     "epss": 0.00991,
+     "epss": 0.04002,
      "kev": true,
      "nvd_found": null
     }
@@ -15490,16 +15558,16 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 50,
+   "criticality": 51,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-0342)",
-    "EPSS 0%",
+    "EPSS 4%",
     "mots-clés : in the wild"
    ],
    "cve_details": {
     "CVE-2026-0342": {
      "cvss": null,
-     "epss": 0.00426,
+     "epss": 0.04324,
      "kev": true,
      "nvd_found": null
     }
@@ -15785,16 +15853,16 @@
     "CERT-FR - Alertes",
     "The Hacker News"
    ],
-   "criticality": 50,
+   "criticality": 51,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-147577)",
-    "EPSS 1%",
+    "EPSS 4%",
     "mots-clés : authentication bypass"
    ],
    "cve_details": {
     "CVE-2026-147577": {
      "cvss": null,
-     "epss": 0.00991,
+     "epss": 0.04002,
      "kev": true,
      "nvd_found": null
     }
@@ -17032,7 +17100,7 @@
    ],
    "criticality": 0,
    "criticality_reasons": [
-    "EPSS 1%"
+    "EPSS 2%"
    ],
    "cve_details": {
     "CVE-2026-111182": {
@@ -17061,7 +17129,7 @@
     },
     "CVE-2026-120506": {
      "cvss": null,
-     "epss": 0.00409,
+     "epss": 0.02008,
      "kev": false,
      "nvd_found": null
     }
@@ -17688,16 +17756,16 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 60,
+   "criticality": 61,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-144435)",
-    "EPSS 2%",
+    "EPSS 5%",
     "mots-clés : actively exploited, rce"
    ],
    "cve_details": {
     "CVE-2026-144435": {
      "cvss": null,
-     "epss": 0.0249,
+     "epss": 0.05105,
      "kev": true,
      "nvd_found": null
     }
@@ -17770,16 +17838,16 @@
     "CERT-FR - Avis",
     "The Hacker News"
    ],
-   "criticality": 50,
+   "criticality": 52,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-131530)",
-    "EPSS 2%",
+    "EPSS 10%",
     "mots-clés : in the wild"
    ],
    "cve_details": {
     "CVE-2026-131530": {
      "cvss": null,
-     "epss": 0.02379,
+     "epss": 0.10178,
      "kev": true,
      "nvd_found": null
     }
@@ -17998,17 +18066,17 @@
     "CERT-FR - Avis",
     "The Hacker News"
    ],
-   "criticality": 70,
+   "criticality": 72,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-131530)",
-    "EPSS 2%",
+    "EPSS 10%",
     "mots-clés : activement exploitée, exécution de code arbitraire à distance",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-131530": {
      "cvss": null,
-     "epss": 0.02379,
+     "epss": 0.10178,
      "kev": true,
      "nvd_found": null
     }
@@ -20755,17 +20823,17 @@
     "CERT-FR - Alertes",
     "The Hacker News"
    ],
-   "criticality": 60,
+   "criticality": 61,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-147577)",
-    "EPSS 1%",
+    "EPSS 4%",
     "mots-clés : contournement de l'authentification",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-147577": {
      "cvss": null,
-     "epss": 0.00991,
+     "epss": 0.04002,
      "kev": true,
      "nvd_found": null
     }
@@ -69319,6 +69387,6 @@
    "why": null
   }
  ],
- "count": 951,
- "updated": "2026-12-17T22:14:29Z"
+ "count": 952,
+ "updated": "2026-12-18T05:33:44Z"
 }
