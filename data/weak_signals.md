@@ -953,3 +953,13 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:sonicwall -->
+## 2026-W51 · SonicWall (H4)
+
+- **Signal** : « SonicWall » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [SonicWall warns of critical SMA1000 flaw targeted in attacks](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks) ; [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 V](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_

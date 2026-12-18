@@ -7,7 +7,7 @@
    "kpi": "D1_utilisations",
    "kpi_nom": "Utilisations de l'information collectée",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
+   "last_seen": "2026-12-18T12:57:58Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -19,7 +19,7 @@
    "kpi": "B6_disponibilite_flux",
    "kpi_nom": "Disponibilité des flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
+   "last_seen": "2026-12-18T12:57:58Z",
    "periods": 26,
    "status": "ouverte",
    "sujet": null
@@ -31,8 +31,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
-   "periods": 42,
+   "last_seen": "2026-12-18T12:57:58Z",
+   "periods": 43,
    "status": "ouverte",
    "sujet": "13Cubed (YouTube)"
   },
@@ -43,8 +43,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
-   "periods": 42,
+   "last_seen": "2026-12-18T12:57:58Z",
+   "periods": 43,
    "status": "ouverte",
    "sujet": "Cloud Security Alliance"
   },
@@ -55,8 +55,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
-   "periods": 42,
+   "last_seen": "2026-12-18T12:57:58Z",
+   "periods": 43,
    "status": "ouverte",
    "sujet": "Dark Reading"
   },
@@ -67,8 +67,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
-   "periods": 42,
+   "last_seen": "2026-12-18T12:57:58Z",
+   "periods": 43,
    "status": "ouverte",
    "sujet": "HiddenLayer Blog"
   },
@@ -79,8 +79,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
-   "periods": 42,
+   "last_seen": "2026-12-18T12:57:58Z",
+   "periods": 43,
    "status": "ouverte",
    "sujet": "LeMagIT"
   },
@@ -91,8 +91,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
-   "periods": 42,
+   "last_seen": "2026-12-18T12:57:58Z",
+   "periods": 43,
    "status": "ouverte",
    "sujet": "NIST - Cybersecurity news"
   },
@@ -103,8 +103,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
-   "periods": 42,
+   "last_seen": "2026-12-18T12:57:58Z",
+   "periods": 43,
    "status": "ouverte",
    "sujet": "Orca Security Blog"
   },
@@ -115,8 +115,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
-   "periods": 42,
+   "last_seen": "2026-12-18T12:57:58Z",
+   "periods": 43,
    "status": "ouverte",
    "sujet": "SANS Blog (DFIR)"
   },
@@ -127,8 +127,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
-   "periods": 42,
+   "last_seen": "2026-12-18T12:57:58Z",
+   "periods": 43,
    "status": "ouverte",
    "sujet": "SANS Internet Storm Center"
   },
@@ -139,8 +139,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
-   "periods": 42,
+   "last_seen": "2026-12-18T12:57:58Z",
+   "periods": 43,
    "status": "ouverte",
    "sujet": "Sysdig Blog"
   },
@@ -151,8 +151,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
-   "periods": 42,
+   "last_seen": "2026-12-18T12:57:58Z",
+   "periods": 43,
    "status": "ouverte",
    "sujet": "ZATAZ"
   },
@@ -163,7 +163,7 @@
    "kpi": "B5_delai_reception",
    "kpi_nom": "Délai de réception de l'information (TTRI)",
    "kpi_status": "orange",
-   "last_seen": "2026-12-18T05:33:44Z",
+   "last_seen": "2026-12-18T12:57:58Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": null
@@ -175,7 +175,7 @@
    "kpi": "F1_part_max_source",
    "kpi_nom": "Part de la source la plus représentée",
    "kpi_status": "orange",
-   "last_seen": "2026-12-18T05:33:44Z",
+   "last_seen": "2026-12-18T12:57:58Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": null
@@ -187,7 +187,7 @@
    "kpi": "F2_concentration_hhi",
    "kpi_nom": "Indice de concentration des sources (Herfindahl)",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
+   "last_seen": "2026-12-18T12:57:58Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": null
@@ -199,7 +199,7 @@
    "kpi": "D2_signaux_transformes",
    "kpi_nom": "Signaux faibles transformés en action ou hypothèse",
    "kpi_status": "orange",
-   "last_seen": "2026-12-18T05:33:44Z",
+   "last_seen": "2026-12-18T12:57:58Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -211,7 +211,7 @@
    "kpi": "F5_part_sources_francaises",
    "kpi_nom": "Part des sources françaises",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-18T05:33:44Z",
+   "last_seen": "2026-12-18T12:57:58Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": null
@@ -223,7 +223,7 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2026-12-18T05:33:44Z",
+   "last_seen": "2026-12-18T12:57:58Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": "Krebs on Security"
@@ -235,7 +235,7 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2026-12-18T05:33:44Z",
+   "last_seen": "2026-12-18T12:57:58Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": "MITRE ATLAS - releases (atlas-data)"
@@ -247,13 +247,13 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2026-12-18T05:33:44Z",
+   "last_seen": "2026-12-18T12:57:58Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": "Velociraptor - releases"
   }
  ],
- "generated_at": "2026-12-18T05:33:44Z",
+ "generated_at": "2026-12-18T12:57:58Z",
  "kpis": [
   {
    "action": "Axe {sujet} : revoir les mots-clés du thème et les sources peu pertinentes de l'axe.",
@@ -381,7 +381,7 @@
      ],
      [
       "2026-12-18",
-      93.6
+      93.3
      ]
     ],
     "H2": [
@@ -699,14 +699,14 @@
      ],
      [
       "2026-12-18",
-      60.6
+      58.0
      ]
     ]
    },
    "subs": {
     "H1": {
      "status": "vert",
-     "value": 93.6
+     "value": 93.3
     },
     "H2": {
      "status": "vert",
@@ -718,7 +718,7 @@
     },
     "H4": {
      "status": "vert",
-     "value": 60.6
+     "value": 58.0
     }
    },
    "trend": [
@@ -824,18 +824,18 @@
     ],
     [
      "2026-12-18",
-     61.5
+     59.2
     ]
    ],
    "unite": "%",
-   "value": 61.5
+   "value": 59.2
   },
   {
    "action": "Axe {sujet} sous-couvert : ajouter au moins une source spécialisée sur cet axe (feeds.yaml).",
    "cible": 100,
    "details": {
     "H1": {
-     "articles_pertinents": 44,
+     "articles_pertinents": 42,
      "cible_hebdo": 10
     },
     "H2": {
@@ -843,11 +843,11 @@
      "cible_hebdo": 4
     },
     "H3": {
-     "articles_pertinents": 17,
+     "articles_pertinents": 16,
      "cible_hebdo": 3
     },
     "H4": {
-     "articles_pertinents": 106,
+     "articles_pertinents": 105,
      "cible_hebdo": 15
     }
    },
@@ -973,7 +973,7 @@
      ],
      [
       "2026-12-18",
-      440.0
+      420.0
      ]
     ],
     "H2": [
@@ -1185,7 +1185,7 @@
      ],
      [
       "2026-12-18",
-      566.7
+      533.3
      ]
     ],
     "H4": [
@@ -1291,14 +1291,14 @@
      ],
      [
       "2026-12-18",
-      706.7
+      700.0
      ]
     ]
    },
    "subs": {
     "H1": {
      "status": "vert",
-     "value": 440.0
+     "value": 420.0
     },
     "H2": {
      "status": "vert",
@@ -1306,11 +1306,11 @@
     },
     "H3": {
      "status": "vert",
-     "value": 566.7
+     "value": 533.3
     },
     "H4": {
      "status": "vert",
-     "value": 706.7
+     "value": 700.0
     }
    },
    "trend": [
@@ -1416,11 +1416,11 @@
     ],
     [
      "2026-12-18",
-     440.0
+     420.0
     ]
    ],
    "unite": "%",
-   "value": 440.0
+   "value": 420.0
   },
   {
    "action": "Trop d'articles hors sujet consultés : renforcer les exclusions (themes.yaml > exclusions).",
@@ -1723,7 +1723,7 @@
     },
     "BleepingComputer": {
      "status": "vert",
-     "value": 65.0
+     "value": 64.8
     },
     "CERT-FR - Alertes": {
      "status": "vert",
@@ -1815,7 +1815,7 @@
     },
     "The Hacker News": {
      "status": "vert",
-     "value": 68.1
+     "value": 68.3
     },
     "Trail of Bits Blog": {
      "status": "orange",
@@ -2345,11 +2345,11 @@
     ],
     [
      "2026-12-18",
-     8.2
+     7.7
     ]
    ],
    "unite": "h",
-   "value": 8.2
+   "value": 7.7
   },
   {
    "action": "Trop de flux en panne : lancer scripts/check_feeds.py et corriger feeds.yaml.",
@@ -3196,7 +3196,7 @@
      ],
      [
       "2026-12-18",
-      13.0
+      11.0
      ]
     ]
    },
@@ -3215,7 +3215,7 @@
     },
     "H4": {
      "status": "info",
-     "value": 13.0
+     "value": 11.0
     }
    },
    "trend": [
@@ -3321,11 +3321,11 @@
     ],
     [
      "2026-12-18",
-     14.0
+     12.0
     ]
    ],
    "unite": "signaux",
-   "value": 14.0
+   "value": 12.0
   },
   {
    "action": "La veille est peu utilisée : présenter la synthèse aux équipes et rappeler le lien « Signaler un usage ».",
@@ -3595,7 +3595,7 @@
    "action": "Taux de transformation faible : prioriser les signaux faibles en revue et formuler des hypothèses.",
    "cible": 20,
    "details": {
-    "detectes": 59,
+    "detectes": 60,
     "transformes": 0
    },
    "famille": "D",
@@ -3751,11 +3751,11 @@
    "subs": {
     "en": {
      "status": "info",
-     "value": 94.9
+     "value": 93.5
     },
     "fr": {
      "status": "info",
-     "value": 5.1
+     "value": 6.5
     }
    },
    "trend": [
@@ -3861,11 +3861,11 @@
     ],
     [
      "2026-12-18",
-     94.9
+     93.5
     ]
    ],
    "unite": "%",
-   "value": 94.9
+   "value": 93.5
   },
   {
    "action": "Des articles ont subi plusieurs étapes de traduction : vérifier src/summarize.py.",
@@ -4125,17 +4125,17 @@
     ],
     [
      "2026-12-18",
-     11.3
+     10.4
     ]
    ],
    "unite": "%",
-   "value": 11.3
+   "value": 10.4
   },
   {
    "action": "Une source pèse trop dans la veille : réduire max_entries_per_feed ou ajouter des sources sur ses sujets.",
    "cible": 30,
    "details": {
-    "source": "BleepingComputer"
+    "source": "The Hacker News"
    },
    "famille": "F",
    "formule": "max(articles d'une source) / total × 100",
@@ -4259,11 +4259,11 @@
     ],
     [
      "2026-12-18",
-     30.8
+     31.3
     ]
    ],
    "unite": "%",
-   "value": 30.8
+   "value": 31.3
   },
   {
    "action": "Veille trop concentrée sur quelques sources : diversifier le panel.",
@@ -4391,11 +4391,11 @@
     ],
     [
      "2026-12-18",
-     2209
+     2179
     ]
    ],
    "unite": "points",
-   "value": 2209
+   "value": 2179
   },
   {
    "action": "",
@@ -4426,7 +4426,7 @@
     },
     "officielle": {
      "status": "info",
-     "value": 21.0
+     "value": 21.9
     },
     "outil": {
      "status": "info",
@@ -4434,7 +4434,7 @@
     },
     "presse": {
      "status": "info",
-     "value": 61.5
+     "value": 61.2
     },
     "recherche": {
      "status": "info",
@@ -4442,7 +4442,7 @@
     },
     "éditeur": {
      "status": "info",
-     "value": 14.4
+     "value": 13.9
     }
    },
    "trend": [
@@ -4548,11 +4548,11 @@
     ],
     [
      "2026-12-18",
-     14.4
+     13.9
     ]
    ],
    "unite": "%",
-   "value": 14.4
+   "value": 13.9
   },
   {
    "action": "",
@@ -4583,11 +4583,11 @@
     },
     "FR": {
      "status": "info",
-     "value": 5.1
+     "value": 6.5
     },
     "IN": {
      "status": "info",
-     "value": 30.8
+     "value": 31.3
     },
     "INT": {
      "status": "info",
@@ -4595,7 +4595,7 @@
     },
     "US": {
      "status": "info",
-     "value": 62.1
+     "value": 60.2
     }
    },
    "trend": [
@@ -4701,11 +4701,11 @@
     ],
     [
      "2026-12-18",
-     62.1
+     60.2
     ]
    ],
    "unite": "%",
-   "value": 62.1
+   "value": 60.2
   },
   {
    "action": "Biais géographique : ajouter des sources françaises (presse, CERT sectoriels, CLUSIF…).",
@@ -4833,118 +4833,14 @@
     ],
     [
      "2026-12-18",
-     5.1
+     6.5
     ]
    ],
    "unite": "%",
-   "value": 5.1
+   "value": 6.5
   }
  ],
  "signals": [
-  {
-   "articles": [
-    {
-     "id": "afd732399c1ceb74",
-     "source": "BleepingComputer",
-     "title": "Microsoft fixes Windows Hello issues caused by December updates",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates"
-    },
-    {
-     "id": "a0b056f9357428a3",
-     "source": "BleepingComputer",
-     "title": "Microsoft says December security updates may fail on some PCs",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs"
-    },
-    {
-     "id": "8312c799c9d3b160",
-     "source": "BleepingComputer",
-     "title": "Microsoft confirms Windows Hello issues after December updates",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates"
-    }
-   ],
-   "axis": "H4",
-   "baseline_weekly": 0.76,
-   "count_week": 3,
-   "key": "entity:december",
-   "kind": "entité",
-   "languages": [
-    "en"
-   ],
-   "sources": [
-    "BleepingComputer"
-   ],
-   "term": "December"
-  },
-  {
-   "articles": [
-    {
-     "id": "060ccb7239dabcea",
-     "source": "The Hacker News",
-     "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-     "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
-    },
-    {
-     "id": "06d15849ff3ebfdc",
-     "source": "CERT-FR - Avis",
-     "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738"
-    },
-    {
-     "id": "a7d28d7e83f4720f",
-     "source": "The Hacker News",
-     "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-     "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
-    }
-   ],
-   "axis": "H4",
-   "baseline_weekly": 0.0,
-   "count_week": 3,
-   "key": "entity:gitlab",
-   "kind": "entité",
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "sources": [
-    "CERT-FR - Avis",
-    "The Hacker News"
-   ],
-   "term": "GitLab"
-  },
-  {
-   "articles": [
-    {
-     "id": "0523098e828357b0",
-     "source": "The Hacker News",
-     "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-     "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
-    },
-    {
-     "id": "78a5104c9a35517d",
-     "source": "The Hacker News",
-     "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-     "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
-    },
-    {
-     "id": "92816ec7acd8d848",
-     "source": "The Hacker News",
-     "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-     "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
-    }
-   ],
-   "axis": "H4",
-   "baseline_weekly": 0.0,
-   "count_week": 3,
-   "key": "entity:netscaler",
-   "kind": "entité",
-   "languages": [
-    "en"
-   ],
-   "sources": [
-    "The Hacker News"
-   ],
-   "term": "NetScaler"
-  },
   {
    "articles": [
     {
@@ -5056,7 +4952,7 @@
     }
    ],
    "axis": "H4",
-   "baseline_weekly": 0.38,
+   "baseline_weekly": 0.37,
    "count_week": 2,
    "key": "entity:gemini",
    "kind": "entité",
@@ -5072,30 +4968,32 @@
   {
    "articles": [
     {
-     "id": "afd732399c1ceb74",
-     "source": "BleepingComputer",
-     "title": "Microsoft fixes Windows Hello issues caused by December updates",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates"
+     "id": "060ccb7239dabcea",
+     "source": "The Hacker News",
+     "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+     "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
     },
     {
-     "id": "8312c799c9d3b160",
-     "source": "BleepingComputer",
-     "title": "Microsoft confirms Windows Hello issues after December updates",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates"
+     "id": "06d15849ff3ebfdc",
+     "source": "CERT-FR - Avis",
+     "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738"
     }
    ],
    "axis": "H4",
-   "baseline_weekly": 0.0,
+   "baseline_weekly": 0.37,
    "count_week": 2,
-   "key": "entity:hello",
+   "key": "entity:gitlab",
    "kind": "entité",
    "languages": [
-    "en"
+    "en",
+    "fr"
    ],
    "sources": [
-    "BleepingComputer"
+    "CERT-FR - Avis",
+    "The Hacker News"
    ],
-   "term": "Hello"
+   "term": "GitLab"
   },
   {
    "articles": [
@@ -5215,6 +5113,35 @@
   {
    "articles": [
     {
+     "id": "3a6f00abfe707ede",
+     "source": "BleepingComputer",
+     "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks"
+    },
+    {
+     "id": "725df4eb37f79e50",
+     "source": "The Hacker News",
+     "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:sonicwall",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "term": "SonicWall"
+  },
+  {
+   "articles": [
+    {
      "id": "a873c0b3ad1cf948",
      "source": "BleepingComputer",
      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
@@ -5228,7 +5155,7 @@
     }
    ],
    "axis": "H4",
-   "baseline_weekly": 0.38,
+   "baseline_weekly": 0.37,
    "count_week": 2,
    "key": "entity:uefi",
    "kind": "entité",
@@ -5321,7 +5248,7 @@
    "type": "officielle"
   },
   {
-   "articles": 84,
+   "articles": 86,
    "authority": 71.9,
    "country": "FR",
    "credibilite": 92.0,
@@ -5330,7 +5257,7 @@
    "org": "ANSSI",
    "pertinence": 100.0,
    "referenced": true,
-   "reprise": 4.8,
+   "reprise": 4.7,
    "source": "CERT-FR - Avis",
    "sqs": 95.0,
    "ttri_h": 24.0,
@@ -5433,35 +5360,35 @@
    "type": "éditeur"
   },
   {
-   "articles": 234,
-   "authority": 54.0,
+   "articles": 236,
+   "authority": 53.9,
    "country": "IN",
    "credibilite": 57.0,
-   "efficacite": 76.1,
-   "nouveaute": 91.5,
+   "efficacite": 76.3,
+   "nouveaute": 92.8,
    "org": "The Hacker News",
-   "pertinence": 52.6,
+   "pertinence": 52.1,
    "referenced": true,
-   "reprise": 10.3,
+   "reprise": 8.9,
    "source": "The Hacker News",
-   "sqs": 68.1,
-   "ttri_h": 9.3,
+   "sqs": 68.3,
+   "ttri_h": 9.1,
    "type": "presse"
   },
   {
-   "articles": 239,
+   "articles": 243,
    "authority": 58.6,
    "country": "US",
    "credibilite": 67.0,
-   "efficacite": 66.8,
+   "efficacite": 66.6,
    "nouveaute": 97.5,
    "org": "BleepingComputer",
-   "pertinence": 35.1,
+   "pertinence": 34.6,
    "referenced": true,
    "reprise": 2.9,
    "source": "BleepingComputer",
-   "sqs": 65.0,
-   "ttri_h": 7.5,
+   "sqs": 64.8,
+   "ttri_h": 7.4,
    "type": "presse"
   },
   {
