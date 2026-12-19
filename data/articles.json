@@ -12,6 +12,199 @@
     "not_sensational": true,
     "plausible_date": true
    },
+   "collected": "2026-12-19T12:22:06Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "237f9ceaedca1265",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-19T07:23:54Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-19T12:22:06Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "492f9b46b46e28d3",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-19T06:57:04Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-19T12:22:06Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "712f9ddd456c9f3f",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "CISA"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-19T06:49:06Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
    "collected": "2026-12-19T05:21:55Z",
    "corroboration_orgs": [
     "Amazon"
@@ -14047,15 +14240,15 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 40,
+   "criticality": 52,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-140097)",
-    "EPSS 2%"
+    "EPSS 59%"
    ],
    "cve_details": {
     "CVE-2026-140097": {
      "cvss": null,
-     "epss": 0.0233,
+     "epss": 0.59478,
      "kev": true,
      "nvd_found": null
     }
@@ -14085,10 +14278,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Moyen",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-14T07:57:25Z",
-   "relevance": 48,
+   "relevance": 50,
    "reliability": "À recouper",
    "sectors": [],
    "source": "The Hacker News",
@@ -15635,15 +15828,15 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 40,
+   "criticality": 52,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-140097)",
-    "EPSS 2%"
+    "EPSS 59%"
    ],
    "cve_details": {
     "CVE-2026-140097": {
      "cvss": null,
-     "epss": 0.0233,
+     "epss": 0.59478,
      "kev": true,
      "nvd_found": null
     }
@@ -15669,10 +15862,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Moyen",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-11T16:41:37Z",
-   "relevance": 33,
+   "relevance": 35,
    "reliability": "À recouper",
    "sectors": [],
    "source": "The Hacker News",
@@ -28468,12 +28661,12 @@
    "criticality": 42,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-139934)",
-    "EPSS 10%"
+    "EPSS 12%"
    ],
    "cve_details": {
     "CVE-2026-139934": {
      "cvss": null,
-     "epss": 0.09728,
+     "epss": 0.11676,
      "kev": true,
      "nvd_found": null
     }
@@ -30123,14 +30316,14 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 6,
+   "criticality": 7,
    "criticality_reasons": [
-    "EPSS 32%"
+    "EPSS 33%"
    ],
    "cve_details": {
     "CVE-2026-80325": {
      "cvss": null,
-     "epss": 0.32436,
+     "epss": 0.32871,
      "kev": false,
      "nvd_found": null
     }
@@ -31698,7 +31891,7 @@
    "cve_details": {
     "CVE-2026-87887": {
      "cvss": null,
-     "epss": 0.04833,
+     "epss": 0.04853,
      "kev": true,
      "nvd_found": null
     }
@@ -32043,14 +32236,14 @@
    "criticality": 62,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-139934)",
-    "EPSS 10%",
+    "EPSS 12%",
     "mots-clés : activement exploitée",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-139934": {
      "cvss": null,
-     "epss": 0.09728,
+     "epss": 0.11676,
      "kev": true,
      "nvd_found": null
     }
@@ -43601,14 +43794,14 @@
    "corroboration_sources": [
     "BleepingComputer"
    ],
-   "criticality": 1,
+   "criticality": 2,
    "criticality_reasons": [
-    "EPSS 5%"
+    "EPSS 8%"
    ],
    "cve_details": {
     "CVE-2026-99362": {
      "cvss": null,
-     "epss": 0.04822,
+     "epss": 0.083,
      "kev": false,
      "nvd_found": null
     }
@@ -71795,6 +71988,6 @@
    "why": null
   }
  ],
- "count": 986,
- "updated": "2026-12-19T05:22:21Z"
+ "count": 989,
+ "updated": "2026-12-19T12:23:06Z"
 }
