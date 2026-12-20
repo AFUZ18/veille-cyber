@@ -7,7 +7,7 @@
    "kpi": "D1_utilisations",
    "kpi_nom": "Utilisations de l'information collectée",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
+   "last_seen": "2026-12-20T12:28:55Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -19,7 +19,7 @@
    "kpi": "B6_disponibilite_flux",
    "kpi_nom": "Disponibilité des flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
+   "last_seen": "2026-12-20T12:28:55Z",
    "periods": 28,
    "status": "ouverte",
    "sujet": null
@@ -31,8 +31,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
-   "periods": 48,
+   "last_seen": "2026-12-20T12:28:55Z",
+   "periods": 49,
    "status": "ouverte",
    "sujet": "13Cubed (YouTube)"
   },
@@ -43,8 +43,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
-   "periods": 48,
+   "last_seen": "2026-12-20T12:28:55Z",
+   "periods": 49,
    "status": "ouverte",
    "sujet": "Cloud Security Alliance"
   },
@@ -55,8 +55,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
-   "periods": 48,
+   "last_seen": "2026-12-20T12:28:55Z",
+   "periods": 49,
    "status": "ouverte",
    "sujet": "Dark Reading"
   },
@@ -67,8 +67,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
-   "periods": 48,
+   "last_seen": "2026-12-20T12:28:55Z",
+   "periods": 49,
    "status": "ouverte",
    "sujet": "HiddenLayer Blog"
   },
@@ -79,8 +79,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
-   "periods": 48,
+   "last_seen": "2026-12-20T12:28:55Z",
+   "periods": 49,
    "status": "ouverte",
    "sujet": "LeMagIT"
   },
@@ -91,8 +91,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
-   "periods": 48,
+   "last_seen": "2026-12-20T12:28:55Z",
+   "periods": 49,
    "status": "ouverte",
    "sujet": "NIST - Cybersecurity news"
   },
@@ -103,8 +103,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
-   "periods": 48,
+   "last_seen": "2026-12-20T12:28:55Z",
+   "periods": 49,
    "status": "ouverte",
    "sujet": "Orca Security Blog"
   },
@@ -115,8 +115,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
-   "periods": 48,
+   "last_seen": "2026-12-20T12:28:55Z",
+   "periods": 49,
    "status": "ouverte",
    "sujet": "SANS Blog (DFIR)"
   },
@@ -127,8 +127,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
-   "periods": 48,
+   "last_seen": "2026-12-20T12:28:55Z",
+   "periods": 49,
    "status": "ouverte",
    "sujet": "SANS Internet Storm Center"
   },
@@ -139,8 +139,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
-   "periods": 48,
+   "last_seen": "2026-12-20T12:28:55Z",
+   "periods": 49,
    "status": "ouverte",
    "sujet": "Sysdig Blog"
   },
@@ -151,8 +151,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
-   "periods": 48,
+   "last_seen": "2026-12-20T12:28:55Z",
+   "periods": 49,
    "status": "ouverte",
    "sujet": "ZATAZ"
   },
@@ -163,7 +163,7 @@
    "kpi": "B5_delai_reception",
    "kpi_nom": "Délai de réception de l'information (TTRI)",
    "kpi_status": "orange",
-   "last_seen": "2026-12-20T05:13:20Z",
+   "last_seen": "2026-12-20T12:28:55Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": null
@@ -175,7 +175,7 @@
    "kpi": "F1_part_max_source",
    "kpi_nom": "Part de la source la plus représentée",
    "kpi_status": "orange",
-   "last_seen": "2026-12-20T05:13:20Z",
+   "last_seen": "2026-12-20T12:28:55Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": null
@@ -187,7 +187,7 @@
    "kpi": "F2_concentration_hhi",
    "kpi_nom": "Indice de concentration des sources (Herfindahl)",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
+   "last_seen": "2026-12-20T12:28:55Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": null
@@ -199,7 +199,7 @@
    "kpi": "D2_signaux_transformes",
    "kpi_nom": "Signaux faibles transformés en action ou hypothèse",
    "kpi_status": "orange",
-   "last_seen": "2026-12-20T05:13:20Z",
+   "last_seen": "2026-12-20T12:28:55Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -211,7 +211,7 @@
    "kpi": "F5_part_sources_francaises",
    "kpi_nom": "Part des sources françaises",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-20T05:13:20Z",
+   "last_seen": "2026-12-20T12:28:55Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": null
@@ -223,7 +223,7 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2026-12-20T05:13:20Z",
+   "last_seen": "2026-12-20T12:28:55Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": "Krebs on Security"
@@ -235,7 +235,7 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2026-12-20T05:13:20Z",
+   "last_seen": "2026-12-20T12:28:55Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": "MITRE ATLAS - releases (atlas-data)"
@@ -247,13 +247,13 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2026-12-20T05:13:20Z",
+   "last_seen": "2026-12-20T12:28:55Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": "Velociraptor - releases"
   }
  ],
- "generated_at": "2026-12-20T05:13:20Z",
+ "generated_at": "2026-12-20T12:28:55Z",
  "kpis": [
   {
    "action": "Axe {sujet} : revoir les mots-clés du thème et les sources peu pertinentes de l'axe.",
@@ -731,7 +731,7 @@
      ],
      [
       "2026-12-20",
-      58.8
+      59.1
      ]
     ]
    },
@@ -750,7 +750,7 @@
     },
     "H4": {
      "status": "vert",
-     "value": 58.8
+     "value": 59.1
     }
    },
    "trend": [
@@ -864,11 +864,11 @@
     ],
     [
      "2026-12-20",
-     59.8
+     60.1
     ]
    ],
    "unite": "%",
-   "value": 59.8
+   "value": 60.1
   },
   {
    "action": "Axe {sujet} sous-couvert : ajouter au moins une source spécialisée sur cet axe (feeds.yaml).",
@@ -1819,7 +1819,7 @@
     },
     "BleepingComputer": {
      "status": "vert",
-     "value": 64.9
+     "value": 65.1
     },
     "CERT-FR - Alertes": {
      "status": "vert",
@@ -1911,7 +1911,7 @@
     },
     "The Hacker News": {
      "status": "vert",
-     "value": 68.6
+     "value": 68.4
     },
     "Trail of Bits Blog": {
      "status": "orange",
@@ -3959,11 +3959,11 @@
    "subs": {
     "en": {
      "status": "info",
-     "value": 92.0
+     "value": 91.9
     },
     "fr": {
      "status": "info",
-     "value": 8.0
+     "value": 8.1
     }
    },
    "trend": [
@@ -4077,11 +4077,11 @@
     ],
     [
      "2026-12-20",
-     92.0
+     91.9
     ]
    ],
    "unite": "%",
-   "value": 92.0
+   "value": 91.9
   },
   {
    "action": "Des articles ont subi plusieurs étapes de traduction : vérifier src/summarize.py.",
@@ -4499,11 +4499,11 @@
     ],
     [
      "2026-12-20",
-     31.2
+     30.8
     ]
    ],
    "unite": "%",
-   "value": 31.2
+   "value": 30.8
   },
   {
    "action": "Veille trop concentrée sur quelques sources : diversifier le panel.",
@@ -4639,11 +4639,11 @@
     ],
     [
      "2026-12-20",
-     2110
+     2100
     ]
    ],
    "unite": "points",
-   "value": 2110
+   "value": 2100
   },
   {
    "action": "",
@@ -4674,7 +4674,7 @@
     },
     "officielle": {
      "status": "info",
-     "value": 23.6
+     "value": 23.7
     },
     "outil": {
      "status": "info",
@@ -4682,7 +4682,7 @@
     },
     "presse": {
      "status": "info",
-     "value": 59.8
+     "value": 59.6
     },
     "recherche": {
      "status": "info",
@@ -4839,11 +4839,11 @@
     },
     "FR": {
      "status": "info",
-     "value": 8.0
+     "value": 8.1
     },
     "IN": {
      "status": "info",
-     "value": 31.2
+     "value": 30.8
     },
     "INT": {
      "status": "info",
@@ -4851,7 +4851,7 @@
     },
     "US": {
      "status": "info",
-     "value": 59.3
+     "value": 59.6
     }
    },
    "trend": [
@@ -4965,11 +4965,11 @@
     ],
     [
      "2026-12-20",
-     59.3
+     59.6
     ]
    ],
    "unite": "%",
-   "value": 59.3
+   "value": 59.6
   },
   {
    "action": "Biais géographique : ajouter des sources françaises (presse, CERT sectoriels, CLUSIF…).",
@@ -5105,11 +5105,11 @@
     ],
     [
      "2026-12-20",
-     8.0
+     8.1
     ]
    ],
    "unite": "%",
-   "value": 8.0
+   "value": 8.1
   }
  ],
  "signals": [
@@ -5631,34 +5631,34 @@
    "type": "éditeur"
   },
   {
-   "articles": 226,
+   "articles": 219,
    "authority": 54.0,
    "country": "IN",
    "credibilite": 57.0,
-   "efficacite": 76.3,
-   "nouveaute": 92.5,
+   "efficacite": 76.1,
+   "nouveaute": 92.2,
    "org": "The Hacker News",
-   "pertinence": 53.1,
+   "pertinence": 53.0,
    "referenced": true,
-   "reprise": 9.3,
+   "reprise": 9.6,
    "source": "The Hacker News",
-   "sqs": 68.6,
+   "sqs": 68.4,
    "ttri_h": 8.9,
    "type": "presse"
   },
   {
-   "articles": 250,
+   "articles": 247,
    "authority": 58.6,
    "country": "US",
    "credibilite": 67.0,
-   "efficacite": 66.8,
+   "efficacite": 67.0,
    "nouveaute": 97.6,
    "org": "BleepingComputer",
-   "pertinence": 34.8,
+   "pertinence": 35.2,
    "referenced": true,
    "reprise": 2.8,
    "source": "BleepingComputer",
-   "sqs": 64.9,
+   "sqs": 65.1,
    "ttri_h": 7.1,
    "type": "presse"
   },
