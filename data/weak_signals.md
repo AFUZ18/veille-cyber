@@ -973,3 +973,13 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W51:entity:vmware -->
+## 2026-W51 · VMware (H4)
+
+- **Signal** : « VMware » cité 4 fois cette semaine (moyenne précédente : 1.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hos](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html) ; [CISA warns of critical VMware vCenter Server flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks) ; [CISA: Ransomware gangs now exploiting VMware auth bypass flaw](https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
