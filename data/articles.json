@@ -19474,25 +19474,25 @@
    "cve_details": {
     "CVE-2026-125935": {
      "cvss": null,
-     "epss": 0.00402,
+     "epss": 0.00394,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-125936": {
      "cvss": null,
-     "epss": 0.00537,
+     "epss": 0.00517,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-125937": {
      "cvss": null,
-     "epss": 0.00293,
+     "epss": 0.00286,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-125938": {
      "cvss": null,
-     "epss": 0.00628,
+     "epss": 0.00604,
      "kev": false,
      "nvd_found": null
     }
@@ -30303,13 +30303,13 @@
    "criticality": 50,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-58072)",
-    "EPSS 0%",
+    "EPSS 1%",
     "mots-clés : in the wild"
    ],
    "cve_details": {
     "CVE-2026-58072": {
      "cvss": null,
-     "epss": 0.00474,
+     "epss": 0.01444,
      "kev": true,
      "nvd_found": null
     }
@@ -72121,5 +72121,5 @@
   }
  ],
  "count": 991,
- "updated": "2026-12-19T21:25:57Z"
+ "updated": "2026-12-20T05:13:20Z"
 }
