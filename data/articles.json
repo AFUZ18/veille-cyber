@@ -12,6 +12,691 @@
     "not_sensational": true,
     "plausible_date": true
    },
+   "collected": "2026-12-21T15:37:14Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : data breach"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "fuite-donnees"
+   ],
+   "id": "2c1d5b6d8ab82ca3",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "data breach"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-21T15:26:55Z",
+   "relevance": 27,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-21T15:37:14Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "d25667245801918d",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-21T15:10:41Z",
+   "relevance": 35,
+   "reliability": "À recouper",
+   "sectors": [
+    "Microsoft 365"
+   ],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-21T15:37:14Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [
+    "H2"
+   ],
+   "glossary_concepts": [
+    "logiciel-espion"
+   ],
+   "id": "bf5a683c994c6d6c",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-21T15:01:11Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H2",
+    "H4"
+   ],
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-21T15:37:14Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : data breach"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "fuite-donnees"
+   ],
+   "id": "ca0ea7108b07230b",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "data breach"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-21T12:56:24Z",
+   "relevance": 27,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-21T15:37:14Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : supply chain"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [
+    "H1",
+    "H2"
+   ],
+   "glossary_concepts": [
+    "agents-ia",
+    "chaine-approvisionnement",
+    "logiciel-espion"
+   ],
+   "id": "2d8286c6ac5c37eb",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H3": [
+     "AI agent"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-21T12:29:54Z",
+   "relevance": 42,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H1",
+    "H2",
+    "H3",
+    "H4"
+   ],
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-21T15:37:14Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "bf4cbc5b8cc44b00",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-21T12:21:36Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-21T15:37:14Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : data breach"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "fuite-donnees"
+   ],
+   "id": "0847c63b026d795d",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "data breach"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-21T11:38:02Z",
+   "relevance": 27,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "European railway operator Eurostar discloses data breach",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-21T15:37:14Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "295a25a62ac8a259",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-21T11:30:25Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-21T15:37:14Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "e8f9bf2ae1bbb7c2",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-21T11:30:00Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-21T15:37:14Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "7a9ba1d8f3358dff",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-21T07:27:23Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
    "collected": "2026-12-21T05:49:01Z",
    "corroboration_orgs": [
     "BleepingComputer"
@@ -10694,15 +11379,15 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 26,
+   "criticality": 27,
    "criticality_reasons": [
-    "EPSS 82%",
+    "EPSS 85%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-98432": {
      "cvss": null,
-     "epss": 0.81643,
+     "epss": 0.85109,
      "kev": false,
      "nvd_found": null
     }
@@ -11041,7 +11726,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99987,
+     "epss": 0.99999,
      "kev": true,
      "nvd_found": null
     }
@@ -11508,15 +12193,15 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 23,
+   "criticality": 25,
    "criticality_reasons": [
-    "EPSS 63%",
+    "EPSS 73%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.63296,
+     "epss": 0.72739,
      "kev": false,
      "nvd_found": null
     }
@@ -11548,7 +12233,7 @@
     ]
    },
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": true,
    "published": "2026-12-15T12:00:00Z",
    "relevance": 40,
@@ -13558,6 +14243,101 @@
    "title": "Backup is now a security control: Building the 2027 MSP stack",
    "translation_steps": 0,
    "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": true,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-21T15:37:14Z",
+   "corroboration_orgs": [
+    "The DFIR Report"
+   ],
+   "corroboration_sources": [
+    "The DFIR Report"
+   ],
+   "criticality": 70,
+   "criticality_reasons": [
+    "CISA KEV (CVE-2020-1472, CVE-2025-54309)",
+    "EPSS 99%",
+    "mots-clés : ransomware"
+   ],
+   "cve_details": {
+    "CVE-2020-1472": {
+     "cvss": null,
+     "epss": 0.99389,
+     "kev": true,
+     "nvd_found": null
+    },
+    "CVE-2025-54309": {
+     "cvss": null,
+     "epss": 0.92306,
+     "kev": true,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2020-1472",
+    "CVE-2025-54309"
+   ],
+   "date_adjusted": false,
+   "domain": "thedfirreport.com",
+   "excerpt": "Key Takeaways The threat actor gained initial access by exploiting CVE-2025-54309 on a public-facing CrushFTP server and creating a new administrative account. SimpleHelp and AnyDesk were used for persistent remote access, while SoftPerfect Network Scanner supported internal network discovery…",
+   "feed_priority": 1,
+   "feed_themes": [
+    "H2"
+   ],
+   "first_publishers": [
+    "The DFIR Report"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "rancongiciel"
+   ],
+   "id": "09e786656d6e115d",
+   "is_event": false,
+   "kev": true,
+   "kev_ransomware": true,
+   "keyword_hits": {
+    "H4": [
+     "ransomware"
+    ]
+   },
+   "language": "en",
+   "level": "Élevé",
+   "official": false,
+   "published": "2026-12-14T14:44:06Z",
+   "relevance": 74,
+   "reliability": "À recouper",
+   "sectors": [
+    "ransomware"
+   ],
+   "source": "The DFIR Report",
+   "source_country": "INT",
+   "source_language": "en",
+   "source_type": "recherche",
+   "summary": "Key Takeaways The threat actor gained initial access by exploiting CVE-2025-54309 on a public-facing CrushFTP server and creating a new administrative account. SimpleHelp and AnyDesk were used for persistent remote access, while SoftPerfect Network Scanner supported internal network discovery…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "inc",
+    "ransomware"
+   ],
+   "themes": [
+    "H2",
+    "H4"
+   ],
+   "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+   "translation_steps": 0,
+   "url": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware",
    "why": null
   },
   {
@@ -25677,15 +26457,15 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 23,
+   "criticality": 25,
    "criticality_reasons": [
-    "EPSS 63%",
+    "EPSS 73%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.63296,
+     "epss": 0.72739,
      "kev": false,
      "nvd_found": null
     }
@@ -25717,7 +26497,7 @@
     ]
    },
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": true,
    "published": "2026-12-08T12:00:00Z",
    "relevance": 40,
@@ -25832,15 +26612,15 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 23,
+   "criticality": 25,
    "criticality_reasons": [
-    "EPSS 63%",
+    "EPSS 73%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.63296,
+     "epss": 0.72739,
      "kev": false,
      "nvd_found": null
     }
@@ -25866,7 +26646,7 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": true,
    "published": "2026-12-08T12:00:00Z",
    "relevance": 50,
@@ -25909,15 +26689,15 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 23,
+   "criticality": 25,
    "criticality_reasons": [
-    "EPSS 63%",
+    "EPSS 73%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.63296,
+     "epss": 0.72739,
      "kev": false,
      "nvd_found": null
     }
@@ -25943,7 +26723,7 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": true,
    "published": "2026-12-08T12:00:00Z",
    "relevance": 40,
@@ -26059,9 +26839,9 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 16,
+   "criticality": 28,
    "criticality_reasons": [
-    "EPSS 31%",
+    "EPSS 91%",
     "source officielle"
    ],
    "cve_details": {
@@ -26079,13 +26859,13 @@
     },
     "CVE-2026-123007": {
      "cvss": null,
-     "epss": 0.31089,
+     "epss": 0.9065,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-123633": {
      "cvss": null,
-     "epss": 0.19274,
+     "epss": 0.24259,
      "kev": false,
      "nvd_found": null
     },
@@ -26121,10 +26901,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": true,
    "published": "2026-12-08T12:00:00Z",
-   "relevance": 48,
+   "relevance": 51,
    "reliability": "Vérifié",
    "sectors": [
     "industrie"
@@ -48073,14 +48853,14 @@
    "corroboration_sources": [
     "Unit 42 (Palo Alto Networks)"
    ],
-   "criticality": 4,
+   "criticality": 5,
    "criticality_reasons": [
-    "EPSS 19%"
+    "EPSS 24%"
    ],
    "cve_details": {
     "CVE-2026-123633": {
      "cvss": null,
-     "epss": 0.19274,
+     "epss": 0.24259,
      "kev": false,
      "nvd_found": null
     }
@@ -54438,15 +55218,15 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 40,
+   "criticality": 41,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-23871)",
-    "EPSS 2%"
+    "EPSS 3%"
    ],
    "cve_details": {
     "CVE-2026-23871": {
      "cvss": null,
-     "epss": 0.01586,
+     "epss": 0.02656,
      "kev": true,
      "nvd_found": null
     }
@@ -58377,14 +59157,14 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 6,
+   "criticality": 18,
    "criticality_reasons": [
-    "EPSS 31%"
+    "EPSS 91%"
    ],
    "cve_details": {
     "CVE-2026-123007": {
      "cvss": null,
-     "epss": 0.31089,
+     "epss": 0.9065,
      "kev": false,
      "nvd_found": null
     }
@@ -58412,7 +59192,7 @@
    "level": "Info",
    "official": false,
    "published": "2026-11-18T18:31:17Z",
-   "relevance": 26,
+   "relevance": 29,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -58598,21 +59378,21 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 16,
+   "criticality": 28,
    "criticality_reasons": [
-    "EPSS 31%",
+    "EPSS 91%",
     "mots-clés : remote code execution"
    ],
    "cve_details": {
     "CVE-2026-123007": {
      "cvss": null,
-     "epss": 0.31089,
+     "epss": 0.9065,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-123633": {
      "cvss": null,
-     "epss": 0.19274,
+     "epss": 0.24259,
      "kev": false,
      "nvd_found": null
     }
@@ -58642,10 +59422,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": false,
    "published": "2026-11-18T15:13:20Z",
-   "relevance": 43,
+   "relevance": 46,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "Wiz Blog",
@@ -58883,15 +59663,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 23,
+   "criticality": 25,
    "criticality_reasons": [
-    "EPSS 63%",
+    "EPSS 73%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.63296,
+     "epss": 0.72739,
      "kev": false,
      "nvd_found": null
     }
@@ -58918,7 +59698,7 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": false,
    "published": "2026-11-18T11:55:49Z",
    "relevance": 30,
@@ -59023,16 +59803,16 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 53,
+   "criticality": 52,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-115731)",
-    "EPSS 13%",
+    "EPSS 12%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-115731": {
      "cvss": null,
-     "epss": 0.12579,
+     "epss": 0.12274,
      "kev": true,
      "nvd_found": null
     }
@@ -59066,7 +59846,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-11-18T08:24:31Z",
-   "relevance": 36,
+   "relevance": 35,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -59111,15 +59891,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 23,
+   "criticality": 25,
    "criticality_reasons": [
-    "EPSS 63%",
+    "EPSS 73%",
     "mots-clés : remote code execution"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.63296,
+     "epss": 0.72739,
      "kev": false,
      "nvd_found": null
     }
@@ -59152,7 +59932,7 @@
     ]
    },
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": false,
    "published": "2026-11-18T08:24:23Z",
    "relevance": 30,
@@ -59493,15 +60273,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 23,
+   "criticality": 25,
    "criticality_reasons": [
-    "EPSS 63%",
+    "EPSS 73%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.63296,
+     "epss": 0.72739,
      "kev": false,
      "nvd_found": null
     }
@@ -59526,7 +60306,7 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "fr",
-   "level": "Info",
+   "level": "Moyen",
    "official": true,
    "published": "2026-11-18T00:00:00Z",
    "relevance": 40,
@@ -59571,21 +60351,21 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 16,
+   "criticality": 28,
    "criticality_reasons": [
-    "EPSS 31%",
+    "EPSS 91%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-123007": {
      "cvss": null,
-     "epss": 0.31089,
+     "epss": 0.9065,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-123633": {
      "cvss": null,
-     "epss": 0.19274,
+     "epss": 0.24259,
      "kev": false,
      "nvd_found": null
     }
@@ -59611,10 +60391,10 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "fr",
-   "level": "Info",
+   "level": "Moyen",
    "official": true,
    "published": "2026-11-18T00:00:00Z",
-   "relevance": 38,
+   "relevance": 41,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "CERT-FR - Alertes",
@@ -60005,15 +60785,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 23,
+   "criticality": 25,
    "criticality_reasons": [
-    "EPSS 63%",
+    "EPSS 73%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.63296,
+     "epss": 0.72739,
      "kev": false,
      "nvd_found": null
     }
@@ -60042,7 +60822,7 @@
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": false,
    "published": "2026-11-17T22:29:57Z",
    "relevance": 45,
@@ -60968,15 +61748,15 @@
     "The Hacker News",
     "Wiz Blog"
    ],
-   "criticality": 23,
+   "criticality": 25,
    "criticality_reasons": [
-    "EPSS 63%",
+    "EPSS 73%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-114938": {
      "cvss": null,
-     "epss": 0.63296,
+     "epss": 0.72739,
      "kev": false,
      "nvd_found": null
     }
@@ -61008,7 +61788,7 @@
     ]
    },
    "language": "en",
-   "level": "Info",
+   "level": "Moyen",
    "official": true,
    "published": "2026-11-17T12:00:00Z",
    "relevance": 40,
@@ -61058,7 +61838,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99987,
+     "epss": 0.99999,
      "kev": true,
      "nvd_found": null
     }
@@ -61290,7 +62070,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99987,
+     "epss": 0.99999,
      "kev": true,
      "nvd_found": null
     }
@@ -61592,16 +62372,16 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 53,
+   "criticality": 52,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-115731)",
-    "EPSS 13%",
+    "EPSS 12%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-115731": {
      "cvss": null,
-     "epss": 0.12579,
+     "epss": 0.12274,
      "kev": true,
      "nvd_found": null
     }
@@ -61633,7 +62413,7 @@
    "level": "Élevé",
    "official": true,
    "published": "2026-11-17T12:00:00Z",
-   "relevance": 46,
+   "relevance": 45,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "CISA - Cybersecurity Advisories",
@@ -63174,7 +63954,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99987,
+     "epss": 0.99999,
      "kev": true,
      "nvd_found": null
     }
@@ -63255,7 +64035,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99987,
+     "epss": 0.99999,
      "kev": true,
      "nvd_found": null
     }
@@ -63617,15 +64397,15 @@
    "corroboration_sources": [
     "Wiz Blog"
    ],
-   "criticality": 15,
+   "criticality": 16,
    "criticality_reasons": [
-    "EPSS 25%",
+    "EPSS 28%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-119618": {
      "cvss": null,
-     "epss": 0.24851,
+     "epss": 0.28224,
      "kev": false,
      "nvd_found": null
     }
@@ -66908,14 +67688,14 @@
    "corroboration_sources": [
     "Trail of Bits Blog"
    ],
-   "criticality": 16,
+   "criticality": 17,
    "criticality_reasons": [
-    "EPSS 82%"
+    "EPSS 85%"
    ],
    "cve_details": {
     "CVE-2026-98432": {
      "cvss": null,
-     "epss": 0.81643,
+     "epss": 0.85109,
      "kev": false,
      "nvd_found": null
     }
@@ -67921,7 +68701,7 @@
    "cve_details": {
     "CVE-2026-111497": {
      "cvss": null,
-     "epss": 0.99987,
+     "epss": 0.99999,
      "kev": true,
      "nvd_found": null
     }
@@ -69085,13 +69865,13 @@
    "criticality": 69,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-0257)",
-    "EPSS 95%",
+    "EPSS 96%",
     "mots-clés : ransomware"
    ],
    "cve_details": {
     "CVE-2026-0257": {
      "cvss": null,
-     "epss": 0.95003,
+     "epss": 0.96119,
      "kev": true,
      "nvd_found": null
     }
@@ -69959,15 +70739,15 @@
    "corroboration_sources": [
     "Google Cloud - Security & Identity"
    ],
-   "criticality": 59,
+   "criticality": 60,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-35273)",
-    "EPSS 97%"
+    "EPSS 98%"
    ],
    "cve_details": {
     "CVE-2026-35273": {
      "cvss": null,
-     "epss": 0.97469,
+     "epss": 0.98441,
      "kev": true,
      "nvd_found": null
     }
@@ -71031,15 +71811,15 @@
    "corroboration_sources": [
     "Google Cloud - Security & Identity"
    ],
-   "criticality": 59,
+   "criticality": 60,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-35273)",
-    "EPSS 97%"
+    "EPSS 98%"
    ],
    "cve_details": {
     "CVE-2026-35273": {
      "cvss": null,
-     "epss": 0.97469,
+     "epss": 0.98441,
      "kev": true,
      "nvd_found": null
     }
@@ -72122,70 +72902,8 @@
    "translation_steps": 0,
    "url": "https://cyber.gouv.fr/actualites/cra-lanssi-lanfr-et-la-dge-accompagnent-les-fabricants-dans-la-conformite-des-produits-numeriques",
    "why": null
-  },
-  {
-   "action": null,
-   "action_type": null,
-   "ai_tags": [],
-   "checks": {
-    "approved_domain": true,
-    "corroborated": false,
-    "cves_confirmed": null,
-    "https": true,
-    "not_sensational": true,
-    "plausible_date": true
-   },
-   "collected": "2026-11-22T20:26:59Z",
-   "corroboration_orgs": [
-    "Wiz"
-   ],
-   "corroboration_sources": [
-    "Wiz Blog"
-   ],
-   "criticality": 0,
-   "criticality_reasons": [],
-   "cve_details": {},
-   "cves": [],
-   "domain": "www.wiz.io",
-   "excerpt": "WINning AI with AI: How the Wiz MCP for WIN partners accelerates a connected ecosystem",
-   "feed_priority": 2,
-   "feed_themes": [
-    "H1"
-   ],
-   "first_publishers": [
-    "Wiz Blog"
-   ],
-   "glossary_axes_added": [],
-   "glossary_concepts": [],
-   "id": "369ab7307eac772f",
-   "is_event": false,
-   "kev": false,
-   "kev_ransomware": false,
-   "keyword_hits": {},
-   "language": "en",
-   "level": "Info",
-   "official": false,
-   "published": "2026-09-22T12:00:01Z",
-   "relevance": 25,
-   "reliability": "À recouper",
-   "sectors": [],
-   "source": "Wiz Blog",
-   "source_country": "US",
-   "source_language": "en",
-   "source_type": "éditeur",
-   "summary": "WINning AI with AI: How the Wiz MCP for WIN partners accelerates a connected ecosystem",
-   "summary_from": "original",
-   "summary_source": "extrait",
-   "tags": [],
-   "themes": [
-    "H1"
-   ],
-   "title": "Growing the WIN AI Ecosystem with Agent Integrations",
-   "translation_steps": 0,
-   "url": "https://www.wiz.io/blog/wiz-mcp-agent-integrations",
-   "why": null
   }
  ],
- "count": 992,
- "updated": "2026-12-21T05:49:27Z"
+ "count": 1002,
+ "updated": "2026-12-21T15:40:32Z"
 }

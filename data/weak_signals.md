@@ -1123,3 +1123,13 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:wechat -->
+## 2026-W52 · WeChat (H4)
+
+- **Signal** : « WeChat » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par The Hacker News.
+- **Articles** : [⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessin](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html) ; [Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via F](https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_

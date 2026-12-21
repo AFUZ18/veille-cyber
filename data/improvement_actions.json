@@ -20,7 +20,7 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2026-12-21T05:49:27Z",
+   "last_seen": "2026-12-21T15:40:32Z",
    "periods": 5,
    "status": "ouverte",
    "sujet": "MITRE ATLAS - releases (atlas-data)"
@@ -32,7 +32,7 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2026-12-21T05:49:27Z",
+   "last_seen": "2026-12-21T15:40:32Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": "Trail of Bits Blog"
@@ -44,7 +44,7 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2026-12-21T05:49:27Z",
+   "last_seen": "2026-12-21T15:40:32Z",
    "periods": 5,
    "status": "ouverte",
    "sujet": "Velociraptor - releases"
@@ -56,7 +56,7 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2026-12-21T05:49:27Z",
+   "last_seen": "2026-12-21T15:40:32Z",
    "periods": 4,
    "status": "ouverte",
    "sujet": "garak (NVIDIA) - releases"
@@ -70,7 +70,8 @@
    "kpi_status": "orange",
    "last_seen": "2026-12-21T05:49:27Z",
    "periods": 5,
-   "status": "ouverte",
+   "resolved": "2026-12-21T15:40:32Z",
+   "status": "résolue",
    "sujet": null
   },
   "B6_disponibilite_flux|": {
@@ -80,7 +81,7 @@
    "kpi": "B6_disponibilite_flux",
    "kpi_nom": "Disponibilité des flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
+   "last_seen": "2026-12-21T15:40:32Z",
    "periods": 29,
    "status": "ouverte",
    "sujet": null
@@ -92,8 +93,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
-   "periods": 51,
+   "last_seen": "2026-12-21T15:40:32Z",
+   "periods": 52,
    "status": "ouverte",
    "sujet": "13Cubed (YouTube)"
   },
@@ -104,8 +105,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
-   "periods": 51,
+   "last_seen": "2026-12-21T15:40:32Z",
+   "periods": 52,
    "status": "ouverte",
    "sujet": "Cloud Security Alliance"
   },
@@ -116,8 +117,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
-   "periods": 51,
+   "last_seen": "2026-12-21T15:40:32Z",
+   "periods": 52,
    "status": "ouverte",
    "sujet": "Dark Reading"
   },
@@ -128,8 +129,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
-   "periods": 51,
+   "last_seen": "2026-12-21T15:40:32Z",
+   "periods": 52,
    "status": "ouverte",
    "sujet": "HiddenLayer Blog"
   },
@@ -140,8 +141,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
-   "periods": 51,
+   "last_seen": "2026-12-21T15:40:32Z",
+   "periods": 52,
    "status": "ouverte",
    "sujet": "LeMagIT"
   },
@@ -152,8 +153,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
-   "periods": 51,
+   "last_seen": "2026-12-21T15:40:32Z",
+   "periods": 52,
    "status": "ouverte",
    "sujet": "NIST - Cybersecurity news"
   },
@@ -164,8 +165,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
-   "periods": 51,
+   "last_seen": "2026-12-21T15:40:32Z",
+   "periods": 52,
    "status": "ouverte",
    "sujet": "Orca Security Blog"
   },
@@ -176,8 +177,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
-   "periods": 51,
+   "last_seen": "2026-12-21T15:40:32Z",
+   "periods": 52,
    "status": "ouverte",
    "sujet": "SANS Blog (DFIR)"
   },
@@ -188,8 +189,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
-   "periods": 51,
+   "last_seen": "2026-12-21T15:40:32Z",
+   "periods": 52,
    "status": "ouverte",
    "sujet": "SANS Internet Storm Center"
   },
@@ -200,8 +201,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
-   "periods": 51,
+   "last_seen": "2026-12-21T15:40:32Z",
+   "periods": 52,
    "status": "ouverte",
    "sujet": "Sysdig Blog"
   },
@@ -212,8 +213,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
-   "periods": 51,
+   "last_seen": "2026-12-21T15:40:32Z",
+   "periods": 52,
    "status": "ouverte",
    "sujet": "ZATAZ"
   },
@@ -224,7 +225,7 @@
    "kpi": "D1_utilisations",
    "kpi_nom": "Utilisations de l'information collectée",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
+   "last_seen": "2026-12-21T15:40:32Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -236,7 +237,7 @@
    "kpi": "D2_signaux_transformes",
    "kpi_nom": "Signaux faibles transformés en action ou hypothèse",
    "kpi_status": "orange",
-   "last_seen": "2026-12-21T05:49:27Z",
+   "last_seen": "2026-12-21T15:40:32Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -248,7 +249,7 @@
    "kpi": "F1_part_max_source",
    "kpi_nom": "Part de la source la plus représentée",
    "kpi_status": "orange",
-   "last_seen": "2026-12-21T05:49:27Z",
+   "last_seen": "2026-12-21T15:40:32Z",
    "periods": 5,
    "status": "ouverte",
    "sujet": null
@@ -260,7 +261,7 @@
    "kpi": "F2_concentration_hhi",
    "kpi_nom": "Indice de concentration des sources (Herfindahl)",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
+   "last_seen": "2026-12-21T15:40:32Z",
    "periods": 5,
    "status": "ouverte",
    "sujet": null
@@ -272,11 +273,11 @@
    "kpi": "F5_part_sources_francaises",
    "kpi_nom": "Part des sources françaises",
    "kpi_status": "rouge",
-   "last_seen": "2026-12-21T05:49:27Z",
+   "last_seen": "2026-12-21T15:40:32Z",
    "periods": 5,
    "status": "ouverte",
    "sujet": null
   }
  },
- "updated": "2026-12-21T05:49:27Z"
+ "updated": "2026-12-21T15:40:32Z"
 }
