@@ -983,3 +983,143 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:vmware -->
+## 2026-W52 · VMware (H4)
+
+- **Signal** : « VMware » cité 4 fois cette semaine (moyenne précédente : 0.98/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hos](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html) ; [CISA warns of critical VMware vCenter Server flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks) ; [CISA: Ransomware gangs now exploiting VMware auth bypass flaw](https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:oracle24shell -->
+## 2026-W52 · Oracle24Shell (H4)
+
+- **Signal** : « Oracle24Shell » cité 3 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, CERT-FR - Avis, The Hacker News.
+- **Articles** : [24-year-old Oracle24Shell database flaw lets remote hackers run commands](https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands) ; [24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Witho](https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html) ; [Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:ai-generated -->
+## 2026-W52 · AI-Generated (H4)
+
+- **Signal** : « AI-Generated » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par Magnet Forensics Blog, The Hacker News.
+- **Articles** : [AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays I](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) ; [Digital evidence authenticity: when evidence is challenged as AI-generated](https://www.magnetforensics.com/blog/digital-evidence-authenticity-when-evidence-is-challenged-as-ai-generated)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:fortiweb -->
+## 2026-W52 · FortiWeb (H2)
+
+- **Signal** : « FortiWeb » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Pat](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html) ; [Hackers exploit critical FortiWeb flaw to create rogue admin accounts](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:gemini -->
+## 2026-W52 · Gemini (H4)
+
+- **Signal** : « Gemini » cité 2 fois cette semaine (moyenne précédente : 0.33/semaine) par BleepingComputer, Wiz Blog.
+- **Articles** : [FTC seeks $1 billion Google settlement over children’s Gemini privacy](https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy) ; [Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity ](https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:gitlab -->
+## 2026-W52 · GitLab (H4)
+
+- **Signal** : « GitLab » cité 2 fois cette semaine (moyenne précédente : 0.33/semaine) par CERT-FR - Avis, The Hacker News.
+- **Articles** : [GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Craft](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html) ; [Vulnérabilité dans GitLab (15 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:keycloak -->
+## 2026-W52 · Keycloak (H4)
+
+- **Signal** : « Keycloak » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, CERT-FR - Avis.
+- **Articles** : [Critical Keycloak flaw reportedly exploited to hijack accounts](https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts) ; [Vulnérabilité dans Keycloak (17 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:micollab -->
+## 2026-W52 · MiCollab (H4)
+
+- **Signal** : « MiCollab » cité 2 fois cette semaine (moyenne précédente : 0.33/semaine) par The Hacker News.
+- **Articles** : [Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE B](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html) ; [Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahea](https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:netweaver -->
+## 2026-W52 · NetWeaver (H4)
+
+- **Signal** : « NetWeaver » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Hackers now exploit max-severity SAP NetWeaver flaw in attacks](https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks) ; [Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:randreaper -->
+## 2026-W52 · RandReaper (H4)
+
+- **Signal** : « RandReaper » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives](https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives) ; [New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Da](https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:simatic -->
+## 2026-W52 · SIMATIC (H4)
+
+- **Signal** : « SIMATIC » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par CISA - Cybersecurity Advisories.
+- **Articles** : [Siemens SIMATIC S7 PLCs Web Server](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13) ; [Siemens SIMATIC S7-1500](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:sonicwall -->
+## 2026-W52 · SonicWall (H4)
+
+- **Signal** : « SonicWall » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [SonicWall warns of critical SMA1000 flaw targeted in attacks](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks) ; [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 V](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:uefi -->
+## 2026-W52 · UEFI (H4)
+
+- **Signal** : « UEFI » cité 2 fois cette semaine (moyenne précédente : 0.33/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives](https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives) ; [New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Da](https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:zero-days -->
+## 2026-W52 · Zero-Days (H4)
+
+- **Signal** : « Zero-Days » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par The Hacker News, Wiz Blog.
+- **Articles** : [ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days](https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results) ; [Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spy](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_

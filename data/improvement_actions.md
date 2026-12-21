@@ -1,33 +1,34 @@
 # Plan d'amélioration continue de la veille
 
-_Mis à jour automatiquement le 20/12/2026 21:42 UTC à partir des KPI (config/kpi.yaml)._
+_Mis à jour automatiquement le 21/12/2026 05:49 UTC à partir des KPI (config/kpi.yaml)._
 
-## Actions ouvertes (21)
+## Actions ouvertes (22)
 
 | Depuis | KPI | Concerne | Action | Périodes hors cible |
 |---|---|---|---|---|
 | 2026-11-23 | Utilisations de l'information collectée | — | La veille est peu utilisée : présenter la synthèse aux équipes et rappeler le lien « Signaler un usage ». | 2 |
-| 2026-11-25 | Disponibilité des flux | — | Trop de flux en panne : lancer scripts/check_feeds.py et corriger feeds.yaml. | 28 |
-| 2026-11-26 | Disponibilité par flux | 13Cubed (YouTube) | Le flux « 13Cubed (YouTube) » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 50 |
-| 2026-11-26 | Disponibilité par flux | Cloud Security Alliance | Le flux « Cloud Security Alliance » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 50 |
-| 2026-11-26 | Disponibilité par flux | Dark Reading | Le flux « Dark Reading » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 50 |
-| 2026-11-26 | Disponibilité par flux | HiddenLayer Blog | Le flux « HiddenLayer Blog » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 50 |
-| 2026-11-26 | Disponibilité par flux | LeMagIT | Le flux « LeMagIT » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 50 |
-| 2026-11-26 | Disponibilité par flux | NIST - Cybersecurity news | Le flux « NIST - Cybersecurity news » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 50 |
-| 2026-11-26 | Disponibilité par flux | Orca Security Blog | Le flux « Orca Security Blog » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 50 |
-| 2026-11-26 | Disponibilité par flux | SANS Blog (DFIR) | Le flux « SANS Blog (DFIR) » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 50 |
-| 2026-11-26 | Disponibilité par flux | SANS Internet Storm Center | Le flux « SANS Internet Storm Center » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 50 |
-| 2026-11-26 | Disponibilité par flux | Sysdig Blog | Le flux « Sysdig Blog » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 50 |
-| 2026-11-26 | Disponibilité par flux | ZATAZ | Le flux « ZATAZ » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 50 |
-| 2026-11-30 | Délai de réception de l'information (TTRI) | — | Délai de réception trop long : vérifier la fréquence d'exécution du workflow et les flux lents. | 4 |
-| 2026-11-30 | Part de la source la plus représentée | — | Une source pèse trop dans la veille : réduire max_entries_per_feed ou ajouter des sources sur ses sujets. | 4 |
-| 2026-11-30 | Indice de concentration des sources (Herfindahl) | — | Veille trop concentrée sur quelques sources : diversifier le panel. | 4 |
+| 2026-11-25 | Disponibilité des flux | — | Trop de flux en panne : lancer scripts/check_feeds.py et corriger feeds.yaml. | 29 |
+| 2026-11-26 | Disponibilité par flux | 13Cubed (YouTube) | Le flux « 13Cubed (YouTube) » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 51 |
+| 2026-11-26 | Disponibilité par flux | Cloud Security Alliance | Le flux « Cloud Security Alliance » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 51 |
+| 2026-11-26 | Disponibilité par flux | Dark Reading | Le flux « Dark Reading » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 51 |
+| 2026-11-26 | Disponibilité par flux | HiddenLayer Blog | Le flux « HiddenLayer Blog » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 51 |
+| 2026-11-26 | Disponibilité par flux | LeMagIT | Le flux « LeMagIT » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 51 |
+| 2026-11-26 | Disponibilité par flux | NIST - Cybersecurity news | Le flux « NIST - Cybersecurity news » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 51 |
+| 2026-11-26 | Disponibilité par flux | Orca Security Blog | Le flux « Orca Security Blog » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 51 |
+| 2026-11-26 | Disponibilité par flux | SANS Blog (DFIR) | Le flux « SANS Blog (DFIR) » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 51 |
+| 2026-11-26 | Disponibilité par flux | SANS Internet Storm Center | Le flux « SANS Internet Storm Center » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 51 |
+| 2026-11-26 | Disponibilité par flux | Sysdig Blog | Le flux « Sysdig Blog » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 51 |
+| 2026-11-26 | Disponibilité par flux | ZATAZ | Le flux « ZATAZ » est en erreur depuis 2 jours : corriger son URL, le remplacer ou le désactiver (feeds.yaml). | 51 |
+| 2026-11-30 | Délai de réception de l'information (TTRI) | — | Délai de réception trop long : vérifier la fréquence d'exécution du workflow et les flux lents. | 5 |
+| 2026-11-30 | Part de la source la plus représentée | — | Une source pèse trop dans la veille : réduire max_entries_per_feed ou ajouter des sources sur ses sujets. | 5 |
+| 2026-11-30 | Indice de concentration des sources (Herfindahl) | — | Veille trop concentrée sur quelques sources : diversifier le panel. | 5 |
 | 2026-12-01 | Signaux faibles transformés en action ou hypothèse | — | Aucun signal faible transformé : organiser la revue mensuelle des signaux (data/weak_signals.md). | 2 |
-| 2026-12-07 | Part des sources françaises | — | Biais géographique : ajouter des sources françaises (presse, CERT sectoriels, CLUSIF…). | 4 |
-| 2026-12-14 | Score de qualité par source | Krebs on Security | Source « Krebs on Security » sous le score de qualité cible depuis 4 semaines : la remplacer ou la désactiver (feeds.yaml). | 4 |
-| 2026-12-14 | Score de qualité par source | MITRE ATLAS - releases (atlas-data) | Source « MITRE ATLAS - releases (atlas-data) » sous le score de qualité cible depuis 4 semaines : la remplacer ou la désactiver (feeds.yaml). | 4 |
-| 2026-12-14 | Score de qualité par source | Velociraptor - releases | Source « Velociraptor - releases » sous le score de qualité cible depuis 4 semaines : la remplacer ou la désactiver (feeds.yaml). | 4 |
+| 2026-12-07 | Part des sources françaises | — | Biais géographique : ajouter des sources françaises (presse, CERT sectoriels, CLUSIF…). | 5 |
+| 2026-12-14 | Score de qualité par source | MITRE ATLAS - releases (atlas-data) | Source « MITRE ATLAS - releases (atlas-data) » sous le score de qualité cible depuis 4 semaines : la remplacer ou la désactiver (feeds.yaml). | 5 |
+| 2026-12-14 | Score de qualité par source | Velociraptor - releases | Source « Velociraptor - releases » sous le score de qualité cible depuis 4 semaines : la remplacer ou la désactiver (feeds.yaml). | 5 |
+| 2026-12-21 | Score de qualité par source | Trail of Bits Blog | Source « Trail of Bits Blog » sous le score de qualité cible depuis 4 semaines : la remplacer ou la désactiver (feeds.yaml). | 4 |
+| 2026-12-21 | Score de qualité par source | garak (NVIDIA) - releases | Source « garak (NVIDIA) - releases » sous le score de qualité cible depuis 4 semaines : la remplacer ou la désactiver (feeds.yaml). | 4 |
 
 ## Actions résolues (60 derniers jours)
 
-_Aucune._
+- 2026-12-21 · Score de qualité par source · Krebs on Security
