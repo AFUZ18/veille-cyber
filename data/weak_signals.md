@@ -1163,3 +1163,13 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:itsm -->
+## 2026-W52 · ITSM (H1)
+
+- **Signal** : « ITSM » cité 2 fois cette semaine (moyenne précédente : 0.62/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Ivanti shuts down ITSM cloud services after AI-driven cyberattack](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack) ; [Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
