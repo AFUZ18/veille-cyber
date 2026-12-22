@@ -1173,3 +1173,13 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:pingam -->
+## 2026-W52 · PingAM (H4)
+
+- **Signal** : « PingAM » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par CERT-FR - Avis, The Hacker News.
+- **Articles** : [Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747) ; [CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Dr](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
