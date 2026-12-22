@@ -1133,3 +1133,33 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:concept:protection-donnees -->
+## 2026-W52 · Protection des données personnelles (H4)
+
+- **Signal** : « Protection des données personnelles » cité 3 fois cette semaine (moyenne précédente : 0.95/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Yazio data breach exposes personal data of 26.5 million users](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users) ; [Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Att](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html) ; [Luxury watchmaker OMEGA discloses data breach impacting customers](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:shinyhunters -->
+## 2026-W52 · ShinyHunters (H4)
+
+- **Signal** : « ShinyHunters » cité 2 fois cette semaine (moyenne précédente : 0.63/semaine) par Krebs on Security, The Hacker News.
+- **Articles** : [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge) ; [ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:zero-click -->
+## 2026-W52 · Zero-Click (H4)
+
+- **Signal** : « Zero-Click » cité 2 fois cette semaine (moyenne précédente : 0.63/semaine) par The Hacker News.
+- **Articles** : [Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Mes](https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html) ; [Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via F](https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
