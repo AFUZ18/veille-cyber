@@ -1213,3 +1213,33 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:dnssec -->
+## 2026-W52 · DNSSEC (H4)
+
+- **Signal** : « DNSSEC » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par The Hacker News, Unit 42 (Palo Alto Networks).
+- **Articles** : [DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged A](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html) ; [A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC](https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:post-quantum -->
+## 2026-W52 · Post-Quantum (H4)
+
+- **Signal** : « Post-Quantum » cité 2 fois cette semaine (moyenne précédente : 0.29/semaine) par The Hacker News.
+- **Articles** : [WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats](https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html) ; [Your Post-Quantum Migration Needs Five Deadlines](https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:servicenow -->
+## 2026-W52 · ServiceNow (H4)
+
+- **Signal** : « ServiceNow » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [ServiceNow warns of AI Platform zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks) ; [Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated ](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
