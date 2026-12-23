@@ -1183,3 +1183,33 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:json.parse -->
+## 2026-W52 · JSON.parse (H4)
+
+- **Signal** : « JSON.parse » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par Microsoft Security Blog, The Hacker News.
+- **Articles** : [Defending against a critical JSON.parse vulnerability in Node.js](https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js) ; [Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Exec](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:node.js -->
+## 2026-W52 · Node.js (H4)
+
+- **Signal** : « Node.js » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par CERT-FR - Avis, Microsoft Security Blog.
+- **Articles** : [Defending against a critical JSON.parse vulnerability in Node.js](https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js) ; [Vulnérabilité dans Node.js (18 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:storm-3429 -->
+## 2026-W52 · Storm-3429 (H1)
+
+- **Signal** : « Storm-3429 » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par Microsoft Security Blog, The Hacker News.
+- **Articles** : [Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Gr](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access) ; [Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Camp](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
