@@ -12,6 +12,284 @@
     "not_sensational": true,
     "plausible_date": true
    },
+   "collected": "2026-12-24T23:00:25Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : data breach"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "fuite-donnees"
+   ],
+   "id": "a6fe285158f80e59",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "data breach"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-24T20:35:45Z",
+   "relevance": 37,
+   "reliability": "À recouper",
+   "sectors": [
+    "santé"
+   ],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security",
+    "Healthcare"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-24T23:00:25Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : zero-day"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "vulnerabilite-jour-zero"
+   ],
+   "id": "d99f24c7d7d13030",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "zero-day"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-24T16:02:30Z",
+   "relevance": 27,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-24T23:00:25Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [
+    "H2"
+   ],
+   "glossary_concepts": [
+    "logiciel-espion"
+   ],
+   "id": "355e25057fd518ae",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-24T14:09:37Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H2",
+    "H4"
+   ],
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-24T23:00:25Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "08ed2dd594a42345",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-24T14:06:20Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
    "collected": "2026-12-24T14:05:43Z",
    "corroboration_orgs": [
     "BleepingComputer"
@@ -4772,6 +5050,12 @@
    "action": null,
    "action_type": null,
    "ai_tags": [],
+   "also_in": [
+    "CERT-FR - Alertes"
+   ],
+   "also_in_published": {
+    "CERT-FR - Alertes": "2026-12-24T00:00:00Z"
+   },
    "checks": {
     "approved_domain": true,
     "corroborated": true,
@@ -4785,6 +5069,7 @@
     "ANSSI"
    ],
    "corroboration_sources": [
+    "CERT-FR - Alertes",
     "CERT-FR - Avis"
    ],
    "criticality": 20,
@@ -12993,13 +13278,13 @@
    "criticality": 52,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-131524)",
-    "EPSS 9%",
+    "EPSS 10%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-131524": {
      "cvss": null,
-     "epss": 0.09441,
+     "epss": 0.09849,
      "kev": true,
      "nvd_found": null
     }
@@ -13788,7 +14073,7 @@
    "cve_details": {
     "CVE-2026-145930": {
      "cvss": null,
-     "epss": 0.00887,
+     "epss": 0.00631,
      "kev": false,
      "nvd_found": null
     }
@@ -13937,13 +14222,13 @@
    "criticality": 67,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-131524)",
-    "EPSS 9%",
+    "EPSS 10%",
     "mots-clés : actively exploited, in the wild, rce"
    ],
    "cve_details": {
     "CVE-2026-131524": {
      "cvss": null,
-     "epss": 0.09441,
+     "epss": 0.09849,
      "kev": true,
      "nvd_found": null
     }
@@ -78581,143 +78866,8 @@
    "translation_steps": 0,
    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-011",
    "why": null
-  },
-  {
-   "action": null,
-   "action_type": null,
-   "ai_tags": [],
-   "checks": {
-    "approved_domain": true,
-    "corroborated": false,
-    "cves_confirmed": null,
-    "https": true,
-    "not_sensational": true,
-    "plausible_date": true
-   },
-   "collected": "2026-11-22T20:26:59Z",
-   "corroboration_orgs": [
-    "Rapid7 / Velocidex"
-   ],
-   "corroboration_sources": [
-    "Velociraptor - releases"
-   ],
-   "criticality": 0,
-   "criticality_reasons": [],
-   "cve_details": {},
-   "cves": [],
-   "domain": "github.com",
-   "excerpt": "This is a release to address the CVEs published in the 0.77.2 release cycle .",
-   "feed_priority": 2,
-   "feed_themes": [
-    "H2"
-   ],
-   "first_publishers": [
-    "Velociraptor - releases"
-   ],
-   "glossary_axes_added": [],
-   "glossary_concepts": [],
-   "id": "9f32bffa011d7c74",
-   "is_event": false,
-   "kev": false,
-   "kev_ransomware": false,
-   "keyword_hits": {},
-   "language": "en",
-   "level": "Info",
-   "official": false,
-   "published": "2026-09-25T21:44:53Z",
-   "relevance": 25,
-   "reliability": "À recouper",
-   "sectors": [],
-   "source": "Velociraptor - releases",
-   "source_country": "INT",
-   "source_language": "en",
-   "source_type": "outil",
-   "summary": "This is a release to address the CVEs published in the 0.77.2 release cycle .",
-   "summary_from": "original",
-   "summary_source": "extrait",
-   "tags": [],
-   "themes": [
-    "H2"
-   ],
-   "title": "Release 0.77.2",
-   "translation_steps": 0,
-   "url": "https://github.com/Velocidex/velociraptor/releases/tag/v0.77.2",
-   "why": null
-  },
-  {
-   "action": null,
-   "action_type": null,
-   "ai_tags": [],
-   "checks": {
-    "approved_domain": true,
-    "corroborated": false,
-    "cves_confirmed": null,
-    "https": true,
-    "not_sensational": true,
-    "plausible_date": true
-   },
-   "collected": "2026-11-22T20:26:59Z",
-   "corroboration_orgs": [
-    "Wiz"
-   ],
-   "corroboration_sources": [
-    "Wiz Blog"
-   ],
-   "criticality": 0,
-   "criticality_reasons": [],
-   "cve_details": {},
-   "cves": [],
-   "domain": "www.wiz.io",
-   "excerpt": "Wiz Research analyzes NordStellar data to map the credentials targeted by infostealer families and assess their potential impact across cloud, code, and AI environments.",
-   "feed_priority": 2,
-   "feed_themes": [
-    "H1"
-   ],
-   "first_publishers": [
-    "Wiz Blog"
-   ],
-   "glossary_axes_added": [
-    "H2",
-    "H4"
-   ],
-   "glossary_concepts": [
-    "logiciel-espion"
-   ],
-   "id": "26b4e63257381ca8",
-   "is_event": false,
-   "kev": false,
-   "kev_ransomware": false,
-   "keyword_hits": {
-    "H1": [
-     "cloud"
-    ]
-   },
-   "language": "en",
-   "level": "Info",
-   "official": false,
-   "published": "2026-09-25T14:51:15Z",
-   "relevance": 40,
-   "reliability": "À recouper",
-   "sectors": [],
-   "source": "Wiz Blog",
-   "source_country": "US",
-   "source_language": "en",
-   "source_type": "éditeur",
-   "summary": "Wiz Research analyzes NordStellar data to map the credentials targeted by infostealer families and assess their potential impact across cloud, code, and AI environments.",
-   "summary_from": "original",
-   "summary_source": "extrait",
-   "tags": [],
-   "themes": [
-    "H1",
-    "H2",
-    "H4"
-   ],
-   "title": "The Infostealer Incursion: How Stolen Credentials Breach Cloud, Code, and AI Environments",
-   "translation_steps": 0,
-   "url": "https://www.wiz.io/blog/infostealer-incursion-cloud-ai-credentials",
-   "why": null
   }
  ],
- "count": 1084,
- "updated": "2026-12-24T14:06:18Z"
+ "count": 1086,
+ "updated": "2026-12-24T23:01:04Z"
 }

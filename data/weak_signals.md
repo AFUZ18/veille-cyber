@@ -1263,3 +1263,13 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:papercut -->
+## 2026-W52 · PaperCut (H4)
+
+- **Signal** : « PaperCut » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Fa](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html) ; [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
