@@ -7,6 +7,89 @@
    "checks": {
     "approved_domain": true,
     "corroborated": false,
+    "cves_confirmed": true,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-24T06:15:57Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 50,
+   "criticality_reasons": [
+    "CISA KEV (CVE-2026-156441)",
+    "EPSS 1%",
+    "mots-clés : zero-day"
+   ],
+   "cve_details": {
+    "CVE-2026-156441": {
+     "cvss": null,
+     "epss": 0.00817,
+     "kev": true,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2026-156441"
+   ],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "vulnerabilite-jour-zero"
+   ],
+   "id": "345cdcb168dd43d0",
+   "is_event": false,
+   "kev": true,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "zero-day",
+     "CISA"
+    ]
+   },
+   "language": "en",
+   "level": "Élevé",
+   "official": false,
+   "published": "2026-12-24T05:48:28Z",
+   "relevance": 35,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
     "cves_confirmed": null,
     "https": true,
     "not_sensational": true,
@@ -82,6 +165,85 @@
    "title": "2026 Wrapped: Unit 42 Insights Edition",
    "translation_steps": 0,
    "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-24T06:15:57Z",
+   "corroboration_orgs": [
+    "Microsoft"
+   ],
+   "corroboration_sources": [
+    "Microsoft Security Blog"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.microsoft.com",
+   "excerpt": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1",
+    "H4"
+   ],
+   "first_publishers": [
+    "Microsoft Security Blog"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "agents-ia"
+   ],
+   "id": "d8bcaab977e7aeff",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H3": [
+     "AI agent",
+     "agentic"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-23T22:22:29Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "Microsoft Security Blog",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "CyberStrike",
+    "DeepSeek",
+    "Frontier AI models"
+   ],
+   "themes": [
+    "H1",
+    "H3",
+    "H4"
+   ],
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "translation_steps": 0,
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal",
    "why": null
   },
   {
@@ -18297,7 +18459,7 @@
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.99986,
+     "epss": 0.9984,
      "kev": true,
      "nvd_found": null
     }
@@ -18386,7 +18548,7 @@
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.99986,
+     "epss": 0.9984,
      "kev": true,
      "nvd_found": null
     }
@@ -20370,13 +20532,13 @@
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.99986,
+     "epss": 0.9984,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-145705": {
      "cvss": null,
-     "epss": 0.76908,
+     "epss": 0.80786,
      "kev": true,
      "nvd_found": null
     }
@@ -21520,7 +21682,7 @@
     },
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.99986,
+     "epss": 0.9984,
      "kev": true,
      "nvd_found": null
     }
@@ -22328,7 +22490,7 @@
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.99986,
+     "epss": 0.9984,
      "kev": true,
      "nvd_found": null
     }
@@ -22554,15 +22716,15 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 55,
+   "criticality": 56,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-145705)",
-    "EPSS 77%"
+    "EPSS 81%"
    ],
    "cve_details": {
     "CVE-2026-145705": {
      "cvss": null,
-     "epss": 0.76908,
+     "epss": 0.80786,
      "kev": true,
      "nvd_found": null
     }
@@ -25165,7 +25327,7 @@
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.99986,
+     "epss": 0.9984,
      "kev": true,
      "nvd_found": null
     }
@@ -26029,7 +26191,7 @@
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.99986,
+     "epss": 0.9984,
      "kev": true,
      "nvd_found": null
     }
@@ -27245,7 +27407,7 @@
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.99986,
+     "epss": 0.9984,
      "kev": true,
      "nvd_found": null
     }
@@ -27700,16 +27862,16 @@
     "Unit 42 (Palo Alto Networks)",
     "Wiz Blog"
    ],
-   "criticality": 75,
+   "criticality": 76,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-145705)",
-    "EPSS 77%",
+    "EPSS 81%",
     "mots-clés : rce, remote code execution"
    ],
    "cve_details": {
     "CVE-2026-145705": {
      "cvss": null,
-     "epss": 0.76908,
+     "epss": 0.80786,
      "kev": true,
      "nvd_found": null
     }
@@ -28283,7 +28445,7 @@
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.99986,
+     "epss": 0.9984,
      "kev": true,
      "nvd_found": null
     }
@@ -28439,7 +28601,7 @@
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.99986,
+     "epss": 0.9984,
      "kev": true,
      "nvd_found": null
     }
@@ -28881,7 +29043,7 @@
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.99986,
+     "epss": 0.9984,
      "kev": true,
      "nvd_found": null
     }
@@ -29119,7 +29281,7 @@
    "cve_details": {
     "CVE-2026-142748": {
      "cvss": null,
-     "epss": 0.99986,
+     "epss": 0.9984,
      "kev": true,
      "nvd_found": null
     }
@@ -78070,6 +78232,6 @@
    "why": null
   }
  ],
- "count": 1075,
- "updated": "2026-12-23T23:09:17Z"
+ "count": 1077,
+ "updated": "2026-12-24T06:16:46Z"
 }
