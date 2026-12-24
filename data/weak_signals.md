@@ -1243,3 +1243,23 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:mongodb -->
+## 2026-W52 · MongoDB (H4)
+
+- **Signal** : « MongoDB » cité 3 fois cette semaine (moyenne précédente : 0.85/semaine) par BleepingComputer, CERT-FR - Avis, The Hacker News.
+- **Articles** : [MongoDB warns of critical flaw enabling admin password resets](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords) ; [Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Pas](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html) ; [Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:apache -->
+## 2026-W52 · Apache (H4)
+
+- **Signal** : « Apache » cité 2 fois cette semaine (moyenne précédente : 0.57/semaine) par BleepingComputer, CERT-FR - Avis.
+- **Articles** : [Vulnérabilité dans Apache Tomcat (24 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753) ; [PHP fixes two critical RCE flaws in Apache mod_php](https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
