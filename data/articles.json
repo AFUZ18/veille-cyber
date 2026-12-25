@@ -25390,16 +25390,16 @@
     "CERT-FR - Alertes",
     "The Hacker News"
    ],
-   "criticality": 61,
+   "criticality": 62,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-147577)",
-    "EPSS 4%",
+    "EPSS 11%",
     "mots-clés : in the wild, authentication bypass"
    ],
    "cve_details": {
     "CVE-2026-147577": {
      "cvss": null,
-     "epss": 0.04002,
+     "epss": 0.10608,
      "kev": true,
      "nvd_found": null
     }
@@ -25569,7 +25569,7 @@
    "cve_details": {
     "CVE-2026-0342": {
      "cvss": null,
-     "epss": 0.04324,
+     "epss": 0.04342,
      "kev": true,
      "nvd_found": null
     }
@@ -25855,16 +25855,16 @@
     "CERT-FR - Alertes",
     "The Hacker News"
    ],
-   "criticality": 51,
+   "criticality": 52,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-147577)",
-    "EPSS 4%",
+    "EPSS 11%",
     "mots-clés : authentication bypass"
    ],
    "cve_details": {
     "CVE-2026-147577": {
      "cvss": null,
-     "epss": 0.04002,
+     "epss": 0.10608,
      "kev": true,
      "nvd_found": null
     }
@@ -26440,7 +26440,7 @@
    "cve_details": {
     "CVE-2021-36380": {
      "cvss": null,
-     "epss": 0.97832,
+     "epss": 0.97978,
      "kev": true,
      "nvd_found": null
     },
@@ -30825,17 +30825,17 @@
     "CERT-FR - Alertes",
     "The Hacker News"
    ],
-   "criticality": 61,
+   "criticality": 62,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-147577)",
-    "EPSS 4%",
+    "EPSS 11%",
     "mots-clés : contournement de l'authentification",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-147577": {
      "cvss": null,
-     "epss": 0.04002,
+     "epss": 0.10608,
      "kev": true,
      "nvd_found": null
     }
@@ -46124,15 +46124,15 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 10,
+   "criticality": 11,
    "criticality_reasons": [
-    "EPSS 1%",
+    "EPSS 3%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-128050": {
      "cvss": null,
-     "epss": 0.00858,
+     "epss": 0.03167,
      "kev": false,
      "nvd_found": null
     },
@@ -78869,5 +78869,5 @@
   }
  ],
  "count": 1086,
- "updated": "2026-12-24T23:01:04Z"
+ "updated": "2026-12-25T06:17:07Z"
 }
