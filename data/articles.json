@@ -12,6 +12,339 @@
     "not_sensational": true,
     "plausible_date": true
    },
+   "collected": "2026-12-25T23:00:17Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "b1b86a7fbec937cb",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-25T22:10:54Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-25T23:00:17Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "b06e0d0936265cd6",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-25T18:28:52Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-25T23:00:17Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "29356c40f4d45a35",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-25T17:19:21Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-25T23:00:17Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "mots-clés : rce"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [
+    "H1",
+    "H2"
+   ],
+   "glossary_concepts": [
+    "conteneurs",
+    "execution-code-distance",
+    "logiciel-espion"
+   ],
+   "id": "6db379bbc81eb79d",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-25T15:53:47Z",
+   "relevance": 42,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H1",
+    "H2",
+    "H4"
+   ],
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-25T23:00:17Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [
+    "H2"
+   ],
+   "glossary_concepts": [
+    "persistance"
+   ],
+   "id": "70af9ebc88de0d38",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-25T15:21:32Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H2",
+    "H4"
+   ],
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
    "collected": "2026-12-25T14:01:51Z",
    "corroboration_orgs": [
     "The Hacker News"
@@ -4536,16 +4869,16 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 50,
+   "criticality": 51,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-138442, CVE-2026-145459)",
-    "EPSS 1%",
+    "EPSS 3%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-138442": {
      "cvss": null,
-     "epss": 0.00624,
+     "epss": 0.03128,
      "kev": true,
      "nvd_found": null
     },
@@ -9398,15 +9731,15 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 40,
+   "criticality": 41,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-133146)",
-    "EPSS 1%"
+    "EPSS 3%"
    ],
    "cve_details": {
     "CVE-2026-133146": {
      "cvss": null,
-     "epss": 0.0085,
+     "epss": 0.02874,
      "kev": true,
      "nvd_found": null
     }
@@ -9672,15 +10005,15 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 40,
+   "criticality": 41,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-138442)",
-    "EPSS 1%"
+    "EPSS 3%"
    ],
    "cve_details": {
     "CVE-2026-138442": {
      "cvss": null,
-     "epss": 0.00624,
+     "epss": 0.03128,
      "kev": true,
      "nvd_found": null
     }
@@ -9751,13 +10084,13 @@
    ],
    "criticality": 20,
    "criticality_reasons": [
-    "EPSS 0%",
+    "EPSS 2%",
     "mots-clés : in the wild, authentication bypass"
    ],
    "cve_details": {
     "CVE-2026-152654": {
      "cvss": null,
-     "epss": 0.00361,
+     "epss": 0.01991,
      "kev": false,
      "nvd_found": null
     }
@@ -9837,7 +10170,7 @@
    "cve_details": {
     "CVE-2026-149556": {
      "cvss": null,
-     "epss": 0.00192,
+     "epss": 0.00476,
      "kev": false,
      "nvd_found": null
     }
@@ -9910,13 +10243,13 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
-    "EPSS 0%",
+    "EPSS 2%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-152654": {
      "cvss": null,
-     "epss": 0.00361,
+     "epss": 0.01991,
      "kev": false,
      "nvd_found": null
     }
@@ -11656,13 +11989,13 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
-    "EPSS 0%",
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-146833": {
      "cvss": null,
-     "epss": 0.00376,
+     "epss": 0.00606,
      "kev": false,
      "nvd_found": null
     }
@@ -11737,7 +12070,7 @@
    "cve_details": {
     "CVE-2026-147700": {
      "cvss": null,
-     "epss": 0.00644,
+     "epss": 0.01052,
      "kev": false,
      "nvd_found": null
     }
@@ -11812,97 +12145,97 @@
    "cve_details": {
     "CVE-2026-134590": {
      "cvss": null,
-     "epss": 0.00234,
+     "epss": 0.00432,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-134906": {
      "cvss": null,
-     "epss": 0.00409,
+     "epss": 0.00762,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-134911": {
      "cvss": null,
-     "epss": 0.00556,
+     "epss": 0.00879,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140328": {
      "cvss": null,
-     "epss": 0.00546,
+     "epss": 0.00785,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140438": {
      "cvss": null,
-     "epss": 0.00438,
+     "epss": 0.00645,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-140439": {
      "cvss": null,
-     "epss": 0.00396,
+     "epss": 0.00513,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-141678": {
      "cvss": null,
-     "epss": 0.00269,
+     "epss": 0.00422,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-144494": {
      "cvss": null,
-     "epss": 0.00478,
+     "epss": 0.00781,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-144495": {
      "cvss": null,
-     "epss": 0.00591,
+     "epss": 0.00739,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-146742": {
      "cvss": null,
-     "epss": 0.00269,
+     "epss": 0.00422,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-146745": {
      "cvss": null,
-     "epss": 0.00409,
+     "epss": 0.00669,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-146852": {
      "cvss": null,
-     "epss": 0.00164,
+     "epss": 0.00161,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-147462": {
      "cvss": null,
-     "epss": 0.00509,
+     "epss": 0.00409,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-147468": {
      "cvss": null,
-     "epss": 0.00434,
+     "epss": 0.00332,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-147469": {
      "cvss": null,
-     "epss": 0.00409,
+     "epss": 0.00669,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-149190": {
      "cvss": null,
-     "epss": 0.0032,
+     "epss": 0.00394,
      "kev": false,
      "nvd_found": null
     }
@@ -11986,13 +12319,13 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
-    "EPSS 0%",
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-147536": {
      "cvss": null,
-     "epss": 0.00498,
+     "epss": 0.00835,
      "kev": false,
      "nvd_found": null
     }
@@ -12067,13 +12400,13 @@
    "cve_details": {
     "CVE-2026-134905": {
      "cvss": null,
-     "epss": 0.00653,
+     "epss": 0.01005,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-146410": {
      "cvss": null,
-     "epss": 0.00345,
+     "epss": 0.00542,
      "kev": false,
      "nvd_found": null
     }
@@ -12141,15 +12474,15 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 11,
+   "criticality": 10,
    "criticality_reasons": [
-    "EPSS 3%",
+    "EPSS 2%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-147761": {
      "cvss": null,
-     "epss": 0.02638,
+     "epss": 0.02178,
      "kev": false,
      "nvd_found": null
     }
@@ -12224,37 +12557,37 @@
    "cve_details": {
     "CVE-2026-149932": {
      "cvss": null,
-     "epss": 0.00779,
+     "epss": 0.00977,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-149933": {
      "cvss": null,
-     "epss": 0.00418,
+     "epss": 0.0057,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-149934": {
      "cvss": null,
-     "epss": 0.00621,
+     "epss": 0.00956,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-149935": {
      "cvss": null,
-     "epss": 0.00242,
+     "epss": 0.00374,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-149936": {
      "cvss": null,
-     "epss": 0.00775,
+     "epss": 0.00992,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-149937": {
      "cvss": null,
-     "epss": 0.00276,
+     "epss": 0.00476,
      "kev": false,
      "nvd_found": null
     }
@@ -12328,13 +12661,13 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
-    "EPSS 1%",
+    "EPSS 0%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-125131": {
      "cvss": null,
-     "epss": 0.00512,
+     "epss": 0.00443,
      "kev": false,
      "nvd_found": null
     },
@@ -12416,7 +12749,7 @@
    "cve_details": {
     "CVE-2026-144285": {
      "cvss": null,
-     "epss": 0.01046,
+     "epss": 0.01368,
      "kev": false,
      "nvd_found": null
     }
@@ -12491,13 +12824,13 @@
    "cve_details": {
     "CVE-2026-155310": {
      "cvss": null,
-     "epss": 0.00185,
+     "epss": 0.0025,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-155311": {
      "cvss": null,
-     "epss": 0.00185,
+     "epss": 0.00245,
      "kev": false,
      "nvd_found": null
     }
@@ -12573,7 +12906,7 @@
    "cve_details": {
     "CVE-2026-123793": {
      "cvss": null,
-     "epss": 0.00545,
+     "epss": 0.00913,
      "kev": false,
      "nvd_found": null
     }
@@ -16298,12 +16631,12 @@
    "criticality": 57,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-123903)",
-    "EPSS 86%"
+    "EPSS 84%"
    ],
    "cve_details": {
     "CVE-2026-123903": {
      "cvss": null,
-     "epss": 0.85561,
+     "epss": 0.83586,
      "kev": true,
      "nvd_found": null
     }
@@ -18153,13 +18486,13 @@
    "criticality": 67,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-123903, CVE-2026-142119)",
-    "EPSS 86%",
+    "EPSS 84%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-123903": {
      "cvss": null,
-     "epss": 0.85561,
+     "epss": 0.83586,
      "kev": true,
      "nvd_found": null
     },
@@ -38285,12 +38618,12 @@
    "criticality": 54,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-136858)",
-    "EPSS 68%"
+    "EPSS 70%"
    ],
    "cve_details": {
     "CVE-2026-136858": {
      "cvss": null,
-     "epss": 0.685,
+     "epss": 0.69528,
      "kev": true,
      "nvd_found": null
     }
@@ -42248,12 +42581,12 @@
    "criticality": 54,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-136858)",
-    "EPSS 68%"
+    "EPSS 70%"
    ],
    "cve_details": {
     "CVE-2026-136858": {
      "cvss": null,
-     "epss": 0.685,
+     "epss": 0.69528,
      "kev": true,
      "nvd_found": null
     }
@@ -57014,13 +57347,13 @@
    "criticality": 67,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-123903)",
-    "EPSS 86%",
+    "EPSS 84%",
     "mots-clés : zero-day"
    ],
    "cve_details": {
     "CVE-2026-123903": {
      "cvss": null,
-     "epss": 0.85561,
+     "epss": 0.83586,
      "kev": true,
      "nvd_found": null
     }
@@ -79204,6 +79537,6 @@
    "why": null
   }
  ],
- "count": 1091,
- "updated": "2026-12-25T14:02:18Z"
+ "count": 1096,
+ "updated": "2026-12-25T23:03:35Z"
 }
