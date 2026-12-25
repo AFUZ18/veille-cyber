@@ -1273,3 +1273,13 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W52:entity:cves -->
+## 2026-W52 · CVEs (H4)
+
+- **Signal** : « CVEs » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par The Hacker News.
+- **Articles** : [Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html) ; [548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Re](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
