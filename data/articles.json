@@ -79710,74 +79710,8 @@
    "translation_steps": 0,
    "url": "https://cyber.gouv.fr/actualites/lanssi-publie-le-rapport-dincident-sur-les-cyberattaques-ayant-touche-la-dgfip",
    "why": null
-  },
-  {
-   "action": null,
-   "action_type": null,
-   "ai_tags": [],
-   "checks": {
-    "approved_domain": true,
-    "corroborated": false,
-    "cves_confirmed": null,
-    "https": true,
-    "not_sensational": true,
-    "plausible_date": true
-   },
-   "collected": "2026-11-22T20:26:59Z",
-   "corroboration_orgs": [
-    "Wiz"
-   ],
-   "corroboration_sources": [
-    "Wiz Blog"
-   ],
-   "criticality": 0,
-   "criticality_reasons": [],
-   "cve_details": {},
-   "cves": [],
-   "domain": "www.wiz.io",
-   "excerpt": "Empowering managed services partners to deliver world-class cloud and AI security at scale",
-   "feed_priority": 2,
-   "feed_themes": [
-    "H1"
-   ],
-   "first_publishers": [
-    "Wiz Blog"
-   ],
-   "glossary_axes_added": [],
-   "glossary_concepts": [],
-   "id": "6528a7b322235266",
-   "is_event": false,
-   "kev": false,
-   "kev_ransomware": false,
-   "keyword_hits": {
-    "H1": [
-     "cloud"
-    ]
-   },
-   "language": "en",
-   "level": "Info",
-   "official": false,
-   "published": "2026-09-28T12:58:02Z",
-   "relevance": 25,
-   "reliability": "À recouper",
-   "sectors": [],
-   "source": "Wiz Blog",
-   "source_country": "US",
-   "source_language": "en",
-   "source_type": "éditeur",
-   "summary": "Empowering managed services partners to deliver world-class cloud and AI security at scale",
-   "summary_from": "original",
-   "summary_source": "extrait",
-   "tags": [],
-   "themes": [
-    "H1"
-   ],
-   "title": "Introducing the Wiz Partner Alliance Managed Service Provider Program",
-   "translation_steps": 0,
-   "url": "https://www.wiz.io/blog/introducing-wiz-partner-alliance-managed-service-provider-program",
-   "why": null
   }
  ],
- "count": 1100,
- "updated": "2026-12-27T05:55:35Z"
+ "count": 1099,
+ "updated": "2026-12-27T13:28:45Z"
 }
