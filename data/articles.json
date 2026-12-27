@@ -27441,7 +27441,7 @@
     },
     "CVE-2026-105819": {
      "cvss": null,
-     "epss": 0.00644,
+     "epss": 0.00763,
      "kev": false,
      "nvd_found": null
     },
@@ -27465,13 +27465,13 @@
     },
     "CVE-2026-119676": {
      "cvss": null,
-     "epss": 0.00995,
+     "epss": 0.01179,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-91031": {
      "cvss": null,
-     "epss": 0.03734,
+     "epss": 0.03951,
      "kev": false,
      "nvd_found": null
     }
@@ -27641,25 +27641,25 @@
    "cve_details": {
     "CVE-2026-126927": {
      "cvss": null,
-     "epss": 0.00243,
+     "epss": 0.00315,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-126928": {
      "cvss": null,
-     "epss": 0.00583,
+     "epss": 0.00643,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-126929": {
      "cvss": null,
-     "epss": 0.00691,
+     "epss": 0.00739,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-126930": {
      "cvss": null,
-     "epss": 0.00506,
+     "epss": 0.00617,
      "kev": false,
      "nvd_found": null
     }
@@ -27737,25 +27737,25 @@
    "cve_details": {
     "CVE-2026-125935": {
      "cvss": null,
-     "epss": 0.00394,
+     "epss": 0.00438,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-125936": {
      "cvss": null,
-     "epss": 0.00517,
+     "epss": 0.00707,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-125937": {
      "cvss": null,
-     "epss": 0.00286,
+     "epss": 0.00367,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-125938": {
      "cvss": null,
-     "epss": 0.00604,
+     "epss": 0.00721,
      "kev": false,
      "nvd_found": null
     }
@@ -79776,93 +79776,8 @@
    "translation_steps": 0,
    "url": "https://www.wiz.io/blog/introducing-wiz-partner-alliance-managed-service-provider-program",
    "why": null
-  },
-  {
-   "action": null,
-   "action_type": null,
-   "ai_tags": [],
-   "checks": {
-    "approved_domain": true,
-    "corroborated": true,
-    "cves_confirmed": true,
-    "https": true,
-    "not_sensational": true,
-    "plausible_date": true
-   },
-   "collected": "2026-11-22T20:26:59Z",
-   "corroboration_orgs": [
-    "ANSSI"
-   ],
-   "corroboration_sources": [
-    "CERT-FR - Alertes"
-   ],
-   "criticality": 62,
-   "criticality_reasons": [
-    "CISA KEV (CVE-2026-88779)",
-    "EPSS 11%",
-    "mots-clés : activement exploitée",
-    "source officielle"
-   ],
-   "cve_details": {
-    "CVE-2026-88779": {
-     "cvss": null,
-     "epss": 0.11406,
-     "kev": true,
-     "nvd_found": null
-    }
-   },
-   "cves": [
-    "CVE-2026-88779"
-   ],
-   "domain": "www.cert.cyber.gouv.fr",
-   "excerpt": "**[Mise à jour du 05 octobre 2026]** Le 4 octobre 2026, Citrix a publié un avis concernant une nouvelle vulnérabilité (CVE-2026-88779) permettant un déni de service à distance. La CISA indique que cette vulnérabilité est activement exploitée. **[Mise à jour du 30 septembre 2026]** Dans un billet...",
-   "feed_priority": 1,
-   "feed_themes": [
-    "H4"
-   ],
-   "first_publishers": [
-    "CERT-FR - Alertes"
-   ],
-   "glossary_axes_added": [],
-   "glossary_concepts": [
-    "exploitation-active",
-    "deni-service"
-   ],
-   "id": "a7362a78a8f3e3a7",
-   "is_event": false,
-   "kev": true,
-   "kev_ransomware": false,
-   "keyword_hits": {
-    "H4": [
-     "CISA"
-    ]
-   },
-   "language": "fr",
-   "level": "Élevé",
-   "official": true,
-   "published": "2026-09-28T00:00:00Z",
-   "relevance": 57,
-   "reliability": "Vérifié",
-   "sectors": [
-    "Citrix"
-   ],
-   "source": "CERT-FR - Alertes",
-   "source_country": "FR",
-   "source_language": "fr",
-   "source_type": "officielle",
-   "summary": "**[Mise à jour du 05 octobre 2026]** Le 4 octobre 2026, Citrix a publié un avis concernant une nouvelle vulnérabilité (CVE-2026-88779) permettant un déni de service à distance. La CISA indique que cette vulnérabilité est activement exploitée. **[Mise à jour du 30 septembre 2026]** Dans un billet...",
-   "summary_from": "original",
-   "summary_source": "extrait",
-   "tags": [],
-   "themes": [
-    "H4"
-   ],
-   "title": "Multiples vulnérabilités dans Citrix NetScaler ADC et Gateway (28 septembre 2026)",
-   "translation_steps": 0,
-   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-011",
-   "why": null
   }
  ],
- "count": 1101,
- "updated": "2026-12-26T21:57:29Z"
+ "count": 1100,
+ "updated": "2026-12-27T05:55:35Z"
 }
