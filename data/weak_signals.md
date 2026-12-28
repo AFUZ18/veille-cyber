@@ -1283,3 +1283,83 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W53:entity:shinyhunters -->
+## 2026-W53 · ShinyHunters (H4)
+
+- **Signal** : « ShinyHunters » cité 4 fois cette semaine (moyenne précédente : 0.5/semaine) par BleepingComputer, Krebs on Security, The Hacker News.
+- **Articles** : [US charges ShinyHunters members with operating BreachForums hacker forum](https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation) ; [U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companie](https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html) ; [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W53:entity:mongodb -->
+## 2026-W53 · MongoDB (H4)
+
+- **Signal** : « MongoDB » cité 3 fois cette semaine (moyenne précédente : 0.75/semaine) par BleepingComputer, CERT-FR - Avis, The Hacker News.
+- **Articles** : [MongoDB warns of critical flaw enabling admin password resets](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords) ; [Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Pas](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html) ; [Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W53:entity:cves -->
+## 2026-W53 · CVEs (H4)
+
+- **Signal** : « CVEs » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par The Hacker News.
+- **Articles** : [Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html) ; [548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Re](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W53:entity:dnssec -->
+## 2026-W53 · DNSSEC (H4)
+
+- **Signal** : « DNSSEC » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par The Hacker News, Unit 42 (Palo Alto Networks).
+- **Articles** : [DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged A](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html) ; [A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC](https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W53:entity:itsm -->
+## 2026-W53 · ITSM (H1)
+
+- **Signal** : « ITSM » cité 2 fois cette semaine (moyenne précédente : 0.5/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [Ivanti shuts down ITSM cloud services after AI-driven cyberattack](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack) ; [Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W53:entity:papercut -->
+## 2026-W53 · PaperCut (H4)
+
+- **Signal** : « PaperCut » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par BleepingComputer, The Hacker News.
+- **Articles** : [PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Fa](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html) ; [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W53:entity:post-quantum -->
+## 2026-W53 · Post-Quantum (H4)
+
+- **Signal** : « Post-Quantum » cité 2 fois cette semaine (moyenne précédente : 0.25/semaine) par The Hacker News.
+- **Articles** : [WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats](https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html) ; [Your Post-Quantum Migration Needs Five Deadlines](https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W53:entity:storm-3429 -->
+## 2026-W53 · Storm-3429 (H1)
+
+- **Signal** : « Storm-3429 » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par Microsoft Security Blog, The Hacker News.
+- **Articles** : [Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Gr](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access) ; [Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Camp](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
