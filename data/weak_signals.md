@@ -1373,3 +1373,13 @@ GitHub « Signal faible transformé » (ou dans data/usage.yaml, `kind: signal`)
 - **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
 - **Échéance** : _(date de réévaluation)_
 - **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
+
+<!-- signal:2026-W53:entity:halo2shell -->
+## 2026-W53 · Halo2Shell (H4)
+
+- **Signal** : « Halo2Shell » cité 2 fois cette semaine (moyenne précédente : 0.0/semaine) par The Hacker News.
+- **Articles** : [Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html) ; [⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Ha](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)
+- **Hypothèse** : _(ex. « ce produit va être massivement ciblé en France d'ici 3 mois »)_
+- **Indicateurs à surveiller** : _(nombre d'articles, CVE associées, avis CERT-FR…)_
+- **Échéance** : _(date de réévaluation)_
+- **Décision** : _(surveiller / alerter les clients / créer une offre / abandonner)_
