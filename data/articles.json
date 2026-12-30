@@ -7,6 +7,704 @@
    "checks": {
     "approved_domain": true,
     "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-30T19:38:34Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "hameconnage"
+   ],
+   "id": "20bd5220820cc20e",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "phishing"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-30T16:31:42Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-30T19:38:34Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "534e2786a8bf0c23",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H1": [
+     "cloud"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-30T15:26:18Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H1",
+    "H4"
+   ],
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": true,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-30T19:38:34Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 65,
+   "criticality_reasons": [
+    "CISA KEV (CVE-2026-19490)",
+    "EPSS 74%",
+    "mots-clés : authentication bypass"
+   ],
+   "cve_details": {
+    "CVE-2026-19490": {
+     "cvss": null,
+     "epss": 0.74238,
+     "kev": true,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2026-19490"
+   ],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "730228ec4da37a71",
+   "is_event": false,
+   "kev": true,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Élevé",
+   "official": false,
+   "published": "2026-12-30T15:18:58Z",
+   "relevance": 48,
+   "reliability": "À recouper",
+   "sectors": [
+    "Citrix"
+   ],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-30T19:38:34Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 10,
+   "criticality_reasons": [
+    "EPSS 1%",
+    "mots-clés : authentication bypass"
+   ],
+   "cve_details": {
+    "CVE-2026-162355": {
+     "cvss": null,
+     "epss": 0.00524,
+     "kev": false,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2026-162355"
+   ],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "correctif"
+   ],
+   "id": "ba716f0bd7e73a89",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "patch"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-30T15:07:26Z",
+   "relevance": 27,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-30T19:38:34Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "81b408cf79fd5db4",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-30T13:58:29Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-30T19:38:34Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "1ce9c63233bb0eba",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-30T12:51:52Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Linux",
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-30T19:38:34Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [
+    "H2"
+   ],
+   "glossary_concepts": [
+    "logiciel-espion"
+   ],
+   "id": "ffd98c4b9480cf0b",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-30T11:42:48Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H2",
+    "H4"
+   ],
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-30T19:38:34Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "17ad2f1bdbf6c18a",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-30T09:16:32Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security",
+    "CryptoCurrency"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-30T19:38:34Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "dfe1a84a66537888",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-30T08:14:11Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-30T19:38:34Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [
+    "H2"
+   ],
+   "glossary_concepts": [
+    "logiciel-espion"
+   ],
+   "id": "66b76588d56088e3",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-30T07:57:59Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H2",
+    "H4"
+   ],
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
     "cves_confirmed": true,
     "https": true,
     "not_sensational": true,
@@ -143,6 +841,210 @@
    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
    "translation_steps": 0,
    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": true,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-30T19:38:34Z",
+   "corroboration_orgs": [
+    "ANSSI"
+   ],
+   "corroboration_sources": [
+    "CERT-FR - Avis"
+   ],
+   "criticality": 20,
+   "criticality_reasons": [
+    "mots-clés : exécution de code arbitraire à distance",
+    "source officielle"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.cert.cyber.gouv.fr",
+   "excerpt": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une élévation de privilèges.",
+   "feed_priority": 1,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "CERT-FR - Avis"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "execution-code-distance"
+   ],
+   "id": "91122549dd3ddc93",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "fr",
+   "level": "Info",
+   "official": true,
+   "published": "2026-12-30T00:00:00Z",
+   "relevance": 39,
+   "reliability": "Vérifié",
+   "sectors": [],
+   "source": "CERT-FR - Avis",
+   "source_country": "FR",
+   "source_language": "fr",
+   "source_type": "officielle",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une élévation de privilèges.",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
+   "translation_steps": 0,
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": true,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-30T19:38:34Z",
+   "corroboration_orgs": [
+    "ANSSI"
+   ],
+   "corroboration_sources": [
+    "CERT-FR - Avis"
+   ],
+   "criticality": 20,
+   "criticality_reasons": [
+    "mots-clés : exécution de code arbitraire à distance",
+    "source officielle"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.cert.cyber.gouv.fr",
+   "excerpt": "De multiples vulnérabilités ont été découvertes dans Meteor. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+   "feed_priority": 1,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "CERT-FR - Avis"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "execution-code-distance"
+   ],
+   "id": "571fb7bef7c25e7c",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "fr",
+   "level": "Info",
+   "official": true,
+   "published": "2026-12-30T00:00:00Z",
+   "relevance": 39,
+   "reliability": "Vérifié",
+   "sectors": [],
+   "source": "CERT-FR - Avis",
+   "source_country": "FR",
+   "source_language": "fr",
+   "source_type": "officielle",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Meteor. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Multiples vulnérabilités dans Meteor (30 décembre 2026)",
+   "translation_steps": 0,
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": true,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2026-12-30T19:38:34Z",
+   "corroboration_orgs": [
+    "ANSSI"
+   ],
+   "corroboration_sources": [
+    "CERT-FR - Avis"
+   ],
+   "criticality": 20,
+   "criticality_reasons": [
+    "mots-clés : exécution de code arbitraire à distance",
+    "source officielle"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.cert.cyber.gouv.fr",
+   "excerpt": "Une vulnérabilité a été découverte dans Apache Perl. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "feed_priority": 1,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "CERT-FR - Avis"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "execution-code-distance"
+   ],
+   "id": "aeef9207766a582b",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "fr",
+   "level": "Info",
+   "official": true,
+   "published": "2026-12-30T00:00:00Z",
+   "relevance": 39,
+   "reliability": "Vérifié",
+   "sectors": [],
+   "source": "CERT-FR - Avis",
+   "source_country": "FR",
+   "source_language": "fr",
+   "source_type": "officielle",
+   "summary": "Une vulnérabilité a été découverte dans Apache Perl. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "Vulnérabilité dans Apache Perl (30 décembre 2026)",
+   "translation_steps": 0,
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759",
    "why": null
   },
   {
@@ -5256,7 +6158,7 @@
    "checks": {
     "approved_domain": true,
     "corroborated": false,
-    "cves_confirmed": null,
+    "cves_confirmed": true,
     "https": true,
     "not_sensational": true,
     "plausible_date": true
@@ -5268,8 +6170,9 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 10,
+   "criticality": 50,
    "criticality_reasons": [
+    "CISA KEV (CVE-2026-107101)",
     "EPSS 1%",
     "mots-clés : authentication bypass"
    ],
@@ -5277,7 +6180,7 @@
     "CVE-2026-107101": {
      "cvss": null,
      "epss": 0.00699,
-     "kev": false,
+     "kev": true,
      "nvd_found": null
     }
    },
@@ -5298,14 +6201,14 @@
    "glossary_concepts": [],
    "id": "ce0a01345b9eb5a2",
    "is_event": false,
-   "kev": false,
+   "kev": true,
    "kev_ransomware": false,
    "keyword_hits": {},
    "language": "en",
-   "level": "Info",
+   "level": "Élevé",
    "official": false,
    "published": "2026-12-24T09:24:16Z",
-   "relevance": 27,
+   "relevance": 35,
    "reliability": "À recouper",
    "sectors": [],
    "source": "The Hacker News",
@@ -21982,31 +22885,31 @@
    "cve_details": {
     "CVE-2026-103861": {
      "cvss": null,
-     "epss": 0.00691,
+     "epss": 0.00943,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-103862": {
      "cvss": null,
-     "epss": 0.0098,
+     "epss": 0.01111,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-33859": {
      "cvss": null,
-     "epss": 0.0055,
+     "epss": 0.01025,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-33860": {
      "cvss": null,
-     "epss": 0.00337,
+     "epss": 0.00382,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-33861": {
      "cvss": null,
-     "epss": 0.00389,
+     "epss": 0.00531,
      "kev": false,
      "nvd_found": null
     }
@@ -22087,13 +22990,13 @@
    "cve_details": {
     "CVE-2026-2648": {
      "cvss": null,
-     "epss": 0.00607,
+     "epss": 0.00744,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-4455": {
      "cvss": null,
-     "epss": 0.00333,
+     "epss": 0.00371,
      "kev": false,
      "nvd_found": null
     },
@@ -22190,31 +23093,31 @@
    "cve_details": {
     "CVE-2026-81572": {
      "cvss": null,
-     "epss": 0.0013,
+     "epss": 0.00135,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-81573": {
      "cvss": null,
-     "epss": 0.0036,
+     "epss": 0.00372,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-81574": {
      "cvss": null,
-     "epss": 0.00325,
+     "epss": 0.00336,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-81575": {
      "cvss": null,
-     "epss": 0.00278,
+     "epss": 0.00288,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-81576": {
      "cvss": null,
-     "epss": 0.00209,
+     "epss": 0.00215,
      "kev": false,
      "nvd_found": null
     }
@@ -22295,7 +23198,7 @@
    "cve_details": {
     "CVE-2026-132613": {
      "cvss": null,
-     "epss": 0.0016,
+     "epss": 0.00216,
      "kev": false,
      "nvd_found": null
     }
@@ -22540,13 +23443,13 @@
    "cve_details": {
     "CVE-2026-133110": {
      "cvss": null,
-     "epss": 0.00739,
+     "epss": 0.0074,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-135681": {
      "cvss": null,
-     "epss": 0.00246,
+     "epss": 0.00304,
      "kev": false,
      "nvd_found": null
     },
@@ -22629,7 +23532,7 @@
    "cve_details": {
     "CVE-2026-127148": {
      "cvss": null,
-     "epss": 0.02503,
+     "epss": 0.02506,
      "kev": false,
      "nvd_found": null
     }
@@ -22782,19 +23685,19 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
-    "EPSS 0%",
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-101197": {
      "cvss": null,
-     "epss": 0.00326,
+     "epss": 0.0037,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-101198": {
      "cvss": null,
-     "epss": 0.00429,
+     "epss": 0.00586,
      "kev": false,
      "nvd_found": null
     }
@@ -22870,7 +23773,7 @@
    "cve_details": {
     "CVE-2026-137897": {
      "cvss": null,
-     "epss": 0.00193,
+     "epss": 0.00218,
      "kev": false,
      "nvd_found": null
     }
@@ -22945,13 +23848,13 @@
    "cve_details": {
     "CVE-2026-121004": {
      "cvss": null,
-     "epss": 0.00209,
+     "epss": 0.00237,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-121005": {
      "cvss": null,
-     "epss": 0.00269,
+     "epss": 0.00305,
      "kev": false,
      "nvd_found": null
     }
@@ -23027,13 +23930,13 @@
    "cve_details": {
     "CVE-2026-101194": {
      "cvss": null,
-     "epss": 0.0056,
+     "epss": 0.00826,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-101199": {
      "cvss": null,
-     "epss": 0.00306,
+     "epss": 0.00414,
      "kev": false,
      "nvd_found": null
     }
@@ -23265,13 +24168,13 @@
    "cve_details": {
     "CVE-2026-136161": {
      "cvss": null,
-     "epss": 0.00568,
+     "epss": 0.00722,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-136162": {
      "cvss": null,
-     "epss": 0.00962,
+     "epss": 0.00963,
      "kev": false,
      "nvd_found": null
     }
@@ -23347,7 +24250,7 @@
    "cve_details": {
     "CVE-2026-121879": {
      "cvss": null,
-     "epss": 0.01027,
+     "epss": 0.01164,
      "kev": false,
      "nvd_found": null
     }
@@ -37044,7 +37947,7 @@
    "cve_details": {
     "CVE-2026-124981": {
      "cvss": null,
-     "epss": 0.00385,
+     "epss": 0.00437,
      "kev": false,
      "nvd_found": null
     }
@@ -37267,7 +38170,7 @@
     },
     "CVE-2026-10765": {
      "cvss": null,
-     "epss": 0.00399,
+     "epss": 0.00546,
      "kev": false,
      "nvd_found": null
     },
@@ -37279,25 +38182,25 @@
     },
     "CVE-2026-115506": {
      "cvss": null,
-     "epss": 0.00473,
+     "epss": 0.00456,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-117610": {
      "cvss": null,
-     "epss": 0.00553,
+     "epss": 0.00533,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-118370": {
      "cvss": null,
-     "epss": 0.00498,
+     "epss": 0.0048,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-124754": {
      "cvss": null,
-     "epss": 0.00208,
+     "epss": 0.00273,
      "kev": false,
      "nvd_found": null
     },
@@ -37315,19 +38218,19 @@
     },
     "CVE-2026-41080": {
      "cvss": null,
-     "epss": 0.00427,
+     "epss": 0.00461,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-45186": {
      "cvss": null,
-     "epss": 0.00497,
+     "epss": 0.00508,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-66046": {
      "cvss": null,
-     "epss": 0.00993,
+     "epss": 0.01074,
      "kev": false,
      "nvd_found": null
     },
@@ -37339,7 +38242,7 @@
     },
     "CVE-2026-77214": {
      "cvss": null,
-     "epss": 0.00435,
+     "epss": 0.00488,
      "kev": false,
      "nvd_found": null
     },
@@ -37749,13 +38652,13 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
-    "EPSS 0%",
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-135278": {
      "cvss": null,
-     "epss": 0.00359,
+     "epss": 0.00517,
      "kev": false,
      "nvd_found": null
     }
@@ -37830,13 +38733,13 @@
    "cve_details": {
     "CVE-2026-113425": {
      "cvss": null,
-     "epss": 0.14872,
+     "epss": 0.24075,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-121810": {
      "cvss": null,
-     "epss": 0.17334,
+     "epss": 0.22867,
      "kev": false,
      "nvd_found": null
     },
@@ -37854,7 +38757,7 @@
     },
     "CVE-2026-123634": {
      "cvss": null,
-     "epss": 0.18333,
+     "epss": 0.25274,
      "kev": false,
      "nvd_found": null
     }
@@ -38604,15 +39507,15 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 46,
+   "criticality": 47,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-145693)",
-    "EPSS 30%"
+    "EPSS 37%"
    ],
    "cve_details": {
     "CVE-2026-145693": {
      "cvss": null,
-     "epss": 0.30282,
+     "epss": 0.37377,
      "kev": true,
      "nvd_found": null
     }
@@ -40462,16 +41365,16 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 56,
+   "criticality": 57,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-145693)",
-    "EPSS 30%",
+    "EPSS 37%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-145693": {
      "cvss": null,
-     "epss": 0.30282,
+     "epss": 0.37377,
      "kev": true,
      "nvd_found": null
     }
@@ -40923,16 +41826,16 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 56,
+   "criticality": 57,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-145693)",
-    "EPSS 30%",
+    "EPSS 37%",
     "mots-clés : zero-day"
    ],
    "cve_details": {
     "CVE-2026-145693": {
      "cvss": null,
-     "epss": 0.30282,
+     "epss": 0.37377,
      "kev": true,
      "nvd_found": null
     }
@@ -41310,16 +42213,16 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 56,
+   "criticality": 57,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-145693)",
-    "EPSS 30%",
+    "EPSS 37%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-145693": {
      "cvss": null,
-     "epss": 0.30282,
+     "epss": 0.37377,
      "kev": true,
      "nvd_found": null
     }
@@ -51539,15 +52442,15 @@
     "BleepingComputer",
     "The Hacker News"
    ],
-   "criticality": 19,
+   "criticality": 20,
    "criticality_reasons": [
-    "EPSS 47%",
+    "EPSS 52%",
     "mots-clés : remote code execution"
    ],
    "cve_details": {
     "CVE-2026-125812": {
      "cvss": null,
-     "epss": 0.47223,
+     "epss": 0.51606,
      "kev": false,
      "nvd_found": null
     }
@@ -51681,15 +52584,15 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 51,
+   "criticality": 53,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-61500)",
-    "EPSS 56%"
+    "EPSS 64%"
    ],
    "cve_details": {
     "CVE-2026-61500": {
      "cvss": null,
-     "epss": 0.55588,
+     "epss": 0.64275,
      "kev": true,
      "nvd_found": null
     }
@@ -51722,7 +52625,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-12-01T05:10:24Z",
-   "relevance": 35,
+   "relevance": 36,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -52638,14 +53541,14 @@
     "BleepingComputer",
     "The Hacker News"
    ],
-   "criticality": 9,
+   "criticality": 10,
    "criticality_reasons": [
-    "EPSS 47%"
+    "EPSS 52%"
    ],
    "cve_details": {
     "CVE-2026-125812": {
      "cvss": null,
-     "epss": 0.47223,
+     "epss": 0.51606,
      "kev": false,
      "nvd_found": null
     }
@@ -53404,22 +54307,22 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 61,
+   "criticality": 63,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-125160, CVE-2026-61500)",
-    "EPSS 56%",
+    "EPSS 64%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-125160": {
      "cvss": null,
-     "epss": 0.0092,
+     "epss": 0.00912,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-61500": {
      "cvss": null,
-     "epss": 0.55588,
+     "epss": 0.64275,
      "kev": true,
      "nvd_found": null
     }
@@ -53453,7 +54356,7 @@
    "level": "Élevé",
    "official": true,
    "published": "2026-11-30T12:00:00Z",
-   "relevance": 47,
+   "relevance": 48,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "CISA - Cybersecurity Advisories",
@@ -62164,16 +63067,16 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 50,
+   "criticality": 52,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-134624)",
-    "EPSS 2%",
+    "EPSS 9%",
     "mots-clés : zero-day"
    ],
    "cve_details": {
     "CVE-2026-134624": {
      "cvss": null,
-     "epss": 0.0186,
+     "epss": 0.09105,
      "kev": true,
      "nvd_found": null
     }
@@ -63484,7 +64387,7 @@
    "cve_details": {
     "CVE-2026-134814": {
      "cvss": null,
-     "epss": 0.02126,
+     "epss": 0.02233,
      "kev": false,
      "nvd_found": null
     }
@@ -63628,15 +64531,15 @@
     "CISA - Cybersecurity Advisories",
     "The Hacker News"
    ],
-   "criticality": 40,
+   "criticality": 42,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-134624)",
-    "EPSS 2%"
+    "EPSS 9%"
    ],
    "cve_details": {
     "CVE-2026-134624": {
      "cvss": null,
-     "epss": 0.0186,
+     "epss": 0.09105,
      "kev": true,
      "nvd_found": null
     }
@@ -63785,13 +64688,13 @@
    "cve_details": {
     "CVE-2026-133968": {
      "cvss": null,
-     "epss": 0.78206,
+     "epss": 0.7798,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-134624": {
      "cvss": null,
-     "epss": 0.0186,
+     "epss": 0.09105,
      "kev": true,
      "nvd_found": null
     }
@@ -63863,16 +64766,16 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 61,
+   "criticality": 65,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-131914)",
-    "EPSS 4%",
+    "EPSS 26%",
     "mots-clés : in the wild, rce"
    ],
    "cve_details": {
     "CVE-2026-131914": {
      "cvss": null,
-     "epss": 0.04238,
+     "epss": 0.25743,
      "kev": true,
      "nvd_found": null
     }
@@ -63908,7 +64811,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-11-23T09:11:56Z",
-   "relevance": 37,
+   "relevance": 38,
    "reliability": "À recouper",
    "sectors": [],
    "source": "The Hacker News",
@@ -82776,6 +83679,6 @@
    "why": null
   }
  ],
- "count": 1143,
- "updated": "2026-12-30T06:41:25Z"
+ "count": 1156,
+ "updated": "2026-12-30T19:41:52Z"
 }
