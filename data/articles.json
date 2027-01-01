@@ -7,6 +7,298 @@
    "checks": {
     "approved_domain": true,
     "corroborated": false,
+    "cves_confirmed": true,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2027-01-01T07:04:35Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 40,
+   "criticality_reasons": [
+    "CISA KEV (CVE-2026-160777)",
+    "EPSS 1%"
+   ],
+   "cve_details": {
+    "CVE-2026-160777": {
+     "cvss": null,
+     "epss": 0.01446,
+     "kev": true,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "correctif"
+   ],
+   "id": "be7ca6734dad1b28",
+   "is_event": false,
+   "kev": true,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "CISA",
+     "patch"
+    ]
+   },
+   "language": "en",
+   "level": "Moyen",
+   "official": false,
+   "published": "2027-01-01T05:47:13Z",
+   "relevance": 33,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2027-01-01T07:04:35Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 20,
+   "criticality_reasons": [
+    "mots-clés : ransomware, data breach"
+   ],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [
+    "rancongiciel",
+    "fuite-donnees"
+   ],
+   "id": "466411540763a744",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H4": [
+     "ransomware",
+     "data breach"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2027-01-01T02:03:26Z",
+   "relevance": 39,
+   "reliability": "À recouper",
+   "sectors": [
+    "ransomware"
+   ],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2027-01-01T07:04:35Z",
+   "corroboration_orgs": [
+    "BleepingComputer"
+   ],
+   "corroboration_sources": [
+    "BleepingComputer"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.bleepingcomputer.com",
+   "excerpt": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "BleepingComputer"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "6ee9cae2f27ef401",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-31T20:56:54Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "BleepingComputer",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [
+    "Security"
+   ],
+   "themes": [
+    "H4"
+   ],
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "translation_steps": 0,
+   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
+   "collected": "2027-01-01T07:04:35Z",
+   "corroboration_orgs": [
+    "Microsoft"
+   ],
+   "corroboration_sources": [
+    "Microsoft Security Blog"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [],
+   "cve_details": {},
+   "cves": [],
+   "date_adjusted": false,
+   "domain": "www.microsoft.com",
+   "excerpt": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H1",
+    "H4"
+   ],
+   "first_publishers": [
+    "Microsoft Security Blog"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "09f49f686516917e",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {
+    "H3": [
+     "agentic"
+    ]
+   },
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2026-12-31T20:00:00Z",
+   "relevance": 40,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "Microsoft Security Blog",
+   "source_country": "US",
+   "source_language": "en",
+   "source_type": "éditeur",
+   "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H1",
+    "H3",
+    "H4"
+   ],
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "translation_steps": 0,
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
     "cves_confirmed": null,
     "https": true,
     "not_sensational": true,
@@ -18650,7 +18942,7 @@
     },
     "CVE-2026-44031": {
      "cvss": null,
-     "epss": 0.00391,
+     "epss": 0.00428,
      "kev": false,
      "nvd_found": null
     }
@@ -19921,16 +20213,16 @@
     "CERT-FR - Alertes",
     "The Hacker News"
    ],
-   "criticality": 52,
+   "criticality": 53,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-131524)",
-    "EPSS 10%",
+    "EPSS 15%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-131524": {
      "cvss": null,
-     "epss": 0.09849,
+     "epss": 0.15465,
      "kev": true,
      "nvd_found": null
     }
@@ -19959,7 +20251,7 @@
    "level": "Élevé",
    "official": true,
    "published": "2026-12-17T00:00:00Z",
-   "relevance": 45,
+   "relevance": 46,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "CERT-FR - Alertes",
@@ -20865,16 +21157,16 @@
     "CERT-FR - Alertes",
     "The Hacker News"
    ],
-   "criticality": 67,
+   "criticality": 68,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-131524)",
-    "EPSS 10%",
+    "EPSS 15%",
     "mots-clés : actively exploited, in the wild, rce"
    ],
    "cve_details": {
     "CVE-2026-131524": {
      "cvss": null,
-     "epss": 0.09849,
+     "epss": 0.15465,
      "kev": true,
      "nvd_found": null
     }
@@ -20906,7 +21198,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-12-16T18:49:03Z",
-   "relevance": 38,
+   "relevance": 39,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -32039,13 +32331,13 @@
    "criticality": 62,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-147577)",
-    "EPSS 11%",
+    "EPSS 12%",
     "mots-clés : in the wild, authentication bypass"
    ],
    "cve_details": {
     "CVE-2026-147577": {
      "cvss": null,
-     "epss": 0.10608,
+     "epss": 0.12421,
      "kev": true,
      "nvd_found": null
     }
@@ -32209,13 +32501,13 @@
    "criticality": 51,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-0342)",
-    "EPSS 4%",
+    "EPSS 5%",
     "mots-clés : in the wild"
    ],
    "cve_details": {
     "CVE-2026-0342": {
      "cvss": null,
-     "epss": 0.04342,
+     "epss": 0.05104,
      "kev": true,
      "nvd_found": null
     }
@@ -32504,13 +32796,13 @@
    "criticality": 52,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-147577)",
-    "EPSS 11%",
+    "EPSS 12%",
     "mots-clés : authentication bypass"
    ],
    "cve_details": {
     "CVE-2026-147577": {
      "cvss": null,
-     "epss": 0.10608,
+     "epss": 0.12421,
      "kev": true,
      "nvd_found": null
     }
@@ -33098,19 +33390,19 @@
     },
     "CVE-2026-112350": {
      "cvss": null,
-     "epss": 0.01197,
+     "epss": 0.01085,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-112351": {
      "cvss": null,
-     "epss": 0.02683,
+     "epss": 0.01399,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-112352": {
      "cvss": null,
-     "epss": 0.01717,
+     "epss": 0.00943,
      "kev": false,
      "nvd_found": null
     },
@@ -33777,7 +34069,7 @@
     },
     "CVE-2026-120506": {
      "cvss": null,
-     "epss": 0.02008,
+     "epss": 0.02037,
      "kev": false,
      "nvd_found": null
     }
@@ -34489,13 +34781,13 @@
    "criticality": 52,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-131530)",
-    "EPSS 10%",
+    "EPSS 12%",
     "mots-clés : in the wild"
    ],
    "cve_details": {
     "CVE-2026-131530": {
      "cvss": null,
-     "epss": 0.10178,
+     "epss": 0.11921,
      "kev": true,
      "nvd_found": null
     }
@@ -34717,14 +35009,14 @@
    "criticality": 72,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-131530)",
-    "EPSS 10%",
+    "EPSS 12%",
     "mots-clés : activement exploitée, exécution de code arbitraire à distance",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-131530": {
      "cvss": null,
-     "epss": 0.10178,
+     "epss": 0.11921,
      "kev": true,
      "nvd_found": null
     }
@@ -37474,14 +37766,14 @@
    "criticality": 62,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-147577)",
-    "EPSS 11%",
+    "EPSS 12%",
     "mots-clés : contournement de l'authentification",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-147577": {
      "cvss": null,
-     "epss": 0.10608,
+     "epss": 0.12421,
      "kev": true,
      "nvd_found": null
     }
@@ -50040,14 +50332,14 @@
    "corroboration_sources": [
     "The Hacker News"
    ],
-   "criticality": 0,
+   "criticality": 1,
    "criticality_reasons": [
-    "EPSS 1%"
+    "EPSS 4%"
    ],
    "cve_details": {
     "CVE-2026-137285": {
      "cvss": null,
-     "epss": 0.00773,
+     "epss": 0.04452,
      "kev": false,
      "nvd_found": null
     }
@@ -52772,25 +53064,25 @@
    ],
    "criticality": 11,
    "criticality_reasons": [
-    "EPSS 3%",
+    "EPSS 5%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-128050": {
      "cvss": null,
-     "epss": 0.03167,
+     "epss": 0.0489,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-128061": {
      "cvss": null,
-     "epss": 0.00198,
+     "epss": 0.00279,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-128062": {
      "cvss": null,
-     "epss": 0.00387,
+     "epss": 0.00539,
      "kev": false,
      "nvd_found": null
     }
@@ -52863,19 +53155,19 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
-    "EPSS 0%",
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-125130": {
      "cvss": null,
-     "epss": 0.00337,
+     "epss": 0.00366,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-126500": {
      "cvss": null,
-     "epss": 0.00368,
+     "epss": 0.00532,
      "kev": false,
      "nvd_found": null
     }
@@ -84657,6 +84949,6 @@
    "why": null
   }
  ],
- "count": 1170,
- "updated": "2026-12-31T19:56:48Z"
+ "count": 1174,
+ "updated": "2027-01-01T07:07:00Z"
 }
