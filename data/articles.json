@@ -12,6 +12,80 @@
     "not_sensational": true,
     "plausible_date": true
    },
+   "collected": "2027-01-02T06:35:24Z",
+   "corroboration_orgs": [
+    "The Hacker News"
+   ],
+   "corroboration_sources": [
+    "The Hacker News"
+   ],
+   "criticality": 0,
+   "criticality_reasons": [
+    "EPSS 1%"
+   ],
+   "cve_details": {
+    "CVE-2026-132519": {
+     "cvss": null,
+     "epss": 0.00834,
+     "kev": false,
+     "nvd_found": null
+    }
+   },
+   "cves": [
+    "CVE-2026-132519"
+   ],
+   "date_adjusted": false,
+   "domain": "thehackernews.com",
+   "excerpt": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n…",
+   "feed_priority": 2,
+   "feed_themes": [
+    "H4"
+   ],
+   "first_publishers": [
+    "The Hacker News"
+   ],
+   "glossary_axes_added": [],
+   "glossary_concepts": [],
+   "id": "139acd1180ef1a2e",
+   "is_event": false,
+   "kev": false,
+   "kev_ransomware": false,
+   "keyword_hits": {},
+   "language": "en",
+   "level": "Info",
+   "official": false,
+   "published": "2027-01-02T01:52:58Z",
+   "relevance": 25,
+   "reliability": "À recouper",
+   "sectors": [],
+   "source": "The Hacker News",
+   "source_country": "IN",
+   "source_language": "en",
+   "source_type": "presse",
+   "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n…",
+   "summary_from": "original",
+   "summary_source": "extrait",
+   "tags": [],
+   "themes": [
+    "H4"
+   ],
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "translation_steps": 0,
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "why": null
+  },
+  {
+   "action": null,
+   "action_type": null,
+   "ai_tags": [],
+   "checks": {
+    "approved_domain": true,
+    "corroborated": false,
+    "cves_confirmed": null,
+    "https": true,
+    "not_sensational": true,
+    "plausible_date": true
+   },
    "collected": "2027-01-01T19:56:30Z",
    "corroboration_orgs": [
     "BleepingComputer"
@@ -5574,10 +5648,10 @@
    "corroboration_sources": [
     "CISA - Cybersecurity Advisories"
    ],
-   "criticality": 60,
+   "criticality": 61,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-139968, CVE-2026-152654, CVE-2026-155261)",
-    "EPSS 2%",
+    "EPSS 7%",
     "mots-clés : authentication bypass",
     "source officielle"
    ],
@@ -5590,7 +5664,7 @@
     },
     "CVE-2026-152654": {
      "cvss": null,
-     "epss": 0.01991,
+     "epss": 0.0739,
      "kev": true,
      "nvd_found": null
     },
@@ -11542,7 +11616,7 @@
    "cve_details": {
     "CVE-2026-138442": {
      "cvss": null,
-     "epss": 0.03128,
+     "epss": 0.03327,
      "kev": true,
      "nvd_found": null
     },
@@ -16677,7 +16751,7 @@
    "cve_details": {
     "CVE-2026-138442": {
      "cvss": null,
-     "epss": 0.03128,
+     "epss": 0.03327,
      "kev": true,
      "nvd_found": null
     }
@@ -16746,16 +16820,16 @@
     "CERT-FR - Alertes",
     "The Hacker News"
    ],
-   "criticality": 60,
+   "criticality": 61,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-152654)",
-    "EPSS 2%",
+    "EPSS 7%",
     "mots-clés : in the wild, authentication bypass"
    ],
    "cve_details": {
     "CVE-2026-152654": {
      "cvss": null,
-     "epss": 0.01991,
+     "epss": 0.0739,
      "kev": true,
      "nvd_found": null
     }
@@ -16906,16 +16980,16 @@
     "CERT-FR - Alertes",
     "The Hacker News"
    ],
-   "criticality": 50,
+   "criticality": 51,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-152654)",
-    "EPSS 2%",
+    "EPSS 7%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-152654": {
      "cvss": null,
-     "epss": 0.01991,
+     "epss": 0.0739,
      "kev": true,
      "nvd_found": null
     }
@@ -18736,7 +18810,7 @@
    "cve_details": {
     "CVE-2026-147700": {
      "cvss": null,
-     "epss": 0.01052,
+     "epss": 0.01158,
      "kev": false,
      "nvd_found": null
     }
@@ -18991,7 +19065,7 @@
    "cve_details": {
     "CVE-2026-147536": {
      "cvss": null,
-     "epss": 0.00835,
+     "epss": 0.00953,
      "kev": false,
      "nvd_found": null
     }
@@ -19148,7 +19222,7 @@
    "cve_details": {
     "CVE-2026-147761": {
      "cvss": null,
-     "epss": 0.02178,
+     "epss": 0.02009,
      "kev": false,
      "nvd_found": null
     }
@@ -19327,13 +19401,13 @@
    ],
    "criticality": 10,
    "criticality_reasons": [
-    "EPSS 0%",
+    "EPSS 1%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-125131": {
      "cvss": null,
-     "epss": 0.00443,
+     "epss": 0.00532,
      "kev": false,
      "nvd_found": null
     },
@@ -19490,13 +19564,13 @@
    "cve_details": {
     "CVE-2026-155310": {
      "cvss": null,
-     "epss": 0.0025,
+     "epss": 0.00372,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-155311": {
      "cvss": null,
-     "epss": 0.00245,
+     "epss": 0.00364,
      "kev": false,
      "nvd_found": null
     }
@@ -19572,7 +19646,7 @@
    "cve_details": {
     "CVE-2026-123793": {
      "cvss": null,
-     "epss": 0.00913,
+     "epss": 0.01042,
      "kev": false,
      "nvd_found": null
     }
@@ -23297,12 +23371,12 @@
    "criticality": 57,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-123903)",
-    "EPSS 84%"
+    "EPSS 83%"
    ],
    "cve_details": {
     "CVE-2026-123903": {
      "cvss": null,
-     "epss": 0.83586,
+     "epss": 0.83139,
      "kev": true,
      "nvd_found": null
     }
@@ -25152,13 +25226,13 @@
    "criticality": 67,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-123903, CVE-2026-142119)",
-    "EPSS 84%",
+    "EPSS 83%",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-123903": {
      "cvss": null,
-     "epss": 0.83586,
+     "epss": 0.83139,
      "kev": true,
      "nvd_found": null
     },
@@ -29844,7 +29918,7 @@
    "cve_details": {
     "CVE-2026-105519": {
      "cvss": null,
-     "epss": 0.9918,
+     "epss": 0.98558,
      "kev": true,
      "nvd_found": null
     },
@@ -31823,7 +31897,7 @@
    "cve_details": {
     "CVE-2026-105519": {
      "cvss": null,
-     "epss": 0.9918,
+     "epss": 0.98558,
      "kev": true,
      "nvd_found": null
     }
@@ -33699,7 +33773,7 @@
    "cve_details": {
     "CVE-2026-142466": {
      "cvss": null,
-     "epss": 0.00361,
+     "epss": 0.00397,
      "kev": false,
      "nvd_found": null
     }
@@ -33892,13 +33966,13 @@
    "cve_details": {
     "CVE-2026-129747": {
      "cvss": null,
-     "epss": 0.01013,
+     "epss": 0.0113,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-134908": {
      "cvss": null,
-     "epss": 0.01175,
+     "epss": 0.0131,
      "kev": false,
      "nvd_found": null
     }
@@ -34173,13 +34247,13 @@
    "cve_details": {
     "CVE-2026-120992": {
      "cvss": null,
-     "epss": 0.00756,
+     "epss": 0.00869,
      "kev": false,
      "nvd_found": null
     },
     "CVE-2026-123004": {
      "cvss": null,
-     "epss": 0.01256,
+     "epss": 0.01442,
      "kev": false,
      "nvd_found": null
     }
@@ -34454,7 +34528,7 @@
     },
     "CVE-2026-111189": {
      "cvss": null,
-     "epss": 0.00439,
+     "epss": 0.00434,
      "kev": false,
      "nvd_found": null
     },
@@ -38261,7 +38335,7 @@
    "cve_details": {
     "CVE-2026-105519": {
      "cvss": null,
-     "epss": 0.9918,
+     "epss": 0.98558,
      "kev": true,
      "nvd_found": null
     }
@@ -39862,7 +39936,7 @@
     },
     "CVE-2026-134586": {
      "cvss": null,
-     "epss": 0.00144,
+     "epss": 0.00172,
      "kev": false,
      "nvd_found": null
     },
@@ -47753,7 +47827,7 @@
    "cve_details": {
     "CVE-2026-139281": {
      "cvss": null,
-     "epss": 0.01625,
+     "epss": 0.01743,
      "kev": false,
      "nvd_found": null
     }
@@ -51836,7 +51910,7 @@
    "cve_details": {
     "CVE-2026-133275": {
      "cvss": null,
-     "epss": 0.00903,
+     "epss": 0.01021,
      "kev": true,
      "nvd_found": null
     }
@@ -59579,22 +59653,22 @@
     "CERT-FR - Avis",
     "The Hacker News"
    ],
-   "criticality": 65,
+   "criticality": 69,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-132165, CVE-2026-136716)",
-    "EPSS 77%",
+    "EPSS 94%",
     "mots-clés : in the wild"
    ],
    "cve_details": {
     "CVE-2026-132165": {
      "cvss": null,
-     "epss": 0.77298,
+     "epss": 0.94233,
      "kev": true,
      "nvd_found": null
     },
     "CVE-2026-136716": {
      "cvss": null,
-     "epss": 0.55343,
+     "epss": 0.65115,
      "kev": true,
      "nvd_found": null
     }
@@ -59626,7 +59700,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-11-26T07:02:34Z",
-   "relevance": 38,
+   "relevance": 39,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -59672,7 +59746,7 @@
    "cve_details": {
     "CVE-2026-133275": {
      "cvss": null,
-     "epss": 0.00903,
+     "epss": 0.01021,
      "kev": true,
      "nvd_found": null
     }
@@ -60083,17 +60157,17 @@
     "CERT-FR - Avis",
     "The Hacker News"
    ],
-   "criticality": 71,
+   "criticality": 73,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-136716)",
-    "EPSS 55%",
+    "EPSS 65%",
     "mots-clés : activement exploitée",
     "source officielle"
    ],
    "cve_details": {
     "CVE-2026-136716": {
      "cvss": null,
-     "epss": 0.55343,
+     "epss": 0.65115,
      "kev": true,
      "nvd_found": null
     }
@@ -60124,7 +60198,7 @@
    "level": "Élevé",
    "official": true,
    "published": "2026-11-26T00:00:00Z",
-   "relevance": 49,
+   "relevance": 50,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "CERT-FR - Avis",
@@ -61480,16 +61554,16 @@
     "CERT-FR - Avis",
     "The Hacker News"
    ],
-   "criticality": 65,
+   "criticality": 69,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-132165)",
-    "EPSS 77%",
+    "EPSS 94%",
     "mots-clés : rce"
    ],
    "cve_details": {
     "CVE-2026-132165": {
      "cvss": null,
-     "epss": 0.77298,
+     "epss": 0.94233,
      "kev": true,
      "nvd_found": null
     }
@@ -61524,7 +61598,7 @@
    "level": "Élevé",
    "official": false,
    "published": "2026-11-25T11:23:26Z",
-   "relevance": 38,
+   "relevance": 39,
    "reliability": "Vérifié",
    "sectors": [],
    "source": "The Hacker News",
@@ -64013,13 +64087,13 @@
    "criticality": 67,
    "criticality_reasons": [
     "CISA KEV (CVE-2026-123903)",
-    "EPSS 84%",
+    "EPSS 83%",
     "mots-clés : zero-day"
    ],
    "cve_details": {
     "CVE-2026-123903": {
      "cvss": null,
-     "epss": 0.83586,
+     "epss": 0.83139,
      "kev": true,
      "nvd_found": null
     }
@@ -85346,6 +85420,6 @@
    "why": null
   }
  ],
- "count": 1180,
- "updated": "2027-01-01T19:56:59Z"
+ "count": 1181,
+ "updated": "2027-01-02T06:38:42Z"
 }
