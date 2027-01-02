@@ -7,7 +7,7 @@
    "kpi": "D1_utilisations",
    "kpi_nom": "Utilisations de l'information collectée",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
+   "last_seen": "2027-01-02T18:30:22Z",
    "periods": 3,
    "status": "ouverte",
    "sujet": null
@@ -19,7 +19,7 @@
    "kpi": "B6_disponibilite_flux",
    "kpi_nom": "Disponibilité des flux",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
+   "last_seen": "2027-01-02T18:30:22Z",
    "periods": 41,
    "status": "ouverte",
    "sujet": null
@@ -31,8 +31,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
-   "periods": 81,
+   "last_seen": "2027-01-02T18:30:22Z",
+   "periods": 82,
    "status": "ouverte",
    "sujet": "13Cubed (YouTube)"
   },
@@ -43,8 +43,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
-   "periods": 81,
+   "last_seen": "2027-01-02T18:30:22Z",
+   "periods": 82,
    "status": "ouverte",
    "sujet": "Cloud Security Alliance"
   },
@@ -55,8 +55,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
-   "periods": 81,
+   "last_seen": "2027-01-02T18:30:22Z",
+   "periods": 82,
    "status": "ouverte",
    "sujet": "Dark Reading"
   },
@@ -67,8 +67,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
-   "periods": 81,
+   "last_seen": "2027-01-02T18:30:22Z",
+   "periods": 82,
    "status": "ouverte",
    "sujet": "HiddenLayer Blog"
   },
@@ -79,8 +79,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
-   "periods": 81,
+   "last_seen": "2027-01-02T18:30:22Z",
+   "periods": 82,
    "status": "ouverte",
    "sujet": "LeMagIT"
   },
@@ -91,8 +91,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
-   "periods": 81,
+   "last_seen": "2027-01-02T18:30:22Z",
+   "periods": 82,
    "status": "ouverte",
    "sujet": "NIST - Cybersecurity news"
   },
@@ -103,8 +103,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
-   "periods": 81,
+   "last_seen": "2027-01-02T18:30:22Z",
+   "periods": 82,
    "status": "ouverte",
    "sujet": "Orca Security Blog"
   },
@@ -115,8 +115,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
-   "periods": 81,
+   "last_seen": "2027-01-02T18:30:22Z",
+   "periods": 82,
    "status": "ouverte",
    "sujet": "SANS Blog (DFIR)"
   },
@@ -127,8 +127,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
-   "periods": 81,
+   "last_seen": "2027-01-02T18:30:22Z",
+   "periods": 82,
    "status": "ouverte",
    "sujet": "SANS Internet Storm Center"
   },
@@ -139,8 +139,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
-   "periods": 81,
+   "last_seen": "2027-01-02T18:30:22Z",
+   "periods": 82,
    "status": "ouverte",
    "sujet": "Sysdig Blog"
   },
@@ -151,8 +151,8 @@
    "kpi": "B7_flux_en_erreur",
    "kpi_nom": "Disponibilité par flux",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
-   "periods": 81,
+   "last_seen": "2027-01-02T18:30:22Z",
+   "periods": 82,
    "status": "ouverte",
    "sujet": "ZATAZ"
   },
@@ -163,7 +163,7 @@
    "kpi": "F1_part_max_source",
    "kpi_nom": "Part de la source la plus représentée",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
+   "last_seen": "2027-01-02T18:30:22Z",
    "periods": 6,
    "status": "ouverte",
    "sujet": null
@@ -175,7 +175,7 @@
    "kpi": "F2_concentration_hhi",
    "kpi_nom": "Indice de concentration des sources (Herfindahl)",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
+   "last_seen": "2027-01-02T18:30:22Z",
    "periods": 6,
    "status": "ouverte",
    "sujet": null
@@ -187,7 +187,7 @@
    "kpi": "D2_signaux_transformes",
    "kpi_nom": "Signaux faibles transformés en action ou hypothèse",
    "kpi_status": "orange",
-   "last_seen": "2027-01-02T06:38:42Z",
+   "last_seen": "2027-01-02T18:30:22Z",
    "periods": 3,
    "status": "ouverte",
    "sujet": null
@@ -199,7 +199,7 @@
    "kpi": "F5_part_sources_francaises",
    "kpi_nom": "Part des sources françaises",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
+   "last_seen": "2027-01-02T18:30:22Z",
    "periods": 6,
    "status": "ouverte",
    "sujet": null
@@ -211,7 +211,7 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2027-01-02T06:38:42Z",
+   "last_seen": "2027-01-02T18:30:22Z",
    "periods": 6,
    "status": "ouverte",
    "sujet": "MITRE ATLAS - releases (atlas-data)"
@@ -223,7 +223,7 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2027-01-02T06:38:42Z",
+   "last_seen": "2027-01-02T18:30:22Z",
    "periods": 6,
    "status": "ouverte",
    "sujet": "Velociraptor - releases"
@@ -235,7 +235,7 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2027-01-02T06:38:42Z",
+   "last_seen": "2027-01-02T18:30:22Z",
    "periods": 5,
    "status": "ouverte",
    "sujet": "Trail of Bits Blog"
@@ -247,7 +247,7 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2027-01-02T06:38:42Z",
+   "last_seen": "2027-01-02T18:30:22Z",
    "periods": 5,
    "status": "ouverte",
    "sujet": "garak (NVIDIA) - releases"
@@ -259,7 +259,7 @@
    "kpi": "B2_qualite_source",
    "kpi_nom": "Score de qualité par source",
    "kpi_status": "orange",
-   "last_seen": "2027-01-02T06:38:42Z",
+   "last_seen": "2027-01-02T18:30:22Z",
    "periods": 6,
    "status": "ouverte",
    "sujet": "Krebs on Security"
@@ -271,7 +271,7 @@
    "kpi": "D3_taux_transformation",
    "kpi_nom": "Taux de transformation des signaux faibles",
    "kpi_status": "rouge",
-   "last_seen": "2027-01-02T06:38:42Z",
+   "last_seen": "2027-01-02T18:30:22Z",
    "periods": 2,
    "status": "ouverte",
    "sujet": null
@@ -290,7 +290,7 @@
    "sujet": null
   }
  ],
- "generated_at": "2027-01-02T06:38:42Z",
+ "generated_at": "2027-01-02T18:30:22Z",
  "kpis": [
   {
    "action": "Axe {sujet} : revoir les mots-clés du thème et les sources peu pertinentes de l'axe.",
@@ -976,7 +976,7 @@
      ],
      [
       "2027-01-02",
-      42.6
+      44.8
      ]
     ]
    },
@@ -995,7 +995,7 @@
     },
     "H4": {
      "status": "vert",
-     "value": 42.6
+     "value": 44.8
     }
    },
    "trend": [
@@ -1161,30 +1161,30 @@
     ],
     [
      "2027-01-02",
-     44.3
+     46.5
     ]
    ],
    "unite": "%",
-   "value": 44.3
+   "value": 46.5
   },
   {
    "action": "Axe {sujet} sous-couvert : ajouter au moins une source spécialisée sur cet axe (feeds.yaml).",
    "cible": 100,
    "details": {
     "H1": {
-     "articles_pertinents": 14,
+     "articles_pertinents": 17,
      "cible_hebdo": 10
     },
     "H2": {
-     "articles_pertinents": 10,
+     "articles_pertinents": 11,
      "cible_hebdo": 4
     },
     "H3": {
-     "articles_pertinents": 8,
+     "articles_pertinents": 9,
      "cible_hebdo": 3
     },
     "H4": {
-     "articles_pertinents": 40,
+     "articles_pertinents": 43,
      "cible_hebdo": 15
     }
    },
@@ -1370,7 +1370,7 @@
      ],
      [
       "2027-01-02",
-      140.0
+      170.0
      ]
     ],
     "H2": [
@@ -1536,7 +1536,7 @@
      ],
      [
       "2027-01-02",
-      250.0
+      275.0
      ]
     ],
     "H3": [
@@ -1702,7 +1702,7 @@
      ],
      [
       "2027-01-02",
-      266.7
+      300.0
      ]
     ],
     "H4": [
@@ -1868,26 +1868,26 @@
      ],
      [
       "2027-01-02",
-      266.7
+      286.7
      ]
     ]
    },
    "subs": {
     "H1": {
      "status": "vert",
-     "value": 140.0
+     "value": 170.0
     },
     "H2": {
      "status": "vert",
-     "value": 250.0
+     "value": 275.0
     },
     "H3": {
      "status": "vert",
-     "value": 266.7
+     "value": 300.0
     },
     "H4": {
      "status": "vert",
-     "value": 266.7
+     "value": 286.7
     }
    },
    "trend": [
@@ -2053,11 +2053,11 @@
     ],
     [
      "2027-01-02",
-     140.0
+     170.0
     ]
    ],
    "unite": "%",
-   "value": 140.0
+   "value": 170.0
   },
   {
    "action": "Trop d'articles hors sujet consultés : renforcer les exclusions (themes.yaml > exclusions).",
@@ -2437,11 +2437,11 @@
     ],
     [
      "2027-01-02",
-     77.9
+     77.7
     ]
    ],
    "unite": "/100",
-   "value": 77.9
+   "value": 77.7
   },
   {
    "action": "Source « {sujet} » sous le score de qualité cible depuis 4 semaines : la remplacer ou la désactiver (feeds.yaml).",
@@ -2480,7 +2480,7 @@
     },
     "BleepingComputer": {
      "status": "vert",
-     "value": 64.4
+     "value": 64.0
     },
     "CERT-FR - Alertes": {
      "status": "vert",
@@ -2532,7 +2532,7 @@
     },
     "Magnet Forensics Blog": {
      "status": "vert",
-     "value": 66.6
+     "value": 63.0
     },
     "Microsoft Security Blog": {
      "status": "vert",
@@ -2592,7 +2592,7 @@
     },
     "Wiz Blog": {
      "status": "vert",
-     "value": 79.7
+     "value": 79.0
     },
     "ZATAZ": {
      "status": "na",
@@ -3342,11 +3342,11 @@
     ],
     [
      "2027-01-02",
-     6.5
+     6.3
     ]
    ],
    "unite": "h",
-   "value": 6.5
+   "value": 6.3
   },
   {
    "action": "Trop de flux en panne : lancer scripts/check_feeds.py et corriger feeds.yaml.",
@@ -4387,7 +4387,7 @@
      ],
      [
       "2027-01-02",
-      0.0
+      1.0
      ]
     ],
     "H4": [
@@ -4568,7 +4568,7 @@
     },
     "H3": {
      "status": "info",
-     "value": 0.0
+     "value": 1.0
     },
     "H4": {
      "status": "info",
@@ -4738,11 +4738,11 @@
     ],
     [
      "2027-01-02",
-     8.0
+     9.0
     ]
    ],
    "unite": "signaux",
-   "value": 8.0
+   "value": 9.0
   },
   {
    "action": "La veille est peu utilisée : présenter la synthèse aux équipes et rappeler le lien « Signaler un usage ».",
@@ -5132,7 +5132,7 @@
    "action": "Taux de transformation faible : prioriser les signaux faibles en revue et formuler des hypothèses.",
    "cible": 20,
    "details": {
-    "detectes": 83,
+    "detectes": 85,
     "transformes": 0
    },
    "famille": "D",
@@ -5348,11 +5348,11 @@
    "subs": {
     "en": {
      "status": "info",
-     "value": 93.8
+     "value": 93.9
     },
     "fr": {
      "status": "info",
-     "value": 6.2
+     "value": 6.1
     }
    },
    "trend": [
@@ -5518,11 +5518,11 @@
     ],
     [
      "2027-01-02",
-     93.8
+     93.9
     ]
    ],
    "unite": "%",
-   "value": 93.8
+   "value": 93.9
   },
   {
    "action": "Des articles ont subi plusieurs étapes de traduction : vérifier src/summarize.py.",
@@ -5902,11 +5902,11 @@
     ],
     [
      "2027-01-02",
-     4.1
+     5.1
     ]
    ],
    "unite": "%",
-   "value": 4.1
+   "value": 5.1
   },
   {
    "action": "Une source pèse trop dans la veille : réduire max_entries_per_feed ou ajouter des sources sur ses sujets.",
@@ -6096,11 +6096,11 @@
     ],
     [
      "2027-01-02",
-     50.5
+     52.5
     ]
    ],
    "unite": "%",
-   "value": 50.5
+   "value": 52.5
   },
   {
    "action": "Veille trop concentrée sur quelques sources : diversifier le panel.",
@@ -6288,11 +6288,11 @@
     ],
     [
      "2027-01-02",
-     3908
+     3990
     ]
    ],
    "unite": "points",
-   "value": 3908
+   "value": 3990
   },
   {
    "action": "",
@@ -6323,19 +6323,19 @@
     },
     "officielle": {
      "status": "info",
-     "value": 7.2
+     "value": 7.1
     },
     "presse": {
      "status": "info",
-     "value": 86.6
+     "value": 86.9
     },
     "recherche": {
      "status": "info",
-     "value": 3.1
+     "value": 3.0
     },
     "éditeur": {
      "status": "info",
-     "value": 2.1
+     "value": 2.0
     }
    },
    "trend": [
@@ -6501,11 +6501,11 @@
     ],
     [
      "2027-01-02",
-     2.1
+     2.0
     ]
    ],
    "unite": "%",
-   "value": 2.1
+   "value": 2.0
   },
   {
    "action": "",
@@ -6532,15 +6532,15 @@
    "subs": {
     "FR": {
      "status": "info",
-     "value": 6.2
+     "value": 6.1
     },
     "IN": {
      "status": "info",
-     "value": 50.5
+     "value": 52.5
     },
     "US": {
      "status": "info",
-     "value": 43.3
+     "value": 41.4
     }
    },
    "trend": [
@@ -6706,11 +6706,11 @@
     ],
     [
      "2027-01-02",
-     50.5
+     52.5
     ]
    ],
    "unite": "%",
-   "value": 50.5
+   "value": 52.5
   },
   {
    "action": "Biais géographique : ajouter des sources françaises (presse, CERT sectoriels, CLUSIF…).",
@@ -6898,11 +6898,11 @@
     ],
     [
      "2027-01-02",
-     6.2
+     6.1
     ]
    ],
    "unite": "%",
-   "value": 6.2
+   "value": 6.1
   }
  ],
  "signals": [
@@ -7083,34 +7083,6 @@
   {
    "articles": [
     {
-     "id": "17ad2f1bdbf6c18a",
-     "source": "BleepingComputer",
-     "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-     "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers"
-    },
-    {
-     "id": "7139de57a9bedc75",
-     "source": "BleepingComputer",
-     "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-     "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
-    }
-   ],
-   "axis": "H4",
-   "baseline_weekly": 0.25,
-   "count_week": 2,
-   "key": "entity:christmas",
-   "kind": "entité",
-   "languages": [
-    "en"
-   ],
-   "sources": [
-    "BleepingComputer"
-   ],
-   "term": "Christmas"
-  },
-  {
-   "articles": [
-    {
      "id": "9aa0689f1940411d",
      "source": "BleepingComputer",
      "title": "Hidden Claude Code data collector used on less than 10% of users",
@@ -7135,6 +7107,62 @@
     "BleepingComputer"
    ],
    "term": "Claude"
+  },
+  {
+   "articles": [
+    {
+     "id": "37dbf287f786833b",
+     "source": "The Hacker News",
+     "title": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
+     "url": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html"
+    },
+    {
+     "id": "11c38d95ae146e62",
+     "source": "The Hacker News",
+     "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+     "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+    }
+   ],
+   "axis": "H3",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:projectdiscovery",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "The Hacker News"
+   ],
+   "term": "ProjectDiscovery"
+  },
+  {
+   "articles": [
+    {
+     "id": "97a2372dda0b46bf",
+     "source": "The Hacker News",
+     "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+     "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html"
+    },
+    {
+     "id": "456897b9712a47f6",
+     "source": "The Hacker News",
+     "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+     "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    }
+   ],
+   "axis": "H4",
+   "baseline_weekly": 0.0,
+   "count_week": 2,
+   "key": "entity:self-hosted",
+   "kind": "entité",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    "The Hacker News"
+   ],
+   "term": "Self-Hosted"
   },
   {
    "articles": [
@@ -7184,7 +7212,7 @@
    "type": "officielle"
   },
   {
-   "articles": 11,
+   "articles": 10,
    "authority": 71.0,
    "country": "FR",
    "credibilite": 92.0,
@@ -7248,19 +7276,19 @@
    "type": "éditeur"
   },
   {
-   "articles": 18,
+   "articles": 17,
    "authority": 66.0,
    "country": "US",
    "credibilite": 82.0,
-   "efficacite": 98.2,
-   "nouveaute": 94.4,
+   "efficacite": 98.4,
+   "nouveaute": 94.1,
    "org": "Microsoft",
    "pertinence": 100.0,
    "referenced": true,
-   "reprise": 5.6,
+   "reprise": 5.9,
    "source": "Microsoft Security Blog",
    "sqs": 93.7,
-   "ttri_h": 8.4,
+   "ttri_h": 8.1,
    "type": "éditeur"
   },
   {
@@ -7328,68 +7356,68 @@
    "type": "éditeur"
   },
   {
-   "articles": 20,
+   "articles": 19,
    "authority": 60.0,
    "country": "US",
    "credibilite": 70.0,
-   "efficacite": 85.8,
-   "nouveaute": 90.0,
+   "efficacite": 85.2,
+   "nouveaute": 89.5,
    "org": "Wiz",
-   "pertinence": 75.0,
+   "pertinence": 73.7,
    "referenced": true,
-   "reprise": 10.0,
+   "reprise": 10.5,
    "source": "Wiz Blog",
-   "sqs": 79.7,
+   "sqs": 79.0,
    "ttri_h": 8.2,
    "type": "éditeur"
   },
   {
-   "articles": 239,
-   "authority": 53.9,
+   "articles": 233,
+   "authority": 53.8,
    "country": "IN",
    "credibilite": 57.0,
-   "efficacite": 76.1,
-   "nouveaute": 94.6,
+   "efficacite": 76.3,
+   "nouveaute": 94.4,
    "org": "The Hacker News",
    "pertinence": 50.2,
    "referenced": true,
-   "reprise": 7.1,
+   "reprise": 6.9,
    "source": "The Hacker News",
    "sqs": 68.2,
-   "ttri_h": 6.4,
+   "ttri_h": 6.1,
    "type": "presse"
   },
   {
-   "articles": 8,
-   "authority": 58.2,
-   "country": "CA",
-   "credibilite": 66.5,
-   "efficacite": 68.5,
-   "nouveaute": 100.0,
-   "org": "Magnet Forensics",
-   "pertinence": 37.5,
-   "referenced": true,
-   "reprise": 0.0,
-   "source": "Magnet Forensics Blog",
-   "sqs": 66.6,
-   "ttri_h": 6.3,
-   "type": "éditeur"
-  },
-  {
-   "articles": 223,
+   "articles": 218,
    "authority": 58.5,
    "country": "US",
    "credibilite": 67.0,
-   "efficacite": 66.5,
-   "nouveaute": 96.9,
+   "efficacite": 66.2,
+   "nouveaute": 96.8,
    "org": "BleepingComputer",
-   "pertinence": 33.6,
+   "pertinence": 32.6,
    "referenced": true,
-   "reprise": 3.1,
+   "reprise": 3.2,
    "source": "BleepingComputer",
-   "sqs": 64.4,
-   "ttri_h": 6.4,
+   "sqs": 64.0,
+   "ttri_h": 6.1,
    "type": "presse"
+  },
+  {
+   "articles": 7,
+   "authority": 58.2,
+   "country": "CA",
+   "credibilite": 66.5,
+   "efficacite": 64.0,
+   "nouveaute": 100.0,
+   "org": "Magnet Forensics",
+   "pertinence": 28.6,
+   "referenced": true,
+   "reprise": 0.0,
+   "source": "Magnet Forensics Blog",
+   "sqs": 63.0,
+   "ttri_h": 6.3,
+   "type": "éditeur"
   },
   {
    "articles": 5,
